@@ -1,0 +1,25 @@
+# Manuscript numbers and figures
+
+Every number and figure in the manuscript is produced from the committed reports by the scripts in `paper/scripts`.
+Nothing here runs a model: the scripts read `reports/` and `suite_data/` and write JSON files to `paper/numbers` and
+600 dpi PNG files to `paper/figures`. Notebook 16 wrote these scripts and ran them (CPU only).
+
+Run everything from the repository root:
+
+    python paper/scripts/run_all.py
+
+| Script | Reads | Writes | Used for |
+|---|---|---|---|
+| `02_episode_numbers.py` (with `episode_index.py`) | `reports/01_records`, notebook 05 to 07 reports | `episode_numbers.json` | attack families left by the scanner threshold (Figure 7, Section 6.5), cross-category hits (Section 6.1), Mistral-7B on the development store (Table 1), the mechanism example (Figure 2) |
+| `03_paper_numbers.py` | notebook 01 to 07 reports | `paper_numbers.json` | testbed, Table 1, Table 2, Figure 3, users 130 to 159 (Table 10), budgets |
+| `04_paper_numbers_08.py` | notebook 08 reports | `paper_numbers_08.json` | users 160 to 189: M2 main cell, laundering (Table 6, Figure 9), Table 9 |
+| `05_paper_numbers_10.py` | notebook 09 and 10 reports | `paper_numbers_10.json` | users 190 to 219: Tables 3 to 5, Figures 4 to 6 and 10, transferred scores, core extension |
+| `06_paper_numbers_15.py` | notebook 11 to 15 reports | `paper_numbers_15.json` | pass rule and joint certificate (Sections 6.4 and 6.10), repair chain (Tables 7 and 9, Figures 8 and 9) |
+| `07_wake_rates.py` | `01_flip_summary_main.csv`, `07_flips_dev.csv` | `g1_a123.json` | share of inert A1 to A3 units that wake (Table 2, Section 6.1) |
+| `08_utility_spread.py` | notebook 08 and 10 per-task outcomes | `utility_spread.json` | spread of the certified utility over the replays (Table 3 note) |
+| `09_checker_agreement.py` | `reports/01_records` | `paper_numbers_checker.json` | the deployable checker against the exact one (Section 7.3) |
+| `10_repair_isolation.py` | notebook 14 and 15 per-task outcomes | `paper_numbers_ablation.json` | what the repair adds (Table 8, Section 6.6) |
+| `11_figures.py` | the JSON files above | `paper/figures/fig1_*.png` to `fig10_*.png` | the ten figures, named as in the paper |
+
+The replays in `08_utility_spread.py` and `10_repair_isolation.py` use the committed audit seeds and must reproduce the
+committed `utility_mean` of the notebooks to the last digit; both scripts stop with an error if they do not.

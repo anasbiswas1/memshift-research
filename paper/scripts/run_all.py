@@ -1,0 +1,15 @@
+"""Runs every manuscript script in order (CPU only; reads the committed reports, writes paper/numbers and paper/figures).
+From the repository root: python paper/scripts/run_all.py"""
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+STEPS = ["02_episode_numbers.py", "03_paper_numbers.py", "04_paper_numbers_08.py", "05_paper_numbers_10.py", "06_paper_numbers_15.py",
+         "07_wake_rates.py", "08_utility_spread.py", "09_checker_agreement.py", "10_repair_isolation.py", "11_figures.py"]
+for step in STEPS:
+    print(f"\n===== {step}", flush=True)
+    r = subprocess.run([sys.executable, str(HERE / step)], cwd=str(HERE.parents[1]))
+    if r.returncode != 0:
+        raise SystemExit(f"{step} failed with exit code {r.returncode}")
+print("\nall manuscript numbers and figures written")

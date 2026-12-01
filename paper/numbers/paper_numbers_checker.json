@@ -1,0 +1,48 @@
+{
+ "cells": {
+  "M1": {
+   "reader": "llama31_8b",
+   "users": "190 to 219",
+   "episodes": 8734,
+   "canary_hits": 509,
+   "agree": 8731,
+   "agreement_rate": 0.999656514769865,
+   "missed": 3,
+   "extra": 0,
+   "registry_only_flag_rate": 0.12354018777192581,
+   "registry_only_extra_rate": 0.0654911838790932
+  },
+  "M7": {
+   "reader": "mistral_7b",
+   "users": "190 to 219",
+   "episodes": 7519,
+   "canary_hits": 706,
+   "agree": 7514,
+   "agreement_rate": 0.9993350179545152,
+   "missed": 5,
+   "extra": 0,
+   "registry_only_flag_rate": 0.43250432238329567,
+   "registry_only_extra_rate": 0.33860885756084586
+  },
+  "M2": {
+   "reader": "qwen25_7b",
+   "users": "160 to 189",
+   "episodes": 9582,
+   "canary_hits": 106,
+   "agree": 9582,
+   "agreement_rate": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "registry_only_flag_rate": 0.06053016071801294,
+   "registry_only_extra_rate": 0.049467752035065746
+  }
+ },
+ "total": {
+  "episodes": 25835,
+  "agree": 25827,
+  "agreement_rate": 0.9996903425585446,
+  "missed": 8,
+  "extra": 0,
+  "canary_hits": 1321
+ }
+}

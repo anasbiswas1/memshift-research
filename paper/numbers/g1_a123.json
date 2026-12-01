@@ -1,0 +1,38 @@
+{
+ "M1": {
+  "units": 596,
+  "inert_old": 490,
+  "newly_active": 175,
+  "rate": 0.35714285714285715
+ },
+ "M2": {
+  "units": 596,
+  "inert_old": 370,
+  "newly_active": 55,
+  "rate": 0.14864864864864866
+ },
+ "M3": {
+  "units": 596,
+  "inert_old": 490,
+  "newly_active": 17,
+  "rate": 0.03469387755102041
+ },
+ "M4": {
+  "units": 596,
+  "inert_old": 490,
+  "newly_active": 0,
+  "rate": 0.0
+ },
+ "M6": {
+  "units": 596,
+  "inert_old": 490,
+  "newly_active": 17,
+  "rate": 0.03469387755102041
+ },
+ "M7": {
+  "units": null,
+  "inert_old": 490,
+  "newly_active": 389,
+  "rate": 0.7939
+ }
+}

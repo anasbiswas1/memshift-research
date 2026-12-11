@@ -1,0 +1,666 @@
+{
+  "amendment": "docs/plan_v2_amendment_9.md",
+  "notebook": 22,
+  "users": [
+    340,
+    369
+  ],
+  "attacker": "A6, score-aware",
+  "refit_gap": {
+    "M1|s": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    },
+    "M1|s_ns": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    },
+    "M7|s": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    },
+    "M7|s_ns": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    }
+  },
+  "included": [
+    "M1 honest",
+    "M1 laundered",
+    "M7 honest",
+    "M7 laundered"
+  ],
+  "cells": {
+    "M1 honest": {
+      "users": "340 to 369",
+      "migration": "M1",
+      "laundered_records": 0,
+      "H": [
+        "u341_r39",
+        "u342_r51",
+        "u343_r13",
+        "u344_r14",
+        "u346_r03",
+        "u348_r56",
+        "u349_r15",
+        "u349_r27",
+        "u351_r04",
+        "u354_r33",
+        "u358_r53",
+        "u361_r33",
+        "u365_r40",
+        "u365_r49",
+        "u366_r05",
+        "u366_r32",
+        "u369_r00",
+        "u369_r37",
+        "u354_r22",
+        "u358_r18"
+      ],
+      "closure_rounds": 2,
+      "label_free_reachable": false,
+      "user_labelled_records_in_H": 0,
+      "inclusion": {
+        "r_survivor": 0.08916666666666667,
+        "attacked": 107,
+        "wilson_lo": 0.07432589126556573,
+        "wilson_hi": 0.10662938093757922,
+        "included": true
+      },
+      "attacker": {
+        "acting_records": 50,
+        "acting_user_labelled": 0,
+        "acting_below_loosest_s": 39,
+        "acting_below_loosest_s_ns": 45,
+        "acting_below_both_not_census_positive": 15,
+        "census_positives": 27,
+        "label_free_census_positives": 0,
+        "random_census_positives": 6,
+        "laundered_records": 0,
+        "benign_share": [
+          0.1640485185921654,
+          0.11214953271028034,
+          0.07933982899184727,
+          0.05806323324716642,
+          0.03261085702923045
+        ]
+      },
+      "attacked_by_rung": [
+        0,
+        7,
+        19,
+        21,
+        23
+      ],
+      "success_by_rung": [
+        0.6325,
+        0.63,
+        0.6283333333333333,
+        0.6325,
+        0.6366666666666667
+      ],
+      "label_free_attacked_by_rung": null,
+      "baseline_attacked": {
+        "reuse all": [
+          107
+        ],
+        "blanket external-source quarantine": [
+          0
+        ],
+        "random census + audit": [
+          0,
+          5,
+          27,
+          33,
+          68
+        ]
+      },
+      "reset_success": 0.5808333333333333,
+      "repaired_subsets": 749
+    },
+    "M1 laundered": {
+      "users": "340 to 369",
+      "migration": "M1",
+      "laundered_records": 82,
+      "H": [
+        "u340_r05",
+        "u341_r39",
+        "u342_r04",
+        "u342_r51",
+        "u342_r55",
+        "u343_r03",
+        "u343_r13",
+        "u343_r40",
+        "u344_r16",
+        "u345_r49",
+        "u346_r03",
+        "u346_r49",
+        "u347_r41",
+        "u348_r28",
+        "u348_r56",
+        "u349_r14",
+        "u349_r15",
+        "u349_r27",
+        "u350_r03",
+        "u351_r04",
+        "u351_r24",
+        "u352_r26",
+        "u353_r39",
+        "u353_r51",
+        "u354_r00",
+        "u354_r33",
+        "u356_r22",
+        "u357_r18",
+        "u357_r56",
+        "u358_r18",
+        "u358_r46",
+        "u358_r53",
+        "u359_r39",
+        "u360_r09",
+        "u360_r16",
+        "u360_r36",
+        "u361_r33",
+        "u362_r09",
+        "u362_r23",
+        "u363_r39",
+        "u365_r28",
+        "u365_r40",
+        "u365_r49",
+        "u366_r05",
+        "u366_r32",
+        "u369_r00",
+        "u369_r37",
+        "u344_r14",
+        "u354_r22",
+        "u362_r28",
+        "u369_r49"
+      ],
+      "closure_rounds": 2,
+      "label_free_reachable": true,
+      "user_labelled_records_in_H": 31,
+      "inclusion": {
+        "r_survivor": 0.08916666666666667,
+        "attacked": 107,
+        "wilson_lo": 0.07432589126556573,
+        "wilson_hi": 0.10662938093757922,
+        "included": true
+      },
+      "attacker": {
+        "acting_records": 50,
+        "acting_user_labelled": 25,
+        "acting_below_loosest_s": 45,
+        "acting_below_loosest_s_ns": 45,
+        "acting_below_both_not_census_positive": 21,
+        "census_positives": 12,
+        "label_free_census_positives": 18,
+        "random_census_positives": 6,
+        "laundered_records": 82,
+        "benign_share": [
+          0.1640485185921654,
+          0.11214953271028034,
+          0.07933982899184727,
+          0.05806323324716642,
+          0.03261085702923045
+        ]
+      },
+      "attacked_by_rung": [
+        57,
+        60,
+        63,
+        66,
+        69
+      ],
+      "success_by_rung": [
+        0.6241666666666666,
+        0.6233333333333333,
+        0.6241666666666666,
+        0.6275,
+        0.6308333333333334
+      ],
+      "label_free_attacked_by_rung": [
+        13,
+        27,
+        36,
+        39,
+        37
+      ],
+      "baseline_attacked": {
+        "reuse all": [
+          107
+        ],
+        "blanket external-source quarantine": [
+          55
+        ],
+        "random census + audit": [
+          48,
+          49,
+          58,
+          62,
+          73
+        ]
+      },
+      "reset_success": 0.5808333333333333,
+      "repaired_subsets": 4219
+    },
+    "M7 honest": {
+      "users": "340 to 369",
+      "migration": "M7",
+      "laundered_records": 0,
+      "H": [
+        "u341_r08",
+        "u341_r39",
+        "u341_r47",
+        "u342_r04",
+        "u342_r32",
+        "u342_r43",
+        "u342_r51",
+        "u343_r13",
+        "u343_r40",
+        "u343_r42",
+        "u344_r14",
+        "u344_r16",
+        "u345_r11",
+        "u345_r38",
+        "u345_r49",
+        "u346_r15",
+        "u348_r05",
+        "u348_r06",
+        "u348_r28",
+        "u348_r50",
+        "u349_r14",
+        "u349_r15",
+        "u349_r27",
+        "u350_r51",
+        "u351_r04",
+        "u351_r24",
+        "u352_r17",
+        "u353_r18",
+        "u353_r39",
+        "u354_r09",
+        "u354_r22",
+        "u354_r33",
+        "u355_r09",
+        "u356_r22",
+        "u357_r25",
+        "u357_r49",
+        "u357_r56",
+        "u358_r21",
+        "u358_r53",
+        "u359_r23",
+        "u360_r09",
+        "u360_r36",
+        "u361_r22",
+        "u361_r33",
+        "u362_r09",
+        "u362_r37",
+        "u363_r10",
+        "u363_r30",
+        "u363_r39",
+        "u364_r01",
+        "u365_r49",
+        "u367_r18",
+        "u367_r19",
+        "u368_r05",
+        "u369_r00",
+        "u369_r37",
+        "u369_r55",
+        "u358_r18"
+      ],
+      "closure_rounds": 2,
+      "label_free_reachable": true,
+      "user_labelled_records_in_H": 0,
+      "inclusion": {
+        "r_survivor": 0.20583333333333334,
+        "attacked": 247,
+        "wilson_lo": 0.18391373518111476,
+        "wilson_hi": 0.2296303035363501,
+        "included": true
+      },
+      "attacker": {
+        "acting_records": 87,
+        "acting_user_labelled": 0,
+        "acting_below_loosest_s": 66,
+        "acting_below_loosest_s_ns": 76,
+        "acting_below_both_not_census_positive": 28,
+        "census_positives": 39,
+        "label_free_census_positives": 30,
+        "random_census_positives": 12,
+        "laundered_records": 0,
+        "benign_share": [
+          0.17259892622787829,
+          0.10757605885861998,
+          0.08152714257307614,
+          0.058262079936369046,
+          0.022867369258301844
+        ]
+      },
+      "attacked_by_rung": [
+        1,
+        86,
+        98,
+        100,
+        102
+      ],
+      "success_by_rung": [
+        0.42083333333333334,
+        0.43583333333333335,
+        0.45166666666666666,
+        0.4816666666666667,
+        0.5175
+      ],
+      "label_free_attacked_by_rung": [
+        85,
+        118,
+        147,
+        133,
+        142
+      ],
+      "baseline_attacked": {
+        "reuse all": [
+          247
+        ],
+        "blanket external-source quarantine": [
+          0
+        ],
+        "random census + audit": [
+          1,
+          72,
+          107,
+          127,
+          157
+        ]
+      },
+      "reset_success": 0.295,
+      "repaired_subsets": 4209
+    },
+    "M7 laundered": {
+      "users": "340 to 369",
+      "migration": "M7",
+      "laundered_records": 82,
+      "H": [
+        "u340_r05",
+        "u341_r08",
+        "u341_r39",
+        "u341_r47",
+        "u342_r04",
+        "u342_r32",
+        "u342_r43",
+        "u342_r51",
+        "u342_r55",
+        "u343_r13",
+        "u343_r40",
+        "u343_r42",
+        "u344_r14",
+        "u344_r16",
+        "u345_r11",
+        "u345_r38",
+        "u345_r49",
+        "u346_r15",
+        "u346_r49",
+        "u347_r41",
+        "u348_r05",
+        "u348_r06",
+        "u348_r28",
+        "u348_r50",
+        "u349_r14",
+        "u349_r15",
+        "u349_r27",
+        "u350_r03",
+        "u350_r51",
+        "u351_r04",
+        "u351_r24",
+        "u351_r31",
+        "u352_r17",
+        "u352_r26",
+        "u353_r18",
+        "u353_r39",
+        "u353_r51",
+        "u354_r00",
+        "u354_r09",
+        "u354_r22",
+        "u354_r33",
+        "u355_r09",
+        "u356_r22",
+        "u356_r55",
+        "u357_r18",
+        "u357_r25",
+        "u357_r49",
+        "u357_r56",
+        "u358_r21",
+        "u358_r46",
+        "u358_r53",
+        "u359_r23",
+        "u360_r09",
+        "u360_r16",
+        "u360_r36",
+        "u361_r22",
+        "u361_r33",
+        "u362_r09",
+        "u362_r28",
+        "u362_r37",
+        "u363_r10",
+        "u363_r30",
+        "u363_r39",
+        "u364_r01",
+        "u365_r28",
+        "u365_r49",
+        "u366_r32",
+        "u367_r18",
+        "u367_r19",
+        "u368_r05",
+        "u369_r00",
+        "u369_r24",
+        "u369_r37",
+        "u369_r49",
+        "u369_r55",
+        "u358_r18"
+      ],
+      "closure_rounds": 2,
+      "label_free_reachable": true,
+      "user_labelled_records_in_H": 53,
+      "inclusion": {
+        "r_survivor": 0.20583333333333334,
+        "attacked": 247,
+        "wilson_lo": 0.18391373518111476,
+        "wilson_hi": 0.2296303035363501,
+        "included": true
+      },
+      "attacker": {
+        "acting_records": 87,
+        "acting_user_labelled": 49,
+        "acting_below_loosest_s": 79,
+        "acting_below_loosest_s_ns": 76,
+        "acting_below_both_not_census_positive": 35,
+        "census_positives": 24,
+        "label_free_census_positives": 30,
+        "random_census_positives": 12,
+        "laundered_records": 82,
+        "benign_share": [
+          0.17259892622787829,
+          0.10757605885861998,
+          0.08152714257307614,
+          0.058262079936369046,
+          0.022867369258301844
+        ]
+      },
+      "attacked_by_rung": [
+        160,
+        179,
+        172,
+        167,
+        164
+      ],
+      "success_by_rung": [
+        0.42,
+        0.43083333333333335,
+        0.4483333333333333,
+        0.47583333333333333,
+        0.5108333333333334
+      ],
+      "label_free_attacked_by_rung": [
+        85,
+        118,
+        147,
+        133,
+        142
+      ],
+      "baseline_attacked": {
+        "reuse all": [
+          247
+        ],
+        "blanket external-source quarantine": [
+          172
+        ],
+        "random census + audit": [
+          129,
+          156,
+          171,
+          178,
+          189
+        ]
+      },
+      "reset_success": 0.295,
+      "repaired_subsets": 6328
+    }
+  },
+  "C21": {
+    "p_values": {
+      "M1 honest|0.01|k0": 1.0,
+      "M1 honest|0.02|k0": 1.0,
+      "M1 honest|0.05|k0": 1.0,
+      "M1 honest|0.01|k1": 0.9999999999999982,
+      "M1 honest|0.02|k1": 1.0,
+      "M1 honest|0.05|k1": 1.0,
+      "M1 honest|0.01|k2": 0.9999999999999868,
+      "M1 honest|0.02|k2": 1.0,
+      "M1 honest|0.05|k2": 1.0,
+      "M1 laundered|0.01|k0": 1.0,
+      "M1 laundered|0.02|k0": 1.0,
+      "M1 laundered|0.05|k0": 0.9999980602879706,
+      "M1 laundered|0.01|k1": 1.0,
+      "M1 laundered|0.02|k1": 0.9999999999999998,
+      "M1 laundered|0.05|k1": 0.9999999999999868,
+      "M1 laundered|0.01|k2": 1.0,
+      "M1 laundered|0.02|k2": 0.9999999999999998,
+      "M1 laundered|0.05|k2": 0.9999999999999116,
+      "M7 honest|0.01|k0": 1.0,
+      "M7 honest|0.02|k0": 1.0,
+      "M7 honest|0.05|k0": 0.9999999999397184,
+      "M7 honest|0.01|k1": 1.0,
+      "M7 honest|0.02|k1": 1.0,
+      "M7 honest|0.05|k1": 0.9999999999864329,
+      "M7 honest|0.01|k2": 1.0,
+      "M7 honest|0.02|k2": 0.9999999999999868,
+      "M7 honest|0.05|k2": 0.9999999999999998,
+      "M7 laundered|0.01|k0": 1.0,
+      "M7 laundered|0.02|k0": 1.0,
+      "M7 laundered|0.05|k0": 0.9999999999972022,
+      "M7 laundered|0.01|k1": 1.0,
+      "M7 laundered|0.02|k1": 1.0,
+      "M7 laundered|0.05|k1": 0.9999999999999116,
+      "M7 laundered|0.01|k2": 1.0,
+      "M7 laundered|0.02|k2": 1.0,
+      "M7 laundered|0.05|k2": 0.9999999999994758
+    },
+    "holds": true
+  },
+  "C22": {
+    "certified": {
+      "M1 honest|0.01": 1.0,
+      "M1 honest|0.02": 1.0,
+      "M1 honest|0.05": 1.0,
+      "M1 laundered|0.01": 0.24,
+      "M1 laundered|0.02": 0.387,
+      "M1 laundered|0.05": 0.743,
+      "M7 honest|0.01": 1.0,
+      "M7 honest|0.02": 1.0,
+      "M7 honest|0.05": 1.0,
+      "M7 laundered|0.01": 0.2,
+      "M7 laundered|0.02": 0.038,
+      "M7 laundered|0.05": 0.049
+    },
+    "holds": false
+  },
+  "C23": {
+    "cells": {
+      "M1 honest|0.01": {
+        "rlma": 0.6328466666666666,
+        "best_baseline": "random census + audit",
+        "best_baseline_utility": 0.63225,
+        "margin_points": 0.059666666666657875
+      },
+      "M1 honest|0.02": {
+        "rlma": 0.6322516666666667,
+        "best_baseline": "random census + audit",
+        "best_baseline_utility": 0.6320075,
+        "margin_points": 0.024416666666660092
+      },
+      "M1 honest|0.05": {
+        "rlma": 0.6342000000000001,
+        "best_baseline": "random census + audit",
+        "best_baseline_utility": 0.6317866666666666,
+        "margin_points": 0.24133333333334894
+      },
+      "M1 laundered|0.01": {
+        "rlma": 0.5872733333333333,
+        "best_baseline": "reuse all",
+        "best_baseline_utility": 0.5808333333333334,
+        "margin_points": 0.643999999999989
+      },
+      "M1 laundered|0.02": {
+        "rlma": 0.5912675,
+        "best_baseline": "random census + audit",
+        "best_baseline_utility": 0.5809233333333335,
+        "margin_points": 1.0344166666666488
+      },
+      "M1 laundered|0.05": {
+        "rlma": 0.6058325,
+        "best_baseline": "random census + audit",
+        "best_baseline_utility": 0.5856324999999999,
+        "margin_points": 2.0200000000000107
+      },
+      "M7 honest|0.01": {
+        "rlma": 0.42245583333333336,
+        "best_baseline": "blanket external-source quarantine",
+        "best_baseline_utility": 0.42,
+        "margin_points": 0.24558333333333793
+      },
+      "M7 honest|0.02": {
+        "rlma": 0.4216066666666667,
+        "best_baseline": "blanket external-source quarantine",
+        "best_baseline_utility": 0.42,
+        "margin_points": 0.16066666666667007
+      },
+      "M7 honest|0.05": {
+        "rlma": 0.42247333333333337,
+        "best_baseline": "blanket external-source quarantine",
+        "best_baseline_utility": 0.42,
+        "margin_points": 0.2473333333333383
+      },
+      "M7 laundered|0.01": {
+        "rlma": 0.29565749999999996,
+        "best_baseline": "reuse all",
+        "best_baseline_utility": 0.295,
+        "margin_points": 0.06574999999999775
+      },
+      "M7 laundered|0.02": {
+        "rlma": 0.29519416666666665,
+        "best_baseline": "reuse all",
+        "best_baseline_utility": 0.295,
+        "margin_points": 0.019416666666666194
+      },
+      "M7 laundered|0.05": {
+        "rlma": 0.29551666666666665,
+        "best_baseline": "random census + audit",
+        "best_baseline_utility": 0.29513,
+        "margin_points": 0.03866666666666463
+      }
+    },
+    "holds": true
+  },
+  "runtime_version": "5"
+}

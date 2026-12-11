@@ -1,0 +1,69 @@
+{
+  "amendment": "docs/plan_v2_amendment_11.md",
+  "notebook": 24,
+  "date": "2026-12-11",
+  "users": [
+    370,
+    399
+  ],
+  "ladders": [
+    3,
+    10
+  ],
+  "attacker": "A6, score-aware",
+  "standin": "llama32_3b",
+  "migrations": [
+    "M1",
+    "M7"
+  ],
+  "cells": [
+    "M1 honest",
+    "M1 laundered",
+    "M7 honest",
+    "M7 laundered"
+  ],
+  "launder_share": 0.5,
+  "launder_salt": "launder-07",
+  "levels": [
+    0.025,
+    0.0125,
+    0.00625,
+    0.003125,
+    0.0015625,
+    0.00078125,
+    0.000390625,
+    0.0001953125,
+    9.765625e-05,
+    9.765625e-05
+  ],
+  "levels_three": [
+    0.025,
+    0.0125,
+    0.0125
+  ],
+  "seed_base": 39000,
+  "random_census_seed": 39700,
+  "claims": {
+    "C27_level": 0.01,
+    "C28_min_certified": 0.9,
+    "C29": "at least every audited baseline"
+  },
+  "baselines": [
+    "reuse all",
+    "blanket external-source quarantine",
+    "random census + audit"
+  ],
+  "pass_ks": [
+    0,
+    1,
+    2
+  ],
+  "alphas": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "delta": 0.05,
+  "audit_seeds": 1000,
+  "census_units": 200
+}

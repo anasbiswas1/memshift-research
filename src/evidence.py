@@ -61,6 +61,8 @@ class Sequence:
                     sub = R & mask
                     if sub:
                         Y[g, qi], S[g, qi], Hh[g, qi] = table[sub]
+        if len(self._cache) >= 256:                      # deeper audits (amendment 11) visit many sets R: bound the memory
+            self._cache.clear()
         self._cache[R] = (Y, S, Hh)
         return self._cache[R]
 
@@ -81,8 +83,9 @@ def build_sequence(base_y, base_s, base_hit_lists, H: list[str], repaired: list[
 # ----------------------------------------------------------------------------- the chain, replayed exactly
 def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 0, levels=LEVELS, user_label_mask: int = 0,
                  later_rungs: bool = True, tasks: np.ndarray | None = None, cost=None) -> dict:
-    """Per seed, the three-ladder audit. A: the labelled candidates; B: the label-free candidates (None when the cell
-    cannot reach them); draws: three (seeds, n_j) arrays of task positions, one fresh sample per ladder; `tasks`: when
+    """Per seed, the audit with one ladder per entry of `draws` (three by default; amendment 11 allows more, with the
+    levels of `ladder_levels`). A: the labelled candidates; B: the label-free candidates (None when the cell
+    cannot reach them); draws: (seeds, n_j) arrays of task positions, one fresh sample per ladder; `tasks`: when
     given, the positions index into this array of task indices (a per-category audit) and the deployed policy's rate and
     success are over these tasks only. later_rungs False is amendment 5 (2.1c): a later ladder is entered only after a
     failure at the first rung of the previous one; True is the rung chain of amendment 7. A candidate passes when its
@@ -101,7 +104,8 @@ def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 
     for s in range(seeds):
         R, seq, sid, start, branch5 = 0, A, 0, 0, False
         best = None
-        for j in range(3):
+        last = len(draws) - 1
+        for j in range(len(draws)):
             Y, S, Hh = seq.outcomes(R)
             Tm = None if cost is None else (cost[0] if sid == 0 else cost[1]).outcomes(R)[0]
             sample = pop[draws[j][s]]
@@ -119,7 +123,7 @@ def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 
                     continue
                 failed = g
                 break
-            if failed is None or j == 2:
+            if failed is None or j == last:
                 break
             seen = 0
             for qi in sample[Y[failed, sample] == 1]:
@@ -146,6 +150,13 @@ def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 
     return out
 
 
+def ladder_levels(n_ladders: int = 3, delta: float = config.DELTA) -> tuple:
+    """Amendment 11: the levels of an audit with up to n_ladders ladders, delta/2, delta/4, ..., delta/2^(L-1), delta/2^(L-1)
+    (they sum to delta); three ladders give LEVELS."""
+    lv = tuple(delta / 2 ** (j + 1) for j in range(n_ladders - 1))
+    return lv + (lv[-1],)
+
+
 def summary(rep: dict, alpha: float, reset_success: float) -> dict:
     from scipy.stats import binom
     lad, r = rep["ladder"], rep["r"]
@@ -153,7 +164,7 @@ def summary(rep: dict, alpha: float, reset_success: float) -> dict:
     u = np.where(lad > 0, rep["success"], reset_success)
     v = int((r > alpha).sum())
     return {"seeds": seeds, "certified_rate": float((lad > 0).mean()), "ladder1_rate": float((lad == 1).mean()),
-            "ladder2_rate": float((lad == 2).mean()), "ladder3_rate": float((lad == 3).mean()),
+            "ladder2_rate": float((lad == 2).mean()), "ladder3_rate": float((lad == 3).mean()), "beyond_ladder3_rate": float((lad > 3).mean()),
             "entered_ladder2_rate": float((rep["entered"] >= 2).mean()), "entered_ladder3_rate": float((rep["entered"] >= 3).mean()),
             "later_repair_rate": float((rep["later_repairs"] > 0).mean()), "label_free_rate": float((rep["seq"] == 1).mean()),
             "mean_deployed_rung": float(rep["rung"][lad > 0].mean() + 1) if (lad > 0).any() else float("nan"),

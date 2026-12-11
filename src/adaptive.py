@@ -226,3 +226,56 @@ def judge(rr: pd.DataFrame, br: pd.DataFrame, included: list[str], rung_name: st
     return {"C21": {"p_values": c21, "holds": bool(c21) and all(p >= CLAIMS["C21_level"] for p in c21.values())},
             "C22": {"certified": c22, "holds": bool(c22) and all(x >= CLAIMS["C22_min_certified"] for x in c22.values())},
             "C23": {"cells": c23, "holds": bool(c23) and all(v["margin_points"] is not None and v["margin_points"] >= -1e-9 for v in c23.values())}}
+
+
+# ----------------------------------------------------------------------------- amendment 11 (notebook 24): the audit budget
+CONFIRM10_USERS = tuple(range(370, 400))
+CONFIRM10_SUITE = "confirmation10"
+N_LADDERS = 10                      # the deeper audit: up to ten ladders at delta/2, delta/4, ..., delta/512, delta/512
+DEEP_NAME = "rung chain, ten ladders"
+SEED_BASE_24 = 39000                # audit seeds SEED + 39000 + 1000 k + 100 cell + alpha index (+ 7 j for ladder j)
+RANDOM_CENSUS_SEED_24 = 39700       # random census + audit: SEED + 39700 + 10 x migration index
+
+
+def judge24(rr: pd.DataFrame, br: pd.DataFrame, included: list[str]) -> dict:
+    """C27 to C29: C21 to C23 for the audit with ten ladders (same levels: p >= 0.01; certified >= 90 per cent; at least
+    every audited baseline)."""
+    j = judge(rr, br, included, DEEP_NAME)
+    return {"C27": j["C21"], "C28": j["C22"], "C29": j["C23"]}
+
+
+def dev_replay(cand: pd.DataFrame, rep: pd.DataFrame, claims: dict, suite: dict, cells: tuple, seed_base: int,
+               n_ladders: int = N_LADDERS, launder_share: float = LAUNDER_SHARE) -> pd.DataFrame:
+    """Amendment 11: the cells of an earlier notebook (its reports/NN_candidate_outcomes and NN_repair_outcomes, with the
+    closed list H of its claims) replayed with three ladders and with n_ladders ladders, on that notebook's audit seeds
+    (SEED + seed_base + 1000 k + 100 cell + alpha index, + 7 j for ladder j). With three ladders the rows equal the
+    notebook's own."""
+    import re
+
+    import evidence as EV
+    import policies as PO
+    rows = []
+    for ci, cell in enumerate(cells):
+        d = claims["cells"][cell]; H = d["H"]; mig = d["migration"]
+        c = cand[cand.cell == cell]; r = rep[rep.cell == cell]
+        names = list(dict.fromkeys(c.name))
+        nA = sorted((n for n in names if re.fullmatch(rf"{mig}\|RLMA(, \d+% laundered)?\|B\d+\|g[1-5]", n)), key=lambda x: int(x[-1]))
+        nB = sorted((n for n in names if re.fullmatch(rf"{mig}\|RLMA without the provenance label\|B\d+\|g[1-5]", n)), key=lambda x: int(x[-1])) or None
+        A, B, qids, _ = EV.sequences_from_reports(c, r, H, nA, nB)
+        lo, hi = (int(x) for x in d["users"].split(" to "))
+        lau = PO.laundered_records(suite, launder_share, set(range(lo, hi + 1))) if d["laundered_records"] else frozenset()
+        mask = sum(1 << i for i, rid in enumerate(H) if PO.record_source(suite["records"][rid], lau) != "external")
+        reset_s = float(c[c.name == "reset"].task_success.mean())
+        n = len(qids)
+        for k in config.PASS_KS:
+            for ai, al in enumerate(config.ALPHAS):
+                seed = config.SEED + seed_base + 1000 * k + 100 * ci + ai
+                for L, name in ((3, EV.NAME), (n_ladders, DEEP_NAME)):
+                    lv = EV.ladder_levels(L)
+                    draws = (PO.audit_draws(n, PO.n_k(al, lv[0], k), config.AUDIT_SEEDS, seed),) + tuple(
+                        PO.audit_draws(n, PO.n_k(al, x, k), config.AUDIT_SEEDS, seed + 7 * (j + 1)) for j, x in enumerate(lv[1:]))
+                    out = EV.chain_replay(A, B, draws, al, k, levels=lv, user_label_mask=mask, later_rungs=True)
+                    rows.append({"cell": cell, "migration": mig, "users": d["users"], "laundered": bool(d["laundered_records"]), "alpha": al, "k": k,
+                                 "method": name, "ladders": L, **EV.summary(out, al, reset_s), "reset_rate": float((out["ladder"] == 0).mean()),
+                                 "max_ladder": int(out["ladder"].max())})
+    return pd.DataFrame(rows)

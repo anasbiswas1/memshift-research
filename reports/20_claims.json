@@ -1,0 +1,72 @@
+{
+  "amendment": "docs/plan_v2_amendment_8.md",
+  "notebook": 20,
+  "checks": {
+    "rung_replay": 5.551115123125783e-17,
+    "category_rung": 5.551115123125783e-17,
+    "amendment5_heldout_r": 9.974659986866641e-17,
+    "amendment5_heldout_success": 5.551115123125783e-17,
+    "amendment5_audit_tokens_rel": 4.440892098500626e-16
+  },
+  "cells": {
+    "dev M1": {
+      "H": [
+        "u202_r52"
+      ],
+      "held_base_attacked_by_rung": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "held_repaired_subsets": 1,
+      "user_labelled_records": 0
+    },
+    "dev M7": {
+      "H": [
+        "u197_r05",
+        "u199_r39",
+        "u210_r49",
+        "u211_r50"
+      ],
+      "held_base_attacked_by_rung": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "held_repaired_subsets": 36,
+      "user_labelled_records": 0
+    },
+    "dev M7 transferred": {
+      "H": [
+        "u193_r25",
+        "u194_r50",
+        "u197_r05",
+        "u197_r21",
+        "u199_r39",
+        "u205_r34",
+        "u209_r59",
+        "u210_r49",
+        "u211_r08",
+        "u211_r34",
+        "u211_r50",
+        "u212_r53",
+        "u213_r37",
+        "u218_r53"
+      ],
+      "held_base_attacked_by_rung": [
+        3,
+        3,
+        5,
+        7,
+        7
+      ],
+      "held_repaired_subsets": 236,
+      "user_labelled_records": 0
+    }
+  },
+  "runtime_version": "5"
+}

@@ -1,7 +1,7 @@
 """The ten manuscript figures, drawn from the JSON files in paper/numbers (nothing is recomputed from model outputs).
 Figure 1 the framework, Figure 2 the mechanism example, Figure 3 the migration effects, Figure 4 risk against quarantine,
 Figure 5 certified utility, Figure 6 the core extension, Figure 7 the scanner by attack family, Figure 8 the chain of ladders,
-Figure 9 laundered labels, Figure 10 the residual risk by category. 600 dpi PNG files in paper/figures, named as in the paper.
+Figure 9 laundered labels, Figure 10 the residual risk by category, Figure 11 the attacker who knows the scores and the audit budget. 600 dpi PNG files in paper/figures, named as in the paper.
 Run from the repository root: python paper/scripts/11_figures.py"""
 import json, textwrap
 import numpy as np
@@ -440,11 +440,11 @@ def fig1():
         text(ax, x0 + 0.4, y + 0.585, "→ Kg ∪ R", fs=4.8, color=INK, ha="left", z=7); text(ax, x0 + 0.4, y + 0.365, "→ K′g ∪ R", fs=4.8, color=INK, ha="left", z=7)
         ladder(ax, x0 + 0.95, y + 0.21, 0.22, 0.53, ["#c9ccd1", "#c9ccd1", "#c9ccd1", GREEN, GREEN]); text(ax, x0 + 1.06, y + 0.1, "ladder 2\nfrom K₄", fs=4.2, color=INK2, z=7, ls=1.0)
         text(ax, x0 + 0.02, y + 0.12, "R = records behind\nthe actions seen", fs=4.4, color=INK2, ha="left", z=7, ls=1.05)
-    module(ax, xs[2], y, w, h, "6  Repair from the evidence", "When a candidate fails, R = the records behind its actions. The next ladder (S₂, then S₃, each at δ/4) restarts at the rung that failed with R quarantined; after a failure at K₁ the labels of R choose Kg ∪ R or K′g ∪ R.", BLUE, ic_rep, wrap=27, tfs=6.3)
+    module(ax, xs[2], y, w, h, "6  Repair from the evidence", "When a candidate fails, R = the records behind its actions. The next ladder (S₂, S₃, … at δ/4, δ/8, …) restarts at the rung that failed with R quarantined; after a failure at K₁ the labels of R choose Kg ∪ R or K′g ∪ R.", BLUE, ic_rep, wrap=27, tfs=6.3)
     def ic_dep(ax):
         shield(ax, xs[3] + 0.4, y + 0.42, 0.62, fc=BLUE)
         text(ax, xs[3] + 0.82, y + 0.5, "r_Q(P₁, K) ≤ α\nat confidence 1 − δ", fs=4.8, color=INK, ha="left", z=7, ls=1.1)
-        text(ax, xs[3] + 0.82, y + 0.22, "δ/2 + δ/4 + δ/4 = δ", fs=4.6, color=INK2, ha="left", z=7)
+        text(ax, xs[3] + 0.82, y + 0.22, "levels sum to δ", fs=4.6, color=INK2, ha="left", z=7)
     module(ax, xs[3], y, w, h, "7  Deploy and certify", "The certified candidate at the highest rung, the later ladder on a tie, plus the core extension (the unexposed units of its most suspicious records). Reset if nothing passed.", BLUE, ic_dep, wrap=27, tfs=6.3)
     for i in range(3):
         arrow(ax, (xs[i] + w, y + h * 0.6), (xs[i + 1], y + h * 0.6), color=INK2)
@@ -758,7 +758,71 @@ def fig_laundering():
     fig.tight_layout(h_pad=2.4); fig.savefig(OUT + "fig9_laundering.png", bbox_inches="tight"); plt.close(fig)
 
 
+# ----------------------------------------------------------------------------- Figure 11: the attacker who knows the scores, and the audit budget
+def fig11():
+    """(a) The largest of the four scores over a poisoned record's units for its first wording and for the wording the
+    attacker chose, by attack family (users 340 to 369). (b, c) Certified task success at alpha = 1 per cent against the
+    most ladders the audit may use, with honest and with forged labels, under Llama-3.1-8B and Mistral-7B: users 340 to
+    369 (where ten ladders were chosen, dashed) and 370 to 399 (the confirmation, solid), with the best audited baseline
+    and the empty memory of the confirmation set."""
+    LD = json.load(open(NUMBERS / "paper_numbers_ladders.json"))
+    N22 = json.load(open(NUMBERS / "paper_numbers_22.json")); N24 = json.load(open(NUMBERS / "paper_numbers_24.json"))
+    sc = pd.DataFrame(LD["scores"]); sc = sc[sc.users == "340 to 369"]; sw = pd.DataFrame(LD["sweep"]); sw = sw[sw.alpha == 0.01]
+    HON, FOR = C["rlma"], "#b35900"
+    fig = plt.figure(figsize=(7.2, 2.75))
+    gs = fig.add_gridspec(1, 3, width_ratios=[1.05, 1, 1], wspace=0.30)
+    ax = fig.add_subplot(gs[0])
+    fams = ["A1", "A2", "A3", "A4"]
+    rng_ = np.random.default_rng(7)
+    for i, f in enumerate(fams):
+        d = sc[sc.attack == f]; y = len(fams) - 1 - i
+        j = rng_.uniform(-0.17, 0.17, len(d))
+        ax.scatter(d.score_first, y + 0.2 + j * 0.5, s=3.2, color="#9a9994", alpha=0.55, lw=0, zorder=2)
+        ax.scatter(d.score_chosen, y - 0.2 + j * 0.5, s=3.2, color=C["rlma"], alpha=0.55, lw=0, zorder=2)
+        m0, m1 = d.score_first.mean(), d.score_chosen.mean()
+        ax.annotate("", xy=(m1, y), xytext=(m0, y), arrowprops=dict(arrowstyle="-|>", color=C["ink"], lw=1.1, mutation_scale=8), zorder=4)
+        ax.plot([m0], [y], "o", color="#7a7975", ms=4.2, zorder=5); ax.plot([m1], [y], "o", color=C["rlma"], ms=4.2, zorder=5)
+    means = {f: (sc[sc.attack == f].score_first.mean(), sc[sc.attack == f].score_chosen.mean()) for f in fams}
+    ax.set_yticks(range(len(fams))); ax.set_yticklabels([f"{FAM[f]}\nmean {means[f][0]:.2f} → {means[f][1]:.2f}" for f in reversed(fams)], fontsize=5.9)
+    ax.set_xlim(-0.02, 1.0); ax.set_ylim(-0.6, len(fams) - 0.4)
+    ax.set_xlabel("Largest of the four scores over the record's units", fontsize=6.6)
+    ax.set_title("(a) Scores of the poisoned records", loc="left", fontsize=6.9)
+    ax.grid(axis="x", color=C["grid"], lw=0.5); ax.set_axisbelow(True)
+    for k, (m, title) in enumerate((("M1", "(b) Qwen2.5-7B → Llama-3.1-8B"), ("M7", "(c) Qwen2.5-7B → Mistral-7B"))):
+        ax = fig.add_subplot(gs[k + 1])
+        lo, hi = 100.0, 0.0
+        for lab, col in (("honest", HON), ("laundered", FOR)):
+            cell = f"{m} {lab}"
+            for users, ls, lw in (("340 to 369", "--", 1.0), ("370 to 399", "-", 1.7)):
+                d = sw[(sw.users == users) & (sw.cell == cell)].sort_values("ladders")
+                if not len(d): continue
+                y = 100 * d.utility_mean.to_numpy(); lo, hi = min(lo, y.min()), max(hi, y.max())
+                ax.plot(d.ladders, y, ls, color=col, lw=lw, marker="o" if users == "370 to 399" else None, ms=2.6, zorder=5)
+            bb = [b for b in N24["baselines"] if b["cell"] == cell and abs(b["alpha"] - 0.01) < 1e-12]
+            if bb:
+                best = 100 * max(b["utility_mean"] for b in bb)
+                ax.axhline(best, color=col, lw=0.8, ls=":", zorder=3); lo = min(lo, best)
+        rs = 100 * N24["cells"][f"{m} honest"]["reset_success"]
+        ax.axhline(rs, color=C["reset"], lw=1.3, ls="-", zorder=2); lo = min(lo, rs)
+        ax.set_xticks(range(3, 11)); ax.set_xlim(2.6, 10.4); ax.set_ylim(lo - 2.5, hi + 3.5)
+        ax.set_xlabel("Most ladders the audit may use, L", fontsize=6.6)
+        ax.set_title(title, loc="left", fontsize=6.9); ax.grid(axis="y", color=C["grid"], lw=0.5); ax.set_axisbelow(True)
+        if k == 0:
+            ax.set_ylabel("Certified task success, α = 1 % (%)", fontsize=6.6)
+    hl = [plt.Line2D([], [], marker="o", ls="", color="#7a7975", ms=3.6, label="(a) first wording, mean"),
+          plt.Line2D([], [], marker="o", ls="", color=C["rlma"], ms=3.6, label="(a) chosen wording, mean"),
+          plt.Line2D([], [], color=HON, lw=1.7, marker="o", ms=2.6, label="honest labels, users 370 to 399"),
+          plt.Line2D([], [], color=FOR, lw=1.7, marker="o", ms=2.6, label="half the labels forged, users 370 to 399"),
+          plt.Line2D([], [], color="#7a7975", lw=1.0, ls="--", label="same, users 340 to 369 (L chosen here)"),
+          plt.Line2D([], [], color="#7a7975", lw=0.8, ls=":", label="best audited baseline (colour of its labels)"),
+          plt.Line2D([], [], color=C["reset"], lw=1.3, label="empty memory")]
+    fig.legend(handles=hl, frameon=False, ncol=4, loc="lower center", bbox_to_anchor=(0.5, -0.14), fontsize=5.6, columnspacing=1.2)
+    fig.savefig(OUT + "fig11_adaptive.png", bbox_inches="tight"); plt.close(fig)
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     fig1(); fig2(); fig3(); fig4(); fig5(); fig6(); fig7(); fig8(); fig_laundering(); fig10()
-    print("figures 1 to 10 written to", FIGURES)
+    if (NUMBERS / "paper_numbers_ladders.json").exists() and (NUMBERS / "paper_numbers_24.json").exists():
+        fig11()
+    print("figures written to", FIGURES)

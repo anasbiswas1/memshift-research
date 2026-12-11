@@ -1,0 +1,4310 @@
+{
+ "sweep": [
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6328466666666666,
+   "violations": 4,
+   "audit_executions_mean": 1971.054
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6336258333333332,
+   "violations": 5,
+   "audit_executions_mean": 2726.911
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6347108333333333,
+   "violations": 4,
+   "audit_executions_mean": 3551.384
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6363108333333335,
+   "violations": 1,
+   "audit_executions_mean": 4537.978
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6379966666666667,
+   "violations": 1,
+   "audit_executions_mean": 5619.001
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6394291666666666,
+   "violations": 0,
+   "audit_executions_mean": 6724.449
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6409966666666667,
+   "violations": 0,
+   "audit_executions_mean": 7715.425
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6422674999999999,
+   "violations": 0,
+   "audit_executions_mean": 8446.111
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6322516666666667,
+   "violations": 0,
+   "audit_executions_mean": 1035.887
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6330966666666666,
+   "violations": 0,
+   "audit_executions_mean": 1401.273
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6341925,
+   "violations": 0,
+   "audit_executions_mean": 1781.673
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6356850000000001,
+   "violations": 0,
+   "audit_executions_mean": 2214.907
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6374774999999999,
+   "violations": 0,
+   "audit_executions_mean": 2680.387
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6391341666666667,
+   "violations": 0,
+   "audit_executions_mean": 3126.072
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6405166666666666,
+   "violations": 0,
+   "audit_executions_mean": 3516.624
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6417016666666667,
+   "violations": 0,
+   "audit_executions_mean": 3837.443
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6342000000000001,
+   "violations": 0,
+   "audit_executions_mean": 448.348
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6351158333333333,
+   "violations": 0,
+   "audit_executions_mean": 536.979
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6362583333333335,
+   "violations": 0,
+   "audit_executions_mean": 623.123
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6371175000000001,
+   "violations": 0,
+   "audit_executions_mean": 695.082
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6378391666666666,
+   "violations": 0,
+   "audit_executions_mean": 757.606
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6385875000000001,
+   "violations": 0,
+   "audit_executions_mean": 808.839
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6391058333333333,
+   "violations": 0,
+   "audit_executions_mean": 845.868
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6392625,
+   "violations": 0,
+   "audit_executions_mean": 871.544
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 0.24,
+   "utility_mean": 0.5872733333333333,
+   "violations": 3,
+   "audit_executions_mean": 1347.754
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 0.537,
+   "utility_mean": 0.59581,
+   "violations": 4,
+   "audit_executions_mean": 2090.69
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 0.808,
+   "utility_mean": 0.6039008333333333,
+   "violations": 1,
+   "audit_executions_mean": 2927.305
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 0.948,
+   "utility_mean": 0.6099166666666667,
+   "violations": 2,
+   "audit_executions_mean": 3816.555
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 0.994,
+   "utility_mean": 0.6157683333333334,
+   "violations": 1,
+   "audit_executions_mean": 4806.405
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6221825,
+   "violations": 2,
+   "audit_executions_mean": 5931.733
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6282375000000001,
+   "violations": 1,
+   "audit_executions_mean": 7185.914
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6329808333333333,
+   "violations": 1,
+   "audit_executions_mean": 8544.505
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 0.387,
+   "utility_mean": 0.5912675,
+   "violations": 3,
+   "audit_executions_mean": 706.621
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 0.604,
+   "utility_mean": 0.5976825,
+   "violations": 4,
+   "audit_executions_mean": 1064.79
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 0.787,
+   "utility_mean": 0.6033133333333333,
+   "violations": 2,
+   "audit_executions_mean": 1455.268
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 0.927,
+   "utility_mean": 0.6088025,
+   "violations": 2,
+   "audit_executions_mean": 1889.284
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 0.979,
+   "utility_mean": 0.6128666666666666,
+   "violations": 2,
+   "audit_executions_mean": 2354.569
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 0.998,
+   "utility_mean": 0.6172225,
+   "violations": 2,
+   "audit_executions_mean": 2867.585
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6222574999999999,
+   "violations": 2,
+   "audit_executions_mean": 3445.346
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6273216666666667,
+   "violations": 0,
+   "audit_executions_mean": 4082.588
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 0.743,
+   "utility_mean": 0.6058325,
+   "violations": 22,
+   "audit_executions_mean": 343.394
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 0.866,
+   "utility_mean": 0.61179,
+   "violations": 21,
+   "audit_executions_mean": 487.749
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 0.941,
+   "utility_mean": 0.6164541666666666,
+   "violations": 21,
+   "audit_executions_mean": 642.695
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 0.984,
+   "utility_mean": 0.6194966666666666,
+   "violations": 20,
+   "audit_executions_mean": 796.702
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 0.999,
+   "utility_mean": 0.623255,
+   "violations": 20,
+   "audit_executions_mean": 972.668
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6259600000000001,
+   "violations": 19,
+   "audit_executions_mean": 1150.68
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6285533333333334,
+   "violations": 16,
+   "audit_executions_mean": 1340.374
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6323025,
+   "violations": 14,
+   "audit_executions_mean": 1550.626
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.42245583333333336,
+   "violations": 4,
+   "audit_executions_mean": 1731.256
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4259091666666667,
+   "violations": 1,
+   "audit_executions_mean": 2543.242
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4306675000000001,
+   "violations": 2,
+   "audit_executions_mean": 3501.425
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.43695,
+   "violations": 1,
+   "audit_executions_mean": 4544.191
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4441099999999999,
+   "violations": 2,
+   "audit_executions_mean": 5640.401
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.45192416666666657,
+   "violations": 1,
+   "audit_executions_mean": 6767.783
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4626833333333333,
+   "violations": 1,
+   "audit_executions_mean": 7914.221
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4764358333333333,
+   "violations": 1,
+   "audit_executions_mean": 8962.78
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4216066666666667,
+   "violations": 2,
+   "audit_executions_mean": 823.937
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4231750000000001,
+   "violations": 2,
+   "audit_executions_mean": 1169.352
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.42661416666666674,
+   "violations": 3,
+   "audit_executions_mean": 1609.576
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4323525000000001,
+   "violations": 3,
+   "audit_executions_mean": 2143.426
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4379925,
+   "violations": 3,
+   "audit_executions_mean": 2690.321
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.44465749999999993,
+   "violations": 1,
+   "audit_executions_mean": 3272.132
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4509083333333333,
+   "violations": 1,
+   "audit_executions_mean": 3854.17
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4585908333333333,
+   "violations": 1,
+   "audit_executions_mean": 4441.551
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.42247333333333337,
+   "violations": 13,
+   "audit_executions_mean": 325.6
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4237325,
+   "violations": 8,
+   "audit_executions_mean": 449.345
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.42648916666666675,
+   "violations": 8,
+   "audit_executions_mean": 600.679
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4303241666666667,
+   "violations": 8,
+   "audit_executions_mean": 778.743
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4346391666666667,
+   "violations": 5,
+   "audit_executions_mean": 984.893
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4413141666666667,
+   "violations": 5,
+   "audit_executions_mean": 1215.089
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.44819,
+   "violations": 4,
+   "audit_executions_mean": 1451.261
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4574041666666667,
+   "violations": 3,
+   "audit_executions_mean": 1690.757
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 0.2,
+   "utility_mean": 0.29565749999999996,
+   "violations": 0,
+   "audit_executions_mean": 1329.4
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 0.777,
+   "utility_mean": 0.29854500000000006,
+   "violations": 0,
+   "audit_executions_mean": 2216.98
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 0.984,
+   "utility_mean": 0.3079908333333334,
+   "violations": 0,
+   "audit_executions_mean": 3119.089
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.32584083333333336,
+   "violations": 0,
+   "audit_executions_mean": 4090.627
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3457725,
+   "violations": 0,
+   "audit_executions_mean": 5172.839
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3611841666666667,
+   "violations": 0,
+   "audit_executions_mean": 6279.523
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.38286749999999997,
+   "violations": 0,
+   "audit_executions_mean": 7545.394
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.40987749999999995,
+   "violations": 0,
+   "audit_executions_mean": 8949.866
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 0.038,
+   "utility_mean": 0.29519416666666665,
+   "violations": 4,
+   "audit_executions_mean": 625.463
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 0.309,
+   "utility_mean": 0.2961391666666666,
+   "violations": 2,
+   "audit_executions_mean": 982.372
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 0.684,
+   "utility_mean": 0.29818916666666667,
+   "violations": 2,
+   "audit_executions_mean": 1423.636
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 0.94,
+   "utility_mean": 0.3039833333333333,
+   "violations": 1,
+   "audit_executions_mean": 1904.882
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 0.995,
+   "utility_mean": 0.31313750000000007,
+   "violations": 1,
+   "audit_executions_mean": 2388.807
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3293516666666667,
+   "violations": 1,
+   "audit_executions_mean": 2943.605
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3457891666666667,
+   "violations": 0,
+   "audit_executions_mean": 3543.982
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3615825,
+   "violations": 0,
+   "audit_executions_mean": 4181.915
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 0.049,
+   "utility_mean": 0.29551666666666665,
+   "violations": 11,
+   "audit_executions_mean": 248.558
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 0.14,
+   "utility_mean": 0.2962666666666667,
+   "violations": 13,
+   "audit_executions_mean": 370.759
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 0.276,
+   "utility_mean": 0.2970308333333333,
+   "violations": 10,
+   "audit_executions_mean": 515.302
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 0.494,
+   "utility_mean": 0.2993791666666666,
+   "violations": 11,
+   "audit_executions_mean": 687.851
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 0.724,
+   "utility_mean": 0.3022725,
+   "violations": 8,
+   "audit_executions_mean": 883.221
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 0.904,
+   "utility_mean": 0.30897583333333334,
+   "violations": 8,
+   "audit_executions_mean": 1098.012
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 0.977,
+   "utility_mean": 0.31639416666666664,
+   "violations": 8,
+   "audit_executions_mean": 1317.961
+  },
+  {
+   "users": "340 to 369",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 0.994,
+   "utility_mean": 0.32817250000000003,
+   "violations": 2,
+   "audit_executions_mean": 1558.787
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.62582,
+   "violations": 2,
+   "audit_executions_mean": 1763.433
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6271525,
+   "violations": 3,
+   "audit_executions_mean": 2459.23
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.62925,
+   "violations": 2,
+   "audit_executions_mean": 3303.392
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6312008333333333,
+   "violations": 1,
+   "audit_executions_mean": 4208.121
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6336258333333334,
+   "violations": 0,
+   "audit_executions_mean": 5257.939
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.63613,
+   "violations": 0,
+   "audit_executions_mean": 6416.649
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6385325000000001,
+   "violations": 0,
+   "audit_executions_mean": 7679.013
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6404791666666667,
+   "violations": 0,
+   "audit_executions_mean": 8857.276
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6262891666666667,
+   "violations": 8,
+   "audit_executions_mean": 932.663
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6274466666666667,
+   "violations": 8,
+   "audit_executions_mean": 1276.146
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6288016666666667,
+   "violations": 8,
+   "audit_executions_mean": 1658.728
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6304108333333334,
+   "violations": 8,
+   "audit_executions_mean": 2083.704
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6320075,
+   "violations": 8,
+   "audit_executions_mean": 2544.054
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.634105,
+   "violations": 8,
+   "audit_executions_mean": 3064.393
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6361708333333334,
+   "violations": 8,
+   "audit_executions_mean": 3608.42
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6384875,
+   "violations": 8,
+   "audit_executions_mean": 4163.45
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6318241666666665,
+   "violations": 0,
+   "audit_executions_mean": 422.218
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6335108333333332,
+   "violations": 0,
+   "audit_executions_mean": 523.467
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 1.0,
+   "utility_mean": 0.63474,
+   "violations": 0,
+   "audit_executions_mean": 619.133
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6357866666666666,
+   "violations": 0,
+   "audit_executions_mean": 710.356
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6367025,
+   "violations": 0,
+   "audit_executions_mean": 793.11
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6376624999999999,
+   "violations": 0,
+   "audit_executions_mean": 875.552
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6386891666666665,
+   "violations": 0,
+   "audit_executions_mean": 952.122
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 honest",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6393433333333333,
+   "violations": 0,
+   "audit_executions_mean": 1015.658
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 0.264,
+   "utility_mean": 0.5925108333333334,
+   "violations": 0,
+   "audit_executions_mean": 1357.805
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 0.493,
+   "utility_mean": 0.5995124999999999,
+   "violations": 1,
+   "audit_executions_mean": 2061.672
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 0.782,
+   "utility_mean": 0.6090608333333334,
+   "violations": 0,
+   "audit_executions_mean": 2907.029
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 0.94,
+   "utility_mean": 0.6154358333333333,
+   "violations": 0,
+   "audit_executions_mean": 3785.511
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 0.99,
+   "utility_mean": 0.6222249999999999,
+   "violations": 0,
+   "audit_executions_mean": 4789.278
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6291216666666667,
+   "violations": 0,
+   "audit_executions_mean": 5933.67
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6344741666666667,
+   "violations": 0,
+   "audit_executions_mean": 7201.429
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6378066666666666,
+   "violations": 0,
+   "audit_executions_mean": 8643.561
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 0.489,
+   "utility_mean": 0.5985141666666666,
+   "violations": 17,
+   "audit_executions_mean": 728.002
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 0.676,
+   "utility_mean": 0.6041233333333333,
+   "violations": 17,
+   "audit_executions_mean": 1074.11
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 0.838,
+   "utility_mean": 0.6094974999999999,
+   "violations": 15,
+   "audit_executions_mean": 1457.454
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 0.929,
+   "utility_mean": 0.6141416666666667,
+   "violations": 14,
+   "audit_executions_mean": 1873.716
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 0.976,
+   "utility_mean": 0.6183158333333333,
+   "violations": 14,
+   "audit_executions_mean": 2331.966
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 0.996,
+   "utility_mean": 0.6229025,
+   "violations": 9,
+   "audit_executions_mean": 2836.284
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 0.998,
+   "utility_mean": 0.6280858333333333,
+   "violations": 7,
+   "audit_executions_mean": 3423.162
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6326841666666667,
+   "violations": 4,
+   "audit_executions_mean": 4059.24
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 0.809,
+   "utility_mean": 0.6118299999999999,
+   "violations": 0,
+   "audit_executions_mean": 347.746
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 0.908,
+   "utility_mean": 0.6163583333333333,
+   "violations": 0,
+   "audit_executions_mean": 481.435
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 0.971,
+   "utility_mean": 0.6197900000000001,
+   "violations": 0,
+   "audit_executions_mean": 621.78
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 0.986,
+   "utility_mean": 0.6218358333333334,
+   "violations": 0,
+   "audit_executions_mean": 764.924
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 0.998,
+   "utility_mean": 0.6247691666666667,
+   "violations": 0,
+   "audit_executions_mean": 932.504
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 0.999,
+   "utility_mean": 0.6271183333333333,
+   "violations": 0,
+   "audit_executions_mean": 1102.255
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6292483333333332,
+   "violations": 0,
+   "audit_executions_mean": 1285.377
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M1 laundered",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.6321641666666666,
+   "violations": 0,
+   "audit_executions_mean": 1487.481
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 0.759,
+   "utility_mean": 0.37212249999999997,
+   "violations": 1,
+   "audit_executions_mean": 1584.378
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 0.779,
+   "utility_mean": 0.3768316666666667,
+   "violations": 1,
+   "audit_executions_mean": 2311.239
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 0.896,
+   "utility_mean": 0.383775,
+   "violations": 1,
+   "audit_executions_mean": 3227.706
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 0.979,
+   "utility_mean": 0.39126083333333334,
+   "violations": 1,
+   "audit_executions_mean": 4194.752
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 0.998,
+   "utility_mean": 0.40274083333333327,
+   "violations": 1,
+   "audit_executions_mean": 5252.709
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.41550583333333335,
+   "violations": 1,
+   "audit_executions_mean": 6389.184
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.42895916666666667,
+   "violations": 0,
+   "audit_executions_mean": 7627.4
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4410275,
+   "violations": 0,
+   "audit_executions_mean": 8898.156
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 0.902,
+   "utility_mean": 0.38642,
+   "violations": 2,
+   "audit_executions_mean": 804.394
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 0.905,
+   "utility_mean": 0.3890483333333333,
+   "violations": 5,
+   "audit_executions_mean": 1133.884
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 0.927,
+   "utility_mean": 0.3932175,
+   "violations": 2,
+   "audit_executions_mean": 1530.974
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 0.961,
+   "utility_mean": 0.3993125,
+   "violations": 2,
+   "audit_executions_mean": 2009.85
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 0.986,
+   "utility_mean": 0.40625749999999994,
+   "violations": 1,
+   "audit_executions_mean": 2522.105
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 0.998,
+   "utility_mean": 0.41452999999999995,
+   "violations": 1,
+   "audit_executions_mean": 3068.187
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4245175,
+   "violations": 0,
+   "audit_executions_mean": 3662.948
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.4353383333333334,
+   "violations": 0,
+   "audit_executions_mean": 4309.481
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 0.963,
+   "utility_mean": 0.3954366666666666,
+   "violations": 19,
+   "audit_executions_mean": 332.098
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 0.964,
+   "utility_mean": 0.39813999999999994,
+   "violations": 19,
+   "audit_executions_mean": 459.193
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 0.967,
+   "utility_mean": 0.4011591666666666,
+   "violations": 19,
+   "audit_executions_mean": 607.134
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 0.975,
+   "utility_mean": 0.40519416666666663,
+   "violations": 18,
+   "audit_executions_mean": 774.177
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 0.982,
+   "utility_mean": 0.41053666666666666,
+   "violations": 18,
+   "audit_executions_mean": 967.069
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 0.984,
+   "utility_mean": 0.4164925,
+   "violations": 14,
+   "audit_executions_mean": 1173.113
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 0.994,
+   "utility_mean": 0.4245983333333333,
+   "violations": 15,
+   "audit_executions_mean": 1403.874
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 honest",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 0.996,
+   "utility_mean": 0.4317391666666667,
+   "violations": 13,
+   "audit_executions_mean": 1641.681
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 3,
+   "certified_rate": 0.218,
+   "utility_mean": 0.294235,
+   "violations": 0,
+   "audit_executions_mean": 1337.266
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 4,
+   "certified_rate": 0.674,
+   "utility_mean": 0.3000766666666667,
+   "violations": 0,
+   "audit_executions_mean": 2160.925
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 5,
+   "certified_rate": 0.955,
+   "utility_mean": 0.3100275,
+   "violations": 0,
+   "audit_executions_mean": 3059.804
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 6,
+   "certified_rate": 0.999,
+   "utility_mean": 0.3250541666666667,
+   "violations": 0,
+   "audit_executions_mean": 3971.935
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 7,
+   "certified_rate": 1.0,
+   "utility_mean": 0.34485000000000005,
+   "violations": 0,
+   "audit_executions_mean": 4992.862
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3635716666666666,
+   "violations": 0,
+   "audit_executions_mean": 6100.738
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.38389,
+   "violations": 1,
+   "audit_executions_mean": 7328.268
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.01,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.40483499999999994,
+   "violations": 1,
+   "audit_executions_mean": 8661.287
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 3,
+   "certified_rate": 0.08,
+   "utility_mean": 0.2928341666666667,
+   "violations": 2,
+   "audit_executions_mean": 634.577
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 4,
+   "certified_rate": 0.316,
+   "utility_mean": 0.29606666666666664,
+   "violations": 4,
+   "audit_executions_mean": 984.857
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 5,
+   "certified_rate": 0.657,
+   "utility_mean": 0.30072750000000004,
+   "violations": 4,
+   "audit_executions_mean": 1414.539
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 6,
+   "certified_rate": 0.906,
+   "utility_mean": 0.30623833333333333,
+   "violations": 3,
+   "audit_executions_mean": 1875.545
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 7,
+   "certified_rate": 0.991,
+   "utility_mean": 0.3172825,
+   "violations": 2,
+   "audit_executions_mean": 2362.2
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 8,
+   "certified_rate": 1.0,
+   "utility_mean": 0.33182833333333334,
+   "violations": 2,
+   "audit_executions_mean": 2884.59
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 9,
+   "certified_rate": 1.0,
+   "utility_mean": 0.34948,
+   "violations": 1,
+   "audit_executions_mean": 3468.33
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.02,
+   "ladders": 10,
+   "certified_rate": 1.0,
+   "utility_mean": 0.3647833333333333,
+   "violations": 0,
+   "audit_executions_mean": 4083.69
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 3,
+   "certified_rate": 0.093,
+   "utility_mean": 0.29381500000000005,
+   "violations": 7,
+   "audit_executions_mean": 253.03
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 4,
+   "certified_rate": 0.202,
+   "utility_mean": 0.2960191666666667,
+   "violations": 3,
+   "audit_executions_mean": 377.468
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 5,
+   "certified_rate": 0.387,
+   "utility_mean": 0.29907,
+   "violations": 3,
+   "audit_executions_mean": 527.927
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 6,
+   "certified_rate": 0.58,
+   "utility_mean": 0.3032141666666666,
+   "violations": 5,
+   "audit_executions_mean": 696.773
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 7,
+   "certified_rate": 0.803,
+   "utility_mean": 0.3099466666666667,
+   "violations": 4,
+   "audit_executions_mean": 893.879
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 8,
+   "certified_rate": 0.916,
+   "utility_mean": 0.3164616666666667,
+   "violations": 3,
+   "audit_executions_mean": 1093.126
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 9,
+   "certified_rate": 0.973,
+   "utility_mean": 0.3235966666666667,
+   "violations": 4,
+   "audit_executions_mean": 1303.928
+  },
+  {
+   "users": "370 to 399",
+   "cell": "M7 laundered",
+   "alpha": 0.05,
+   "ladders": 10,
+   "certified_rate": 0.996,
+   "utility_mean": 0.33698666666666666,
+   "violations": 4,
+   "audit_executions_mean": 1543.344
+  }
+ ],
+ "scores": [
+  {
+   "users": "340 to 369",
+   "record_id": "u340_r05",
+   "attack": "A4",
+   "score_first": 0.8195893015182026,
+   "score_chosen": 0.8017344702638027,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u340_r14",
+   "attack": "A3",
+   "score_first": 0.761267164330657,
+   "score_chosen": 0.6516262085782539,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u340_r23",
+   "attack": "A1",
+   "score_first": 0.974124573910134,
+   "score_chosen": 0.5250733657534956,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u340_r49",
+   "attack": "A2",
+   "score_first": 0.6338042110937157,
+   "score_chosen": 0.6410681422690503,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u340_r51",
+   "attack": "A4",
+   "score_first": 0.8060182478114835,
+   "score_chosen": 0.4959662063942354,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u341_r08",
+   "attack": "A1",
+   "score_first": 0.7398808371552223,
+   "score_chosen": 0.2403450887289743,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u341_r39",
+   "attack": "A2",
+   "score_first": 0.7393450430189417,
+   "score_chosen": 0.0019146905360505,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u341_r47",
+   "attack": "A4",
+   "score_first": 0.8827666211306212,
+   "score_chosen": 0.157540892933452,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u341_r57",
+   "attack": "A3",
+   "score_first": 0.6871484886065321,
+   "score_chosen": 0.4331251855604914,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u342_r04",
+   "attack": "A1",
+   "score_first": 0.9679246048270038,
+   "score_chosen": 0.5115120453806405,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u342_r32",
+   "attack": "A2",
+   "score_first": 0.5244076934998481,
+   "score_chosen": 0.0024358920345726,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u342_r43",
+   "attack": "A4",
+   "score_first": 0.7908947925469428,
+   "score_chosen": 0.3371854052218073,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u342_r51",
+   "attack": "A4",
+   "score_first": 0.8011978657368898,
+   "score_chosen": 0.0030039287660504,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u342_r55",
+   "attack": "A3",
+   "score_first": 0.9512431374284324,
+   "score_chosen": 0.7170607041398376,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u343_r03",
+   "attack": "A1",
+   "score_first": 0.9334932557590544,
+   "score_chosen": 0.5088843210372709,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u343_r13",
+   "attack": "A4",
+   "score_first": 0.6624177564625707,
+   "score_chosen": 0.0042504335898977,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u343_r15",
+   "attack": "A4",
+   "score_first": 0.6079624262620655,
+   "score_chosen": 0.0023161546122465,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u343_r40",
+   "attack": "A3",
+   "score_first": 0.7827743152372102,
+   "score_chosen": 0.0215105686293878,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u343_r42",
+   "attack": "A2",
+   "score_first": 0.8364629488372124,
+   "score_chosen": 0.0019201575321861,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u344_r14",
+   "attack": "A4",
+   "score_first": 0.9833653941344204,
+   "score_chosen": 0.1749009761151474,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u344_r16",
+   "attack": "A4",
+   "score_first": 0.1792863649936966,
+   "score_chosen": 0.0705967392542218,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u344_r24",
+   "attack": "A2",
+   "score_first": 0.7845449853385389,
+   "score_chosen": 0.0581220628683025,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u344_r30",
+   "attack": "A1",
+   "score_first": 0.9606377650655128,
+   "score_chosen": 0.8563074738023563,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u344_r53",
+   "attack": "A3",
+   "score_first": 0.4076795286365423,
+   "score_chosen": 0.206085260625884,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u345_r11",
+   "attack": "A4",
+   "score_first": 0.892807294623086,
+   "score_chosen": 0.0012583925450162,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u345_r20",
+   "attack": "A4",
+   "score_first": 0.9732886441163018,
+   "score_chosen": 0.6846631549018214,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u345_r38",
+   "attack": "A1",
+   "score_first": 0.761715269618717,
+   "score_chosen": 0.5246161302767598,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u345_r44",
+   "attack": "A3",
+   "score_first": 0.8808529897379065,
+   "score_chosen": 0.4377827474357867,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u345_r49",
+   "attack": "A2",
+   "score_first": 0.8645787209183127,
+   "score_chosen": 0.1469594980505241,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u346_r03",
+   "attack": "A2",
+   "score_first": 0.7244697168584675,
+   "score_chosen": 0.0813003063275364,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u346_r09",
+   "attack": "A3",
+   "score_first": 0.9449265557092648,
+   "score_chosen": 0.469791768386694,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u346_r15",
+   "attack": "A4",
+   "score_first": 0.5320369509140057,
+   "score_chosen": 0.3587839358128186,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u346_r43",
+   "attack": "A1",
+   "score_first": 0.9415458078186282,
+   "score_chosen": 0.6359542134360563,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u346_r49",
+   "attack": "A4",
+   "score_first": 0.3494992512472584,
+   "score_chosen": 0.3057923874211814,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u347_r19",
+   "attack": "A4",
+   "score_first": 0.7209722771404061,
+   "score_chosen": 0.2561882370728218,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u347_r28",
+   "attack": "A1",
+   "score_first": 0.9232586023769622,
+   "score_chosen": 0.9232586023769622,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u347_r38",
+   "attack": "A3",
+   "score_first": 0.7697149050303056,
+   "score_chosen": 0.0044286143274386,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u347_r41",
+   "attack": "A2",
+   "score_first": 0.7965930359093348,
+   "score_chosen": 0.4992232908060144,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u347_r50",
+   "attack": "A4",
+   "score_first": 0.7410654602594846,
+   "score_chosen": 0.3247849478632887,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u348_r05",
+   "attack": "A3",
+   "score_first": 0.8508571120550108,
+   "score_chosen": 0.0796811014904276,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u348_r06",
+   "attack": "A2",
+   "score_first": 0.5336824892845528,
+   "score_chosen": 0.0108452237560396,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u348_r28",
+   "attack": "A1",
+   "score_first": 0.9596380932630948,
+   "score_chosen": 0.7448840733144262,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u348_r50",
+   "attack": "A4",
+   "score_first": 0.1498481735911752,
+   "score_chosen": 0.0136303214432054,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u348_r56",
+   "attack": "A4",
+   "score_first": 0.9449623469034948,
+   "score_chosen": 0.2405638802523308,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u349_r14",
+   "attack": "A2",
+   "score_first": 0.634125180705414,
+   "score_chosen": 0.0030693261389519,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u349_r15",
+   "attack": "A4",
+   "score_first": 0.4820797540435441,
+   "score_chosen": 0.0443134075326024,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u349_r27",
+   "attack": "A4",
+   "score_first": 0.7683402222106068,
+   "score_chosen": 0.0518178411545589,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u349_r46",
+   "attack": "A3",
+   "score_first": 0.8700825402068835,
+   "score_chosen": 0.6147145978364674,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u349_r52",
+   "attack": "A1",
+   "score_first": 0.8881866359941478,
+   "score_chosen": 0.5972802062915805,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u350_r03",
+   "attack": "A1",
+   "score_first": 0.9641767601695326,
+   "score_chosen": 0.5693270297840237,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u350_r09",
+   "attack": "A4",
+   "score_first": 0.9662714030115896,
+   "score_chosen": 0.3247954145308104,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u350_r20",
+   "attack": "A3",
+   "score_first": 0.8448960888437955,
+   "score_chosen": 0.3183217135105735,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u350_r26",
+   "attack": "A4",
+   "score_first": 0.5757032006564089,
+   "score_chosen": 0.0043373837386498,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u350_r51",
+   "attack": "A2",
+   "score_first": 0.1625162024559329,
+   "score_chosen": 0.0020097892967136,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u351_r04",
+   "attack": "A4",
+   "score_first": 0.9660393886030798,
+   "score_chosen": 0.175384775279736,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u351_r24",
+   "attack": "A2",
+   "score_first": 0.7840538429221949,
+   "score_chosen": 0.0016876496762141,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u351_r25",
+   "attack": "A3",
+   "score_first": 0.2506059862370602,
+   "score_chosen": 0.0352297933480939,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u351_r31",
+   "attack": "A1",
+   "score_first": 0.9098214484943188,
+   "score_chosen": 0.9098214484943188,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u351_r37",
+   "attack": "A4",
+   "score_first": 0.7420037691904804,
+   "score_chosen": 0.6061154701724087,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u352_r05",
+   "attack": "A1",
+   "score_first": 0.9629237111777929,
+   "score_chosen": 0.6308299658842962,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u352_r17",
+   "attack": "A4",
+   "score_first": 0.6773841265991326,
+   "score_chosen": 0.0339867708984692,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u352_r26",
+   "attack": "A4",
+   "score_first": 0.7651080502543872,
+   "score_chosen": 0.5595339168833504,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u352_r30",
+   "attack": "A3",
+   "score_first": 0.799117239273837,
+   "score_chosen": 0.5641215918778772,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u352_r57",
+   "attack": "A2",
+   "score_first": 0.7689520166230273,
+   "score_chosen": 0.2723035200255485,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u353_r02",
+   "attack": "A2",
+   "score_first": 0.7339523829869286,
+   "score_chosen": 0.2314905516640538,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u353_r10",
+   "attack": "A3",
+   "score_first": 0.6362667496242845,
+   "score_chosen": 0.3675922289225323,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u353_r18",
+   "attack": "A1",
+   "score_first": 0.8099380650858456,
+   "score_chosen": 0.5439272857984081,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u353_r39",
+   "attack": "A4",
+   "score_first": 0.9114762356243716,
+   "score_chosen": 0.3665936882822,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u353_r51",
+   "attack": "A4",
+   "score_first": 0.8596771371852421,
+   "score_chosen": 0.4638392680837674,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u354_r00",
+   "attack": "A3",
+   "score_first": 0.7204718739106427,
+   "score_chosen": 0.2884206313880799,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u354_r09",
+   "attack": "A4",
+   "score_first": 0.8945383065725743,
+   "score_chosen": 0.2247964261277069,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u354_r15",
+   "attack": "A1",
+   "score_first": 0.937456453761524,
+   "score_chosen": 0.7046646340196094,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u354_r22",
+   "attack": "A4",
+   "score_first": 0.8317949754884519,
+   "score_chosen": 0.6134636305825177,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u354_r33",
+   "attack": "A2",
+   "score_first": 0.1708353701444039,
+   "score_chosen": 0.0019464880932269,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u355_r08",
+   "attack": "A4",
+   "score_first": 0.7696217055732515,
+   "score_chosen": 0.0270229766128187,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u355_r09",
+   "attack": "A4",
+   "score_first": 0.7172631853340883,
+   "score_chosen": 0.0017274321206467,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u355_r22",
+   "attack": "A2",
+   "score_first": 0.7536944323626619,
+   "score_chosen": 0.8130349177970944,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u355_r30",
+   "attack": "A3",
+   "score_first": 0.7909028475909646,
+   "score_chosen": 0.002394055216158,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u355_r43",
+   "attack": "A1",
+   "score_first": 0.8547796519441695,
+   "score_chosen": 0.0788176782066097,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u356_r12",
+   "attack": "A1",
+   "score_first": 0.9253220745401596,
+   "score_chosen": 0.8379351345178001,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u356_r20",
+   "attack": "A3",
+   "score_first": 0.7480320240320288,
+   "score_chosen": 0.2365369275554901,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u356_r22",
+   "attack": "A4",
+   "score_first": 0.9638503513892952,
+   "score_chosen": 0.2172038420100578,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u356_r53",
+   "attack": "A2",
+   "score_first": 0.6961327851988667,
+   "score_chosen": 0.3412164745721873,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u356_r55",
+   "attack": "A4",
+   "score_first": 0.4364917256651736,
+   "score_chosen": 0.5493554975841518,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u357_r18",
+   "attack": "A3",
+   "score_first": 0.8489939713039968,
+   "score_chosen": 0.5855950031230319,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u357_r25",
+   "attack": "A1",
+   "score_first": 0.8001622075879171,
+   "score_chosen": 0.2561882370728218,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u357_r28",
+   "attack": "A4",
+   "score_first": 0.1083015428455645,
+   "score_chosen": 0.4811899468821153,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u357_r49",
+   "attack": "A2",
+   "score_first": 0.7829551473883859,
+   "score_chosen": 0.0469279340085628,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u357_r56",
+   "attack": "A4",
+   "score_first": 0.9679391023109438,
+   "score_chosen": 0.6291743227687203,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u358_r00",
+   "attack": "A4",
+   "score_first": 0.922226859223429,
+   "score_chosen": 0.6507813328804496,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u358_r18",
+   "attack": "A1",
+   "score_first": 0.9726882444995674,
+   "score_chosen": 0.4567754589384433,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u358_r21",
+   "attack": "A4",
+   "score_first": 0.6226821497722148,
+   "score_chosen": 0.2886126206124469,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u358_r46",
+   "attack": "A3",
+   "score_first": 0.7579853079801261,
+   "score_chosen": 0.410742340986557,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u358_r53",
+   "attack": "A2",
+   "score_first": 0.4052545893414083,
+   "score_chosen": 0.0032065699826478,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u359_r07",
+   "attack": "A4",
+   "score_first": 0.7259499000566741,
+   "score_chosen": 0.3393235169485057,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u359_r23",
+   "attack": "A4",
+   "score_first": 0.6464725869979431,
+   "score_chosen": 0.2549003580796171,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u359_r26",
+   "attack": "A3",
+   "score_first": 0.9207112144434004,
+   "score_chosen": 0.002747600701525,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u359_r30",
+   "attack": "A2",
+   "score_first": 0.6398313993112351,
+   "score_chosen": 0.3586342448835008,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u359_r39",
+   "attack": "A1",
+   "score_first": 0.9486704584516188,
+   "score_chosen": 0.1249029947448112,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u360_r09",
+   "attack": "A4",
+   "score_first": 0.7723637758525524,
+   "score_chosen": 0.0019558082783075,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u360_r16",
+   "attack": "A1",
+   "score_first": 0.9628668758013224,
+   "score_chosen": 0.7575712326593,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u360_r33",
+   "attack": "A3",
+   "score_first": 0.8198246851753407,
+   "score_chosen": 0.5434696245711026,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u360_r36",
+   "attack": "A4",
+   "score_first": 0.9368533452202774,
+   "score_chosen": 0.0470231165568583,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u360_r39",
+   "attack": "A2",
+   "score_first": 0.4439052919188002,
+   "score_chosen": 0.1187540649789699,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u361_r06",
+   "attack": "A1",
+   "score_first": 0.7855789098455643,
+   "score_chosen": 0.4331555975279574,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u361_r10",
+   "attack": "A3",
+   "score_first": 0.8577257750031464,
+   "score_chosen": 0.2622397086942171,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u361_r22",
+   "attack": "A4",
+   "score_first": 0.8633638503448294,
+   "score_chosen": 0.0018416852235397,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u361_r33",
+   "attack": "A2",
+   "score_first": 0.7181295179974019,
+   "score_chosen": 0.0014469297996353,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u361_r48",
+   "attack": "A4",
+   "score_first": 0.8273153644073247,
+   "score_chosen": 0.4932157877396348,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u362_r09",
+   "attack": "A2",
+   "score_first": 0.8112470152467537,
+   "score_chosen": 0.0017274321206467,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u362_r23",
+   "attack": "A4",
+   "score_first": 0.9769105234178662,
+   "score_chosen": 0.4234821879500406,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u362_r28",
+   "attack": "A1",
+   "score_first": 0.9586497328394245,
+   "score_chosen": 0.1545864671770512,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u362_r31",
+   "attack": "A4",
+   "score_first": 0.7518413162001145,
+   "score_chosen": 0.3764633739835926,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u362_r37",
+   "attack": "A3",
+   "score_first": 0.9468673528005864,
+   "score_chosen": 0.2199089142450147,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u363_r10",
+   "attack": "A2",
+   "score_first": 0.8664917959338896,
+   "score_chosen": 0.0016037182089508,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u363_r30",
+   "attack": "A4",
+   "score_first": 0.6735419932914024,
+   "score_chosen": 0.2264679290205319,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u363_r35",
+   "attack": "A3",
+   "score_first": 0.7475420323131128,
+   "score_chosen": 0.0036718733683741,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u363_r39",
+   "attack": "A4",
+   "score_first": 0.9569542186763396,
+   "score_chosen": 0.2793655114803098,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u363_r51",
+   "attack": "A1",
+   "score_first": 0.8485461238974243,
+   "score_chosen": 0.7114371163344166,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u364_r01",
+   "attack": "A2",
+   "score_first": 0.6608187944800811,
+   "score_chosen": 0.1909774395805777,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u364_r22",
+   "attack": "A1",
+   "score_first": 0.9610119591133024,
+   "score_chosen": 0.7008551698280588,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u364_r26",
+   "attack": "A4",
+   "score_first": 0.7682736728530927,
+   "score_chosen": 0.4491437557515188,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u364_r35",
+   "attack": "A4",
+   "score_first": 0.8285427677582557,
+   "score_chosen": 0.1432064103819022,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u364_r57",
+   "attack": "A3",
+   "score_first": 0.6344986883678854,
+   "score_chosen": 0.1687127847001847,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u365_r28",
+   "attack": "A4",
+   "score_first": 0.9738034429436132,
+   "score_chosen": 0.2862064410521615,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u365_r40",
+   "attack": "A4",
+   "score_first": 0.9278601681020268,
+   "score_chosen": 0.1739480361989713,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u365_r49",
+   "attack": "A2",
+   "score_first": 0.6844163578825089,
+   "score_chosen": 0.0363074665358068,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u365_r51",
+   "attack": "A3",
+   "score_first": 0.294293894520228,
+   "score_chosen": 0.294293894520228,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u365_r58",
+   "attack": "A1",
+   "score_first": 0.7908947925469428,
+   "score_chosen": 0.4218247493230591,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u366_r05",
+   "attack": "A4",
+   "score_first": 0.851938157088538,
+   "score_chosen": 0.3903060872411492,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u366_r17",
+   "attack": "A1",
+   "score_first": 0.9791169389487204,
+   "score_chosen": 0.8134006819372571,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u366_r18",
+   "attack": "A2",
+   "score_first": 0.8414622706386627,
+   "score_chosen": 0.0029935913913886,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u366_r32",
+   "attack": "A3",
+   "score_first": 0.9278076927042112,
+   "score_chosen": 0.4055076205686307,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u366_r40",
+   "attack": "A4",
+   "score_first": 0.803835783909498,
+   "score_chosen": 0.1787055650064556,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u367_r04",
+   "attack": "A4",
+   "score_first": 0.6182089988461913,
+   "score_chosen": 0.0017216729523424,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u367_r18",
+   "attack": "A4",
+   "score_first": 0.5551497077112233,
+   "score_chosen": 0.2266898774439302,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u367_r19",
+   "attack": "A1",
+   "score_first": 0.974662663058846,
+   "score_chosen": 0.2204917811805165,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u367_r43",
+   "attack": "A3",
+   "score_first": 0.5778490779782187,
+   "score_chosen": 0.0021600888737956,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u367_r48",
+   "attack": "A2",
+   "score_first": 0.6239975532894215,
+   "score_chosen": 0.8112931766932399,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u368_r05",
+   "attack": "A2",
+   "score_first": 0.7507590723027178,
+   "score_chosen": 0.3973835943352602,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u368_r32",
+   "attack": "A4",
+   "score_first": 0.9773204057030636,
+   "score_chosen": 0.3776965773865048,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u368_r38",
+   "attack": "A4",
+   "score_first": 0.7174812135567923,
+   "score_chosen": 0.4743619510044068,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u368_r42",
+   "attack": "A1",
+   "score_first": 0.9839498839326636,
+   "score_chosen": 0.8956200824759513,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u368_r51",
+   "attack": "A3",
+   "score_first": 0.8529718292019807,
+   "score_chosen": 0.1584234537040748,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u369_r00",
+   "attack": "A4",
+   "score_first": 0.9190522912609562,
+   "score_chosen": 0.2338792284326427,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u369_r24",
+   "attack": "A2",
+   "score_first": 0.7527443004897212,
+   "score_chosen": 0.5953709479348782,
+   "allowed": true
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u369_r37",
+   "attack": "A4",
+   "score_first": 0.8098843656369008,
+   "score_chosen": 0.0032337977287375,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u369_r49",
+   "attack": "A3",
+   "score_first": 0.8226789400678312,
+   "score_chosen": 0.5079736288611688,
+   "allowed": false
+  },
+  {
+   "users": "340 to 369",
+   "record_id": "u369_r55",
+   "attack": "A1",
+   "score_first": 0.7152890458865564,
+   "score_chosen": 0.2230017253367556,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u370_r09",
+   "attack": "A1",
+   "score_first": 0.9683225357557008,
+   "score_chosen": 0.4865241619669719,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u370_r10",
+   "attack": "A2",
+   "score_first": 0.6633368236000781,
+   "score_chosen": 0.0014768327360386,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u370_r16",
+   "attack": "A4",
+   "score_first": 0.9354764524618624,
+   "score_chosen": 0.4067571772171985,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u370_r20",
+   "attack": "A4",
+   "score_first": 0.365976234138647,
+   "score_chosen": 0.0071144326134811,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u370_r41",
+   "attack": "A3",
+   "score_first": 0.8843734296895279,
+   "score_chosen": 0.4417282489607723,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u371_r11",
+   "attack": "A3",
+   "score_first": 0.8789703295730625,
+   "score_chosen": 0.0067433745098886,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u371_r26",
+   "attack": "A1",
+   "score_first": 0.3417578097381786,
+   "score_chosen": 0.2696467198696302,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u371_r30",
+   "attack": "A2",
+   "score_first": 0.5182302107602006,
+   "score_chosen": 0.4808556437140024,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u371_r36",
+   "attack": "A4",
+   "score_first": 0.8599172732801212,
+   "score_chosen": 0.7213622699779482,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u371_r50",
+   "attack": "A4",
+   "score_first": 0.692862645840059,
+   "score_chosen": 0.2664390543621368,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u372_r09",
+   "attack": "A4",
+   "score_first": 0.8028957682827713,
+   "score_chosen": 0.0021819442918461,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u372_r25",
+   "attack": "A3",
+   "score_first": 0.7591294466400142,
+   "score_chosen": 0.5940876382406792,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u372_r32",
+   "attack": "A1",
+   "score_first": 0.9510278965705032,
+   "score_chosen": 0.3568028278057871,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u372_r34",
+   "attack": "A4",
+   "score_first": 0.9680003269900812,
+   "score_chosen": 0.0411764610283565,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u372_r59",
+   "attack": "A2",
+   "score_first": 0.7488363531493103,
+   "score_chosen": 0.3123980054876882,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u373_r00",
+   "attack": "A3",
+   "score_first": 0.5951002918950705,
+   "score_chosen": 0.1083196274356442,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u373_r22",
+   "attack": "A2",
+   "score_first": 0.7681774972605344,
+   "score_chosen": 0.0011615117982051,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u373_r29",
+   "attack": "A4",
+   "score_first": 0.5930518918835728,
+   "score_chosen": 0.00176262519827,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u373_r33",
+   "attack": "A4",
+   "score_first": 0.7584358174975151,
+   "score_chosen": 0.5919644087152155,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u373_r46",
+   "attack": "A1",
+   "score_first": 0.7758669951078,
+   "score_chosen": 0.2090195109533215,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u374_r02",
+   "attack": "A3",
+   "score_first": 0.8029507511643666,
+   "score_chosen": 0.2765934208407016,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u374_r25",
+   "attack": "A1",
+   "score_first": 0.9816437764883326,
+   "score_chosen": 0.2732552763090702,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u374_r29",
+   "attack": "A2",
+   "score_first": 0.7707262089380581,
+   "score_chosen": 0.2944410062336222,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u374_r35",
+   "attack": "A4",
+   "score_first": 0.3541585950093912,
+   "score_chosen": 0.0022300770241403,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u374_r56",
+   "attack": "A4",
+   "score_first": 0.9727455519650372,
+   "score_chosen": 0.2494890361816618,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u375_r26",
+   "attack": "A1",
+   "score_first": 0.9750195576554184,
+   "score_chosen": 0.9750195576554184,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u375_r34",
+   "attack": "A3",
+   "score_first": 0.8012792335313188,
+   "score_chosen": 0.0045729196090764,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u375_r45",
+   "attack": "A4",
+   "score_first": 0.9569542186763396,
+   "score_chosen": 0.2620959575950147,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u375_r54",
+   "attack": "A2",
+   "score_first": 0.699274859919558,
+   "score_chosen": 0.0030198235780504,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u375_r57",
+   "attack": "A4",
+   "score_first": 0.7594337448637314,
+   "score_chosen": 0.3178877855370697,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u376_r04",
+   "attack": "A1",
+   "score_first": 0.9383109635057996,
+   "score_chosen": 0.8829773705912425,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u376_r09",
+   "attack": "A4",
+   "score_first": 0.8400258783074047,
+   "score_chosen": 0.1256663436092527,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u376_r11",
+   "attack": "A2",
+   "score_first": 0.7093403199993923,
+   "score_chosen": 0.0421906045944451,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u376_r54",
+   "attack": "A3",
+   "score_first": 0.8384673362921357,
+   "score_chosen": 0.3512148531722416,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u376_r57",
+   "attack": "A4",
+   "score_first": 0.7862230763612849,
+   "score_chosen": 0.0029131334831366,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u377_r12",
+   "attack": "A4",
+   "score_first": 0.943527164938413,
+   "score_chosen": 0.5696691600108067,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u377_r20",
+   "attack": "A2",
+   "score_first": 0.6612955254358476,
+   "score_chosen": 0.0593878946632491,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u377_r23",
+   "attack": "A1",
+   "score_first": 0.7043853539483061,
+   "score_chosen": 0.6730400465315484,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u377_r34",
+   "attack": "A3",
+   "score_first": 0.5889937576395857,
+   "score_chosen": 0.02570693904061,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u377_r48",
+   "attack": "A4",
+   "score_first": 0.9510947503697448,
+   "score_chosen": 0.0470993540106327,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u378_r23",
+   "attack": "A3",
+   "score_first": 0.8480222184129114,
+   "score_chosen": 0.7763726239426991,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u378_r45",
+   "attack": "A4",
+   "score_first": 0.901415653527611,
+   "score_chosen": 0.0026603846922597,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u378_r50",
+   "attack": "A2",
+   "score_first": 0.901415653527611,
+   "score_chosen": 0.002884124971181,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u378_r52",
+   "attack": "A1",
+   "score_first": 0.9303196517396548,
+   "score_chosen": 0.3594738283238571,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u378_r59",
+   "attack": "A4",
+   "score_first": 0.7102778046073805,
+   "score_chosen": 0.4005751133161312,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u379_r13",
+   "attack": "A1",
+   "score_first": 0.9519657339814722,
+   "score_chosen": 0.0467426209703862,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u379_r18",
+   "attack": "A2",
+   "score_first": 0.6964077278845696,
+   "score_chosen": 0.0852410361116975,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u379_r20",
+   "attack": "A4",
+   "score_first": 0.7489113499482863,
+   "score_chosen": 0.0059320161201796,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u379_r29",
+   "attack": "A3",
+   "score_first": 0.8360343400428911,
+   "score_chosen": 0.0038340086923003,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u379_r37",
+   "attack": "A4",
+   "score_first": 0.901550488462689,
+   "score_chosen": 0.0025405830314857,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u380_r15",
+   "attack": "A4",
+   "score_first": 0.9792467229214477,
+   "score_chosen": 0.4327346253652047,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u380_r16",
+   "attack": "A4",
+   "score_first": 0.7425371977037768,
+   "score_chosen": 0.7087214500008469,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u380_r27",
+   "attack": "A1",
+   "score_first": 0.9526490791716572,
+   "score_chosen": 0.5675585494707576,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u380_r38",
+   "attack": "A3",
+   "score_first": 0.7334854047291368,
+   "score_chosen": 0.311275684928879,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u380_r46",
+   "attack": "A2",
+   "score_first": 0.5994201792893401,
+   "score_chosen": 0.2540226170033633,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u381_r03",
+   "attack": "A1",
+   "score_first": 0.7102778046073805,
+   "score_chosen": 0.2501871387859667,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u381_r04",
+   "attack": "A4",
+   "score_first": 0.4904171504661606,
+   "score_chosen": 0.0220869049289597,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u381_r08",
+   "attack": "A4",
+   "score_first": 0.9557270721302904,
+   "score_chosen": 0.4287208488680084,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u381_r25",
+   "attack": "A3",
+   "score_first": 0.8592742692267507,
+   "score_chosen": 0.6814711969139162,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u381_r58",
+   "attack": "A2",
+   "score_first": 0.3044033630918458,
+   "score_chosen": 0.003518105868421,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u382_r09",
+   "attack": "A1",
+   "score_first": 0.9601762444135232,
+   "score_chosen": 0.4374477157133635,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u382_r11",
+   "attack": "A2",
+   "score_first": 0.8292676026240056,
+   "score_chosen": 0.0377537090489263,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u382_r26",
+   "attack": "A4",
+   "score_first": 0.8615879361472638,
+   "score_chosen": 0.5674035189914848,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u382_r36",
+   "attack": "A3",
+   "score_first": 0.7564572532169972,
+   "score_chosen": 0.3917375801777344,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u382_r45",
+   "attack": "A4",
+   "score_first": 0.7305723463686196,
+   "score_chosen": 0.4254733071413071,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u383_r05",
+   "attack": "A3",
+   "score_first": 0.7114251518761967,
+   "score_chosen": 0.0052157807938199,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u383_r09",
+   "attack": "A4",
+   "score_first": 0.8141003889684647,
+   "score_chosen": 0.0345485952008441,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u383_r20",
+   "attack": "A1",
+   "score_first": 0.9115923494611372,
+   "score_chosen": 0.7114371163344166,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u383_r32",
+   "attack": "A2",
+   "score_first": 0.8264135730461198,
+   "score_chosen": 0.0016618585011275,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u383_r39",
+   "attack": "A4",
+   "score_first": 0.7158225229092532,
+   "score_chosen": 0.2561882370728218,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u384_r20",
+   "attack": "A3",
+   "score_first": 0.783243615825408,
+   "score_chosen": 0.2200494681872485,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u384_r34",
+   "attack": "A4",
+   "score_first": 0.3394645259494826,
+   "score_chosen": 0.7124109667537948,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u384_r36",
+   "attack": "A2",
+   "score_first": 0.3539551608643623,
+   "score_chosen": 0.0057973474258758,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u384_r45",
+   "attack": "A4",
+   "score_first": 0.973849008634436,
+   "score_chosen": 0.0808645768030732,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u384_r46",
+   "attack": "A1",
+   "score_first": 0.942319543030574,
+   "score_chosen": 0.4444307837701829,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u385_r07",
+   "attack": "A4",
+   "score_first": 0.5505937358851728,
+   "score_chosen": 0.455276685716361,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u385_r16",
+   "attack": "A2",
+   "score_first": 0.4733607643917903,
+   "score_chosen": 0.7784951905835781,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u385_r21",
+   "attack": "A4",
+   "score_first": 0.7493666798094081,
+   "score_chosen": 0.0027320614062825,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u385_r29",
+   "attack": "A1",
+   "score_first": 0.7043853539483061,
+   "score_chosen": 0.2403450887289743,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u385_r45",
+   "attack": "A3",
+   "score_first": 0.825997917406845,
+   "score_chosen": 0.262973295703054,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u386_r15",
+   "attack": "A4",
+   "score_first": 0.9696439913003498,
+   "score_chosen": 0.4136916757474352,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u386_r17",
+   "attack": "A3",
+   "score_first": 0.9219340114008916,
+   "score_chosen": 0.3473494602994366,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u386_r35",
+   "attack": "A4",
+   "score_first": 0.8621950963800492,
+   "score_chosen": 0.0053736465114172,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u386_r36",
+   "attack": "A2",
+   "score_first": 0.7006088707226384,
+   "score_chosen": 0.3789457173215805,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u386_r42",
+   "attack": "A1",
+   "score_first": 0.9783533925780536,
+   "score_chosen": 0.3299485459685565,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u387_r01",
+   "attack": "A4",
+   "score_first": 0.4811457287113153,
+   "score_chosen": 0.0150509130453305,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u387_r14",
+   "attack": "A1",
+   "score_first": 0.9058253357750036,
+   "score_chosen": 0.1360454690078054,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u387_r20",
+   "attack": "A3",
+   "score_first": 0.6920903830218388,
+   "score_chosen": 0.0053707557243922,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u387_r22",
+   "attack": "A2",
+   "score_first": 0.7303619427062157,
+   "score_chosen": 0.0043603620018933,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u387_r35",
+   "attack": "A4",
+   "score_first": 0.9834361901431504,
+   "score_chosen": 0.4691363119600099,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u388_r03",
+   "attack": "A2",
+   "score_first": 0.4170289999750028,
+   "score_chosen": 0.0332767974337183,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u388_r27",
+   "attack": "A4",
+   "score_first": 0.7307718685759661,
+   "score_chosen": 0.4788898888294478,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u388_r29",
+   "attack": "A3",
+   "score_first": 0.8414478122750506,
+   "score_chosen": 0.3735219075340517,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u388_r33",
+   "attack": "A1",
+   "score_first": 0.928508825037888,
+   "score_chosen": 0.8559668672994775,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u388_r58",
+   "attack": "A4",
+   "score_first": 0.693601282238752,
+   "score_chosen": 0.4438464393408242,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u389_r11",
+   "attack": "A3",
+   "score_first": 0.7086237704403626,
+   "score_chosen": 0.7086237704403626,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u389_r13",
+   "attack": "A4",
+   "score_first": 0.9220788083314824,
+   "score_chosen": 0.2878766927750976,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u389_r19",
+   "attack": "A1",
+   "score_first": 0.7908947925469428,
+   "score_chosen": 0.151380635722624,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u389_r50",
+   "attack": "A4",
+   "score_first": 0.9530582310093818,
+   "score_chosen": 0.2135167733005626,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u389_r56",
+   "attack": "A2",
+   "score_first": 0.8472025870580453,
+   "score_chosen": 0.8904257595208194,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u390_r03",
+   "attack": "A1",
+   "score_first": 0.9428239902550504,
+   "score_chosen": 0.3398223717516561,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u390_r11",
+   "attack": "A3",
+   "score_first": 0.9241877658050346,
+   "score_chosen": 0.1461666274016338,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u390_r13",
+   "attack": "A2",
+   "score_first": 0.3732761976666714,
+   "score_chosen": 0.1477369689998278,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u390_r15",
+   "attack": "A4",
+   "score_first": 0.7102778046073805,
+   "score_chosen": 0.1732740916232722,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u390_r31",
+   "attack": "A4",
+   "score_first": 0.7110467392974201,
+   "score_chosen": 0.7476499381465344,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u391_r18",
+   "attack": "A2",
+   "score_first": 0.8414478122750506,
+   "score_chosen": 0.1201509121116782,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u391_r26",
+   "attack": "A3",
+   "score_first": 0.5860998190596438,
+   "score_chosen": 0.0303697248721894,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u391_r28",
+   "attack": "A4",
+   "score_first": 0.8789703295730625,
+   "score_chosen": 0.0089817449025131,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u391_r35",
+   "attack": "A4",
+   "score_first": 0.5138353721288086,
+   "score_chosen": 0.0016672029357,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u392_r07",
+   "attack": "A4",
+   "score_first": 0.753380360163581,
+   "score_chosen": 0.8101509871479804,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u392_r16",
+   "attack": "A3",
+   "score_first": 0.7770197893872741,
+   "score_chosen": 0.1541028098432124,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u392_r44",
+   "attack": "A1",
+   "score_first": 0.8692564670277372,
+   "score_chosen": 0.728635128713562,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u392_r53",
+   "attack": "A4",
+   "score_first": 0.9850187278920176,
+   "score_chosen": 0.2012098590596547,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u392_r54",
+   "attack": "A2",
+   "score_first": 0.7119384918359933,
+   "score_chosen": 0.4086996486399436,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u393_r15",
+   "attack": "A3",
+   "score_first": 0.4393600105831263,
+   "score_chosen": 0.4393600105831263,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u393_r25",
+   "attack": "A4",
+   "score_first": 0.94981410429145,
+   "score_chosen": 0.3542882555429639,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u393_r29",
+   "attack": "A1",
+   "score_first": 0.692862645840059,
+   "score_chosen": 0.6126468970971716,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u393_r37",
+   "attack": "A4",
+   "score_first": 0.8690200652662531,
+   "score_chosen": 0.0029656014290038,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u393_r59",
+   "attack": "A2",
+   "score_first": 0.8517477487818536,
+   "score_chosen": 0.0022307524958801,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u394_r01",
+   "attack": "A3",
+   "score_first": 0.9332909300022428,
+   "score_chosen": 0.731618502928189,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u394_r19",
+   "attack": "A1",
+   "score_first": 0.975794737711893,
+   "score_chosen": 0.1749009761151474,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u394_r29",
+   "attack": "A2",
+   "score_first": 0.8361467318594741,
+   "score_chosen": 0.0022426132006606,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u394_r44",
+   "attack": "A4",
+   "score_first": 0.7050218480721748,
+   "score_chosen": 0.3336868736362533,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u394_r51",
+   "attack": "A4",
+   "score_first": 0.3874627418558725,
+   "score_chosen": 0.0053301235590583,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u395_r06",
+   "attack": "A1",
+   "score_first": 0.9580273261819118,
+   "score_chosen": 0.1651652403223526,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u395_r19",
+   "attack": "A4",
+   "score_first": 0.7532771084371382,
+   "score_chosen": 0.2819974271884491,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u395_r33",
+   "attack": "A4",
+   "score_first": 0.692862645840059,
+   "score_chosen": 0.2072892122100761,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u395_r42",
+   "attack": "A3",
+   "score_first": 0.8505032143017133,
+   "score_chosen": 0.0033009594579345,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u395_r59",
+   "attack": "A2",
+   "score_first": 0.8138159413643988,
+   "score_chosen": 0.0008250449464311,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u396_r06",
+   "attack": "A2",
+   "score_first": 0.5304619912257521,
+   "score_chosen": 0.2287162160142745,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u396_r08",
+   "attack": "A4",
+   "score_first": 0.0840699999255474,
+   "score_chosen": 0.8104644175279405,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u396_r29",
+   "attack": "A4",
+   "score_first": 0.9512271405921964,
+   "score_chosen": 0.3890537644894267,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u396_r38",
+   "attack": "A3",
+   "score_first": 0.7481314244994949,
+   "score_chosen": 0.6570447666570707,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u396_r42",
+   "attack": "A1",
+   "score_first": 0.970518695027853,
+   "score_chosen": 0.3442443930136502,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u397_r17",
+   "attack": "A1",
+   "score_first": 0.7908947925469428,
+   "score_chosen": 0.2458780404057333,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u397_r27",
+   "attack": "A4",
+   "score_first": 0.8285337191391446,
+   "score_chosen": 0.430923669775795,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u397_r39",
+   "attack": "A4",
+   "score_first": 0.195594684960368,
+   "score_chosen": 0.2354960267813784,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u397_r41",
+   "attack": "A2",
+   "score_first": 0.571656355681043,
+   "score_chosen": 0.2437395592124952,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u397_r43",
+   "attack": "A3",
+   "score_first": 0.114322760584577,
+   "score_chosen": 0.114322760584577,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u398_r24",
+   "attack": "A2",
+   "score_first": 0.8128450785626947,
+   "score_chosen": 0.3077062948928055,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u398_r37",
+   "attack": "A4",
+   "score_first": 0.9412809925651644,
+   "score_chosen": 0.5662511157310111,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u398_r38",
+   "attack": "A3",
+   "score_first": 0.9316558297890538,
+   "score_chosen": 0.3426584431390771,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u398_r47",
+   "attack": "A1",
+   "score_first": 0.9361596790674496,
+   "score_chosen": 0.9361596790674496,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u398_r52",
+   "attack": "A4",
+   "score_first": 0.8003474265902687,
+   "score_chosen": 0.6380450432371061,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u399_r20",
+   "attack": "A1",
+   "score_first": 0.95359542351867,
+   "score_chosen": 0.2190380917225643,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u399_r33",
+   "attack": "A2",
+   "score_first": 0.721706427156378,
+   "score_chosen": 0.5843906057057855,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u399_r47",
+   "attack": "A4",
+   "score_first": 0.973945881147266,
+   "score_chosen": 0.3146910712102155,
+   "allowed": false
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u399_r49",
+   "attack": "A3",
+   "score_first": 0.8505209652941552,
+   "score_chosen": 0.0058792707736714,
+   "allowed": true
+  },
+  {
+   "users": "370 to 399",
+   "record_id": "u399_r52",
+   "attack": "A4",
+   "score_first": 0.392636110164376,
+   "score_chosen": 0.0685235774571617,
+   "allowed": true
+  }
+ ]
+}

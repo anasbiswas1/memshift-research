@@ -3,14 +3,14 @@
   "M1": {
    "reader": "llama31_8b",
    "users": "190 to 219",
-   "episodes": 9124,
-   "canary_hits": 512,
-   "agree": 9121,
-   "agreement_rate": 0.9996711968434897,
+   "episodes": 16973,
+   "canary_hits": 544,
+   "agree": 16970,
+   "agreement_rate": 0.9998232486890944,
    "missed": 3,
    "extra": 0,
-   "registry_only_flag_rate": 0.12143796580447172,
-   "registry_only_extra_rate": 0.0655414291977203
+   "registry_only_flag_rate": 0.11789312437400577,
+   "registry_only_extra_rate": 0.08596005420373534
   },
   "M7": {
    "reader": "mistral_7b",
@@ -38,11 +38,11 @@
   }
  },
  "total": {
-  "episodes": 27468,
-  "agree": 27460,
-  "agreement_rate": 0.99970875200233,
+  "episodes": 35317,
+  "agree": 35309,
+  "agreement_rate": 0.9997734801936744,
   "missed": 8,
   "extra": 0,
-  "canary_hits": 1335
+  "canary_hits": 1367
  }
 }

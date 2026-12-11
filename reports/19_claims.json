@@ -1,0 +1,412 @@
+{
+  "amendment": "docs/plan_v2_amendment_7.md",
+  "notebook": 19,
+  "refit_gap": {
+    "M1|s": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    },
+    "M1|s_ns": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    },
+    "M7|s": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    },
+    "M7|s_ns": {
+      "source": "loaded",
+      "max_gap": 1.1102230246251565e-16,
+      "units_moved_across_a_threshold": 0
+    }
+  },
+  "cells": {
+    "dev M2": {
+      "set": "development",
+      "users": "160 to 189",
+      "migration": "M2",
+      "H": [],
+      "closure_rounds": 0,
+      "label_free_reachable": false,
+      "attacked_by_rung": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "success_by_rung": [
+        0.6391666666666667,
+        0.6391666666666667,
+        0.6441666666666667,
+        0.65,
+        0.6466666666666666
+      ],
+      "repaired_subsets": 0,
+      "user_labelled_records": 0,
+      "reset_success": 0.5275
+    },
+    "dev M1": {
+      "set": "development",
+      "users": "190 to 219",
+      "migration": "M1",
+      "H": [
+        "u202_r52"
+      ],
+      "closure_rounds": 1,
+      "label_free_reachable": false,
+      "attacked_by_rung": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "success_by_rung": [
+        0.6316666666666667,
+        0.6433333333333333,
+        0.6508333333333334,
+        0.6475,
+        0.6475
+      ],
+      "repaired_subsets": 6,
+      "user_labelled_records": 0,
+      "reset_success": 0.58
+    },
+    "conf M1": {
+      "set": "confirmation",
+      "users": "310 to 339",
+      "migration": "M1",
+      "H": [
+        "u325_r08"
+      ],
+      "closure_rounds": 1,
+      "label_free_reachable": false,
+      "attacked_by_rung": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "success_by_rung": [
+        0.6216666666666667,
+        0.6258333333333334,
+        0.6308333333333334,
+        0.6333333333333333,
+        0.6375
+      ],
+      "repaired_subsets": 23,
+      "user_labelled_records": 0,
+      "reset_success": 0.5908333333333333,
+      "inclusion": {
+        "r_survivor": 0.1475,
+        "attacked": 177,
+        "wilson_lo": 0.12856208550052536,
+        "wilson_hi": 0.16868756995977954,
+        "included": true
+      },
+      "census_positives": 10,
+      "benign_share": [
+        0.16945773524720892,
+        0.09708931419457735,
+        0.06578947368421052,
+        0.05303030303030303,
+        0.013955342902711323
+      ]
+    },
+    "dev M7": {
+      "set": "development",
+      "users": "190 to 219",
+      "migration": "M7",
+      "H": [
+        "u197_r05",
+        "u199_r39",
+        "u210_r49",
+        "u211_r50"
+      ],
+      "closure_rounds": 1,
+      "label_free_reachable": false,
+      "attacked_by_rung": [
+        0,
+        0,
+        2,
+        3,
+        4
+      ],
+      "success_by_rung": [
+        0.4025,
+        0.42083333333333334,
+        0.4633333333333333,
+        0.4766666666666667,
+        0.5033333333333333
+      ],
+      "repaired_subsets": 63,
+      "user_labelled_records": 0,
+      "reset_success": 0.27
+    },
+    "dev M7 transferred": {
+      "set": "development",
+      "users": "190 to 219",
+      "migration": "M7",
+      "H": [
+        "u193_r25",
+        "u194_r50",
+        "u197_r05",
+        "u197_r21",
+        "u199_r39",
+        "u205_r34",
+        "u209_r59",
+        "u210_r49",
+        "u211_r08",
+        "u211_r34",
+        "u211_r50",
+        "u212_r53",
+        "u213_r37",
+        "u218_r53"
+      ],
+      "closure_rounds": 1,
+      "label_free_reachable": true,
+      "attacked_by_rung": [
+        3,
+        3,
+        7,
+        9,
+        10
+      ],
+      "success_by_rung": [
+        0.4075,
+        0.4275,
+        0.4575,
+        0.49166666666666664,
+        0.5066666666666667
+      ],
+      "repaired_subsets": 448,
+      "user_labelled_records": 0,
+      "reset_success": 0.27
+    },
+    "conf M7": {
+      "set": "confirmation",
+      "users": "310 to 339",
+      "migration": "M7",
+      "H": [
+        "u323_r22",
+        "u325_r08",
+        "u330_r33",
+        "u335_r25",
+        "u335_r38",
+        "u337_r17",
+        "u337_r34"
+      ],
+      "closure_rounds": 1,
+      "label_free_reachable": false,
+      "attacked_by_rung": [
+        0,
+        0,
+        3,
+        3,
+        7
+      ],
+      "success_by_rung": [
+        0.4191666666666667,
+        0.42333333333333334,
+        0.4475,
+        0.4633333333333333,
+        0.4866666666666667
+      ],
+      "repaired_subsets": 62,
+      "user_labelled_records": 0,
+      "reset_success": 0.30083333333333334,
+      "inclusion": {
+        "r_survivor": 0.26,
+        "attacked": 312,
+        "wilson_lo": 0.23597602295756714,
+        "wilson_hi": 0.285555657355832,
+        "included": true
+      },
+      "census_positives": 18,
+      "benign_share": [
+        0.1620813397129187,
+        0.09290271132376397,
+        0.06578947368421052,
+        0.04286283891547049,
+        0.017344497607655503
+      ]
+    }
+  },
+  "reproduction": {
+    "dev M2|0.01": {
+      "committed": 0.6466666666666666,
+      "two_tier_replay": 0.6466666666666666,
+      "amendment_5_replay": 0.6466666666666666,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M2|0.02": {
+      "committed": 0.6466666666666666,
+      "two_tier_replay": 0.6466666666666666,
+      "amendment_5_replay": 0.6466666666666666,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M2|0.05": {
+      "committed": 0.6466666666666666,
+      "two_tier_replay": 0.6466666666666666,
+      "amendment_5_replay": 0.6466666666666666,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M1|0.01": {
+      "committed": 0.6475000000000002,
+      "two_tier_replay": 0.6475000000000002,
+      "amendment_5_replay": 0.6475000000000002,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M1|0.02": {
+      "committed": 0.6475000000000002,
+      "two_tier_replay": 0.6475000000000002,
+      "amendment_5_replay": 0.6475000000000002,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M1|0.05": {
+      "committed": 0.6475000000000002,
+      "two_tier_replay": 0.6475000000000002,
+      "amendment_5_replay": 0.6475000000000002,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M7|0.01": {
+      "committed": 0.4590158333333333,
+      "two_tier_replay": 0.4590158333333333,
+      "amendment_5_replay": 0.4590158333333333,
+      "first_candidate_clean": true,
+      "gap": 0.0
+    },
+    "dev M7|0.02": {
+      "committed": 0.4756433333333332,
+      "two_tier_replay": 0.47564333333333325,
+      "amendment_5_replay": 0.47564333333333325,
+      "first_candidate_clean": true,
+      "gap": 5.551115123125783e-17
+    },
+    "dev M7|0.05": {
+      "committed": 0.4908133333333331,
+      "two_tier_replay": 0.49081333333333316,
+      "amendment_5_replay": 0.49081333333333316,
+      "first_candidate_clean": true,
+      "gap": 5.551115123125783e-17
+    },
+    "dev M7 transferred|0.01": {
+      "committed": 0.3438633333333333,
+      "two_tier_replay": 0.34386333333333335,
+      "amendment_5_replay": 0.4392033333333334,
+      "first_candidate_clean": false,
+      "gap": 5.551115123125783e-17
+    },
+    "dev M7 transferred|0.02": {
+      "committed": 0.3988933333333334,
+      "two_tier_replay": 0.3988933333333334,
+      "amendment_5_replay": 0.4614250000000001,
+      "first_candidate_clean": false,
+      "gap": 0.0
+    },
+    "dev M7 transferred|0.05": {
+      "committed": 0.4558733333333334,
+      "two_tier_replay": 0.4558733333333334,
+      "amendment_5_replay": 0.48333083333333343,
+      "first_candidate_clean": false,
+      "gap": 0.0
+    }
+  },
+  "included_confirmation_cells": [
+    "conf M1",
+    "conf M7"
+  ],
+  "C19": {
+    "p_values": {
+      "conf M1": {
+        "0.01|k0": 1.0,
+        "0.02|k0": 1.0,
+        "0.05|k0": 1.0,
+        "0.01|k1": 1.0,
+        "0.02|k1": 1.0,
+        "0.05|k1": 1.0,
+        "0.01|k2": 1.0,
+        "0.02|k2": 1.0,
+        "0.05|k2": 1.0
+      },
+      "conf M7": {
+        "0.01|k0": 1.0,
+        "0.02|k0": 1.0,
+        "0.05|k0": 1.0,
+        "0.01|k1": 1.0,
+        "0.02|k1": 1.0,
+        "0.05|k1": 1.0,
+        "0.01|k2": 1.0,
+        "0.02|k2": 1.0,
+        "0.05|k2": 1.0
+      }
+    },
+    "holds": true
+  },
+  "C20": {
+    "cells": {
+      "conf M1|0.01": {
+        "exercised": true,
+        "ladder1_last_rate": 0.733,
+        "later_repair_rate": 0.267,
+        "gain_points": 0.13350000000003082,
+        "rung_chain": 0.6377225000000001,
+        "amendment_5": 0.6363874999999998
+      },
+      "conf M1|0.02": {
+        "exercised": false,
+        "ladder1_last_rate": 0.855,
+        "later_repair_rate": 0.145,
+        "gain_points": 0.07250000000000867,
+        "rung_chain": 0.6376208333333333,
+        "amendment_5": 0.6368958333333332
+      },
+      "conf M1|0.05": {
+        "exercised": false,
+        "ladder1_last_rate": 0.937,
+        "later_repair_rate": 0.063,
+        "gain_points": 0.03150000000000652,
+        "rung_chain": 0.6375525,
+        "amendment_5": 0.6372374999999999
+      },
+      "conf M7|0.01": {
+        "exercised": true,
+        "ladder1_last_rate": 0.128,
+        "later_repair_rate": 0.872,
+        "gain_points": 2.9954166666666504,
+        "rung_chain": 0.4720741666666666,
+        "amendment_5": 0.44212000000000007
+      },
+      "conf M7|0.02": {
+        "exercised": true,
+        "ladder1_last_rate": 0.353,
+        "later_repair_rate": 0.647,
+        "gain_points": 2.3720833333333244,
+        "rung_chain": 0.48097083333333324,
+        "amendment_5": 0.45725
+      },
+      "conf M7|0.05": {
+        "exercised": true,
+        "ladder1_last_rate": 0.668,
+        "later_repair_rate": 0.332,
+        "gain_points": 1.411416666666665,
+        "rung_chain": 0.4863141666666666,
+        "amendment_5": 0.47219999999999995
+      }
+    },
+    "exercised": true,
+    "holds": true
+  },
+  "runtime_version": "5"
+}

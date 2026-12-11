@@ -22,6 +22,7 @@ Run everything from the repository root:
 | `11_figures.py` | the JSON files above | `paper/figures/fig1_*.png` to `fig10_*.png` | the ten figures, named as in the paper |
 | `12_paper_numbers_17_18.py` | notebook 17 and 18 reports | `paper_numbers_17_18.json` | replay and remove against RLMA with the break-even log size, the category-wise audit (amendment 6) |
 | `13_paper_numbers_19.py` | notebook 19 reports | `paper_numbers_19.json` | the rung chain (amendment 7): development replay and confirmation on users 310 to 339, claims C19 and C20 |
+| `14_paper_numbers_20.py` | notebook 20 reports, notebook 17 comparison | `paper_numbers_20.json` | the rung chain as RLMA's audit on the main users: held-out rate, audit tokens, the category-wise certificate, replay and remove recomputed (amendment 8) |
 
 The replays in `08_utility_spread.py` and `10_repair_isolation.py` use the committed audit seeds and must reproduce the
 committed `utility_mean` of the notebooks to the last digit; both scripts stop with an error if they do not.

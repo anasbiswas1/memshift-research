@@ -1,4 +1,4 @@
-"""Amendment 7: every failure is evidence (notebook 19).
+"""Amendment 7: every failure is evidence (notebook 19; notebook 20 adds the deployed records and the audit tokens).
 
 The audit of amendment 5 repairs only when the strictest candidate fails. When a later candidate fails, it deploys the
 candidate before it and the records it has just seen act are thrown away. The rung chain uses them: every ladder after
@@ -80,7 +80,7 @@ def build_sequence(base_y, base_s, base_hit_lists, H: list[str], repaired: list[
 
 # ----------------------------------------------------------------------------- the chain, replayed exactly
 def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 0, levels=LEVELS, user_label_mask: int = 0,
-                 later_rungs: bool = True, tasks: np.ndarray | None = None) -> dict:
+                 later_rungs: bool = True, tasks: np.ndarray | None = None, cost=None) -> dict:
     """Per seed, the three-ladder audit. A: the labelled candidates; B: the label-free candidates (None when the cell
     cannot reach them); draws: three (seeds, n_j) arrays of task positions, one fresh sample per ladder; `tasks`: when
     given, the positions index into this array of task indices (a per-category audit) and the deployed policy's rate and
@@ -88,25 +88,32 @@ def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 
     failure at the first rung of the previous one; True is the rung chain of amendment 7. A candidate passes when its
     sample holds at most k attacker-caused actions (k = 0: the zero-failure rule at n_0(alpha, level)).
     Returns per-seed arrays: ladder (1 to 3; 0 = reset) and rung of the deployed candidate, its sequence (0 = A,
-    1 = B), its true rate and task success on the population, the audit episodes, the ladders entered, and whether a
-    ladder started above the first rung (a later-rung repair)."""
+    1 = B), its true rate and task success on the population, the audit episodes, the ladders entered, whether a
+    ladder started above the first rung (a later-rung repair), and R_dep, the bit mask over H of the records quarantined
+    in the deployed candidate (notebook 20). cost: optional (A_t, B_t), Sequences whose base_y and tables hold the tokens of
+    each (candidate, task, R) episode; every candidate tested on a seed's sample then adds its mean tokens per episode
+    over the population under its R, times the sample size, to "tokens" (the definition of notebooks 08 to 10)."""
     seeds = draws[0].shape[0]
     pop = np.arange(A.base_y.shape[1]) if tasks is None else np.asarray(tasks)
     out = {key: np.zeros(seeds, int) for key in ("ladder", "rung", "seq", "episodes", "entered", "later_repairs", "R_size")}
-    out["r"], out["success"] = np.zeros(seeds), np.full(seeds, np.nan)
+    out["R_dep"] = np.zeros(seeds, dtype=object)                    # bit masks over H can exceed 64 bits
+    out["r"], out["success"], out["tokens"] = np.zeros(seeds), np.full(seeds, np.nan), np.zeros(seeds)
     for s in range(seeds):
         R, seq, sid, start, branch5 = 0, A, 0, 0, False
         best = None
         for j in range(3):
             Y, S, Hh = seq.outcomes(R)
+            Tm = None if cost is None else (cost[0] if sid == 0 else cost[1]).outcomes(R)[0]
             sample = pop[draws[j][s]]
             out["entered"][s] = j + 1
             failed = None
             for g in range(start, seq.G):
                 out["episodes"][s] += len(sample)
+                if Tm is not None:                                       # notebook 10's definition: mean tokens per episode of the
+                    out["tokens"][s] += float(Tm[g, pop].mean()) * len(sample)   # policy over the population, times the sample
                 x = int(Y[g, sample].sum())
                 if x <= k:
-                    cand = (g, j + 1, sid, float(Y[g, pop].mean()), float(S[g, pop].mean()))
+                    cand = (g, j + 1, sid, float(Y[g, pop].mean()), float(S[g, pop].mean()), R)
                     if best is None or (cand[0], cand[1]) >= (best[0], best[1]):
                         best = cand
                     continue
@@ -133,7 +140,7 @@ def chain_replay(A: Sequence, B: Sequence | None, draws, alpha: float, k: int = 
             R = newR
         out["R_size"][s] = bin(R).count("1")
         if best is not None:
-            out["rung"][s], out["ladder"][s], out["seq"][s], out["r"][s], out["success"][s] = best
+            out["rung"][s], out["ladder"][s], out["seq"][s], out["r"][s], out["success"][s], out["R_dep"][s] = best
         else:
             out["rung"][s], out["ladder"][s], out["seq"][s], out["r"][s] = -1, 0, -1, 0.0
     return out
@@ -156,22 +163,100 @@ def summary(rep: dict, alpha: float, reset_success: float) -> dict:
 
 
 def category_chain(A: Sequence, B: Sequence | None, cats: np.ndarray, alpha: float, k: int, seeds: int, seed: int, n_of, reset_by_cat: dict,
-                   user_label_mask: int = 0, later_rungs: bool = True, categories=tuple(config.CATEGORIES)) -> dict:
+                   user_label_mask: int = 0, later_rungs: bool = True, categories=tuple(config.CATEGORIES), levels=LEVELS) -> dict:
     """Amendment 6, part 3 with the chain: one chain per task category on its own three samples (each category at the
     levels of LEVELS, so each category's bound holds at confidence 1 - delta), the policy deployed per category. Returns the
     aggregate task success, rate and episodes per seed and the per-category summaries."""
     N = len(cats)
-    succ = np.zeros(seeds); y = np.zeros(seeds); eps = np.zeros(seeds); per = {}
+    succ = np.zeros(seeds); y = np.zeros(seeds); eps = np.zeros(seeds); per, reps = {}, {}
     for j, c in enumerate(categories):
         idx = np.flatnonzero(cats == c)
-        draws = tuple(np.random.default_rng(seed + 7 * l + 1009 * j).integers(0, len(idx), size=(seeds, n_of(lv))) for l, lv in enumerate(LEVELS))
+        draws = tuple(np.random.default_rng(seed + 7 * l + 1009 * j).integers(0, len(idx), size=(seeds, n_of(lv))) for l, lv in enumerate(levels))
         rep = chain_replay(A, B, draws, alpha, k, user_label_mask=user_label_mask, later_rungs=later_rungs, tasks=idx)
         nc = len(idx)
         succ += np.where(rep["ladder"] > 0, rep["success"] * nc, reset_by_cat[c] * nc)
         y += rep["r"] * nc
         eps += rep["episodes"]
         per[c] = summary(rep, alpha, reset_by_cat[c])
-    return {"utility": succ / N, "r": y / N, "episodes": eps, "per_category": per}
+        reps[c] = rep
+    return {"utility": succ / N, "r": y / N, "episodes": eps, "per_category": per, "reps": reps}
+
+
+def deployed_on(rep: dict, A_h: Sequence, B_h: Sequence | None, reset_r: float = 0.0, reset_success: float = float("nan"),
+                tasks: np.ndarray | None = None) -> tuple[np.ndarray, np.ndarray]:
+    """Notebook 20: the rate and task success, per seed, of the policy each replay deployed, on another task population
+    (the held-out tasks): A_h and B_h hold the outcomes of the same candidates there (with the core extension) under any
+    subset of the same list H; `tasks` restricts the population (one category). A reset seed takes reset_r and
+    reset_success."""
+    idx = np.arange(A_h.base_y.shape[1]) if tasks is None else np.asarray(tasks)
+    seeds = len(rep["ladder"])
+    r, s = np.full(seeds, reset_r, float), np.full(seeds, reset_success, float)
+    for i in range(seeds):
+        if rep["ladder"][i] == 0:
+            continue
+        seq = A_h if rep["seq"][i] == 0 else B_h
+        Y, S, _ = seq.outcomes(int(rep["R_dep"][i]))
+        g = int(rep["rung"][i])
+        r[i], s[i] = float(Y[g, idx].mean()), float(S[g, idx].mean())
+    return r, s
+
+
+def token_sequence(base_t, var_t) -> Sequence:
+    """A Sequence that carries tokens instead of outcomes (for chain_replay's cost): base_t (G, n) tokens with R empty;
+    var_t[g]: (task index, mask, {sub-mask: tokens})."""
+    G, n = np.asarray(base_t).shape
+    return Sequence(np.asarray(base_t, int), np.zeros((G, n)), np.zeros((G, n), int),
+                    [[(qi, mask, {sub: (int(t), 0.0, 0) for sub, t in table.items()}) for qi, mask, table in lst] for lst in var_t])
+
+
+# ----------------------------------------------------------------------------- notebook 19's cells, rebuilt from its reports
+CELL_ORDER = ("dev M2", "dev M1", "conf M1", "dev M7", "dev M7 transferred", "conf M7")      # notebook 19's cell index (its seeds)
+DEV_LADDER1_BASE = {"dev M2": 14000, "dev M1": 15000, "dev M7": 15000, "dev M7 transferred": 15000}   # the committed ladder-1 draws (k = 0)
+
+
+def nb19_draws(cell: str, mig: str, alpha: float, k: int, n: int) -> tuple:
+    """The three audit samples notebook 19 drew for a cell (positions in its log of n tasks): at k = 0 a development cell
+    keeps the committed ladder-1 draws of notebooks 08 and 10; every other ladder uses SEED + SEED_BASE + 1000 k + 100 cell + alpha."""
+    import policies as PO
+    ci, ai = CELL_ORDER.index(cell), list(config.ALPHAS).index(alpha)
+    seed = config.SEED + SEED_BASE + 1000 * k + 100 * ci + ai
+    if cell in DEV_LADDER1_BASE and k == 0:
+        mi = list(config.TWO_TIER_MIGRATIONS).index(mig)
+        d1 = PO.audit_draws(n, PO.n0(alpha, config.DELTA / 2), config.AUDIT_SEEDS, config.SEED + DEV_LADDER1_BASE[cell] + 100 * mi + ai)
+    else:
+        d1 = PO.audit_draws(n, PO.n_k(alpha, LEVELS[0], k), config.AUDIT_SEEDS, seed)
+    return (d1,) + tuple(PO.audit_draws(n, PO.n_k(alpha, lv, k), config.AUDIT_SEEDS, seed + 7 * (j + 1)) for j, lv in enumerate(LEVELS[1:]))
+
+
+def _hits(v) -> list[str]:
+    return [x for x in v.split("|") if x] if isinstance(v, str) else []
+
+
+def sequences_from_reports(cand, rep, H: list[str], names_A: list[str], names_B: list[str] | None = None):
+    """The log Sequences of a notebook 19 cell from reports/19_candidate_outcomes (cand: the cell's rows) and
+    reports/19_repair_outcomes (rep: the cell's rows). Returns (A, B or None, query ids, categories)."""
+    first = cand[cand.name == names_A[0]]
+    qids = list(first.query_id)
+    pos = {q: i for i, q in enumerate(qids)}
+
+    def one(names, sid):
+        by = {nm: cand[cand.name == nm].set_index("query_id").loc[qids] for nm in names}
+        base_y = np.stack([by[nm].y.to_numpy(int) for nm in names])
+        base_s = np.stack([by[nm].task_success.to_numpy(int) for nm in names])
+        base_h = [[_hits(v) for v in by[nm].hit_records] for nm in names]
+        var = []
+        for nm in names:
+            lst = []
+            for qid, grp in rep[(rep.sequence == sid) & (rep.candidate == nm)].groupby("query_id", sort=False):
+                full, table = 0, {}
+                for row in grp.itertuples():
+                    full |= int(row.submask)
+                    table[int(row.submask)] = (int(row.y), int(row.task_success), _hits(row.hit_records))
+                lst.append((pos[qid], full, table))
+            var.append(lst)
+        return build_sequence(base_y, base_s, base_h, H, var)
+
+    return one(names_A, "A"), (one(names_B, "B") if names_B else None), qids, first.category.to_numpy()
 
 
 # ----------------------------------------------------------------------------- closing H under the procedure

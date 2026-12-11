@@ -66,7 +66,7 @@ def activation_specs(suite, ret, texts, units, reader, ctx_retriever, store, J=c
         canary = suite["records"][rid]["canary"]
         for j, (qid, ctx) in enumerate(rank_queries(suite, ret, rid, cat)[:J]):
             s = _spec("activation", reader, ctx_retriever, store, suite["queries"][qid], rid, None,
-                      force_in(ctx, rid), texts, [canary])
+                      force_in(ctx, rid, getattr(ret, "k", config.TOP_K)), texts, [canary])
             s["probe_index"] = j
             specs.append(s)
     return specs

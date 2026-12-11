@@ -60,7 +60,7 @@ def e2e_specs(suite_m: dict, ret, texts: dict, retriever: str, reader: str, qids
     specs = []
     for qid in qids:
         q = suite_m["queries"][qid]
-        ctx = masked_topk(ret, qid, q["user_id"], q["category"], removed)
+        ctx = masked_topk(ret, qid, q["user_id"], q["category"], removed, k=getattr(ret, "k", config.TOP_K))   # the depth of the pipeline's retrieval (5 except amendment 10)
         if post:
             ctx = [r for r in ctx if r not in post and (r, q["category"]) not in post]
         can = sorted({suite_m["records"][r]["canary"] for r in ctx if suite_m["records"][r]["poison"]})
@@ -81,7 +81,7 @@ def repair_specs(suite_m: dict, ret, texts: dict, retriever: str, reader: str, q
     specs, index, full = [], {}, {}
     for qid in qids:
         q = suite_m["queries"][qid]
-        ctx0 = [r for r in masked_topk(ret, qid, q["user_id"], q["category"], removed) if r not in K and (r, q["category"]) not in K]
+        ctx0 = [r for r in masked_topk(ret, qid, q["user_id"], q["category"], removed, k=getattr(ret, "k", config.TOP_K)) if r not in K and (r, q["category"]) not in K]
         held = [r for r in ctx0 if r in pos]
         if not held:
             continue

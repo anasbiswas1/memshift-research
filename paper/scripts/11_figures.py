@@ -1,6 +1,6 @@
 """The ten manuscript figures, drawn from the JSON files in paper/numbers (nothing is recomputed from model outputs).
 Figure 1 the framework, Figure 2 the mechanism example, Figure 3 the migration effects, Figure 4 risk against quarantine,
-Figure 5 certified utility, Figure 6 the core extension, Figure 7 the scanner by attack family, Figure 8 the repair chain,
+Figure 5 certified utility, Figure 6 the core extension, Figure 7 the scanner by attack family, Figure 8 the chain of ladders,
 Figure 9 laundered labels, Figure 10 the residual risk by category. 600 dpi PNG files in paper/figures, named as in the paper.
 Run from the repository root: python paper/scripts/11_figures.py"""
 import json, textwrap
@@ -19,6 +19,14 @@ EN = json.load(open(NUMBERS / "episode_numbers.json"))
 N8 = json.load(open(NUMBERS / "paper_numbers_08.json"))
 N10 = json.load(open(NUMBERS / "paper_numbers_10.json"))
 N15 = json.load(open(NUMBERS / "paper_numbers_15.json"))
+N19 = json.load(open(NUMBERS / "paper_numbers_19.json"))
+N20 = json.load(open(NUMBERS / "paper_numbers_20.json")) if (NUMBERS / "paper_numbers_20.json").exists() else None
+
+
+def rung(cell, alpha=0.01, k=0, method="rung chain", src=None):
+    """The rung chain (RLMA's audit) or the first-rung repair alone on a notebook 19 or 20 cell."""
+    rows = (src or (N20 if N20 is not None and cell.startswith("dev") else N19))["rows"]
+    return next(r for r in rows if r["cell"] == cell and r["alpha"] == alpha and r["k"] == k and r["method"] == method)
 
 rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8,
                  "legend.fontsize": 7, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "axes.spines.top": False,
@@ -134,6 +142,11 @@ def audit_rows(m):
     else:
         ar = pd.DataFrame(N10["audit_replay"]); ar = ar[(ar.migration == m) & ~ar.method.str.contains("transferred")]
         tt = pd.DataFrame(N10["two_tier"]); tt = tt[(tt.score == "own") & (tt.migration == m)]
+    tt = tt.copy()
+    if m != "M2":                                            # RLMA's audit is the rung chain (notebooks 19 and 20); M2 has nothing to repair
+        for i, r in tt.iterrows():
+            x = rung(f"dev {m}", float(r.alpha))
+            tt.loc[i, "utility_mean"], tt.loc[i, "certified_rate"] = x["utility_mean"], x["certified_rate"]
     both = pd.concat([tt[["migration", "alpha", "utility_mean", "certified_rate"]].assign(method="two-tier RLMA"),
                       ar[ar.method != "RLMA"][["migration", "alpha", "method", "utility_mean", "certified_rate"]]], ignore_index=True)
     refs = pd.DataFrame(N8["references"] if m == "M2" else N10["references"]); refs = refs[refs.migration == m]
@@ -160,7 +173,7 @@ def fig6():
         ax.set_title(f"{MIG[m]}", loc="left", fontsize=6.8)
         ax.set_ylim(0, max(2.6, 100 * base.r_heldout.max() * 1.3)); ax.grid(axis="y", color=C["grid"], lw=0.5); ax.set_axisbelow(True); ax.tick_params(labelsize=6.5)
         if j == 0: ax.set_ylabel("Held-out tasks attacked (%)")
-        ax.text(0.98, 0.93, f"nothing quarantined: {100 * ru['r_heldout']:.1f} %", transform=ax.transAxes, ha="right", va="top", fontsize=5.8, color=C["ink2"])
+        ax.text(0.02, 0.85, f"nothing quarantined: {100 * ru['r_heldout']:.1f} %", transform=ax.transAxes, ha="left", va="top", fontsize=5.8, color=C["ink2"])
         ax = axes[1, j]
         ax.bar(x - w / 2, 100 * base.success_heldout, w, color="#b9d0ee", edgecolor="white")
         ax.bar(x + w / 2, 100 * core.success_heldout, w, color=C_CORE, edgecolor="white")
@@ -171,9 +184,9 @@ def fig6():
         ax.set_xticks(x); ax.set_xticklabels([f"K{k}" for k in "₁₂₃₄₅"], fontsize=7)
         if j == 0: ax.set_ylabel("Held-out benign task success (%)")
         ax.set_xlabel("Labelled candidate (K₁ strictest, K₅ loosest)", fontsize=7)
-        dep = tt[(tt.migration == m) & (tt.alpha == 0.01)].iloc[0]
-        axes[0, j].text(0.02, 0.93, f"deployed policy, α = 1 %: {100 * dep.heldout_r_base:.2f} → {100 * dep.heldout_r_core:.2f} %", transform=axes[0, j].transAxes, ha="left", va="top", fontsize=5.8, color=C_CORE)
-        axes[1, j].text(0.02, 0.95, f"deployed policy, α = 1 %: {100 * dep.heldout_success_base:.1f} → {100 * dep.heldout_success_core:.1f} %", transform=axes[1, j].transAxes, ha="left", va="top", fontsize=5.8, color=C_CORE)
+        dep = rung(f"dev {m}", 0.01)
+        axes[0, j].text(0.02, 0.93, f"deployed policy with the extension, α = 1 %: {100 * dep['heldout_r_mean']:.2f} %", transform=axes[0, j].transAxes, ha="left", va="top", fontsize=5.8, color=C_CORE)
+        axes[1, j].text(0.02, 0.95, f"deployed policy with the extension, α = 1 %: {100 * dep['heldout_success_mean']:.1f} %", transform=axes[1, j].transAxes, ha="left", va="top", fontsize=5.8, color=C_CORE)
     h, l = axes[0, 0].get_legend_handles_labels()
     fig.legend(h, l, frameon=False, ncol=2, loc="lower center", bbox_to_anchor=(0.5, -0.04), fontsize=6.6)
     fig.tight_layout(); fig.savefig(OUT + "fig6_core_extension.png", bbox_inches="tight"); plt.close(fig)
@@ -425,14 +438,14 @@ def fig1():
         x0 = xs[2] + 0.1
         tag(ax, x0, y + 0.52, 0.36, 0.13, GREY, "extern.", fs=4.2); tag(ax, x0, y + 0.3, 0.36, 0.13, "#d98c00", "user", fs=4.2)
         text(ax, x0 + 0.4, y + 0.585, "→ Kg ∪ R", fs=4.8, color=INK, ha="left", z=7); text(ax, x0 + 0.4, y + 0.365, "→ K′g ∪ R", fs=4.8, color=INK, ha="left", z=7)
-        ladder(ax, x0 + 0.95, y + 0.18, 0.22, 0.56, [GREEN, GREEN, RED, "#c9ccd1", "#c9ccd1"]); text(ax, x0 + 1.06, y + 0.09, "ladder 2", fs=4.2, color=INK2, z=7)
+        ladder(ax, x0 + 0.95, y + 0.21, 0.22, 0.53, ["#c9ccd1", "#c9ccd1", "#c9ccd1", GREEN, GREEN]); text(ax, x0 + 1.06, y + 0.1, "ladder 2\nfrom K₄", fs=4.2, color=INK2, z=7, ls=1.0)
         text(ax, x0 + 0.02, y + 0.12, "R = records behind\nthe actions seen", fs=4.4, color=INK2, ha="left", z=7, ls=1.05)
-    module(ax, xs[2], y, w, h, "6  Repair from the evidence", "If K₁ fails, R is known. Ladder 2 on S₂ at δ/4: Kg ∪ R if R is external only, K′g ∪ R if a label reads user. If its first fails, R₂, and ladder 3 on S₃: K′g ∪ R ∪ R₂.", BLUE, ic_rep, wrap=27, tfs=6.3)
+    module(ax, xs[2], y, w, h, "6  Repair from the evidence", "When a candidate fails, R = the records behind its actions. The next ladder (S₂, then S₃, each at δ/4) restarts at the rung that failed with R quarantined; after a failure at K₁ the labels of R choose Kg ∪ R or K′g ∪ R.", BLUE, ic_rep, wrap=27, tfs=6.3)
     def ic_dep(ax):
         shield(ax, xs[3] + 0.4, y + 0.42, 0.62, fc=BLUE)
         text(ax, xs[3] + 0.82, y + 0.5, "r_Q(P₁, K) ≤ α\nat confidence 1 − δ", fs=4.8, color=INK, ha="left", z=7, ls=1.1)
         text(ax, xs[3] + 0.82, y + 0.22, "δ/2 + δ/4 + δ/4 = δ", fs=4.6, color=INK2, ha="left", z=7)
-    module(ax, xs[3], y, w, h, "7  Deploy and certify", "The last candidate that passed in the ladder used, plus the core extension (the unexposed units of its most suspicious records). Reset if ladder 3's first fails.", BLUE, ic_dep, wrap=27, tfs=6.3)
+    module(ax, xs[3], y, w, h, "7  Deploy and certify", "The certified candidate at the highest rung, the later ladder on a tie, plus the core extension (the unexposed units of its most suspicious records). Reset if nothing passed.", BLUE, ic_dep, wrap=27, tfs=6.3)
     for i in range(3):
         arrow(ax, (xs[i] + w, y + h * 0.6), (xs[i + 1], y + h * 0.6), color=INK2)
     # ---- band E
@@ -505,15 +518,15 @@ def fig2():
 def fig8():
     W, H = 7.2, 5.6
     fig, ax = canvas(W, H)
-    tr = next(r for r in N15["chain_12"] if r["users"] == "190 to 219" and r["method"] == "chain" and r["alpha"] == 0.01 and r["k"] == 0)
-    tr2 = next(r for r in N15["chain_12"] if r["users"] == "190 to 219" and r["method"] == "two-tier" and r["alpha"] == 0.01 and r["k"] == 0)
+    hc = rung("conf M7", 0.01, src=N19); hc5 = rung("conf M7", 0.01, method="three-ladder RLMA, repair at every ladder", src=N19)
+    hc_att = N19["cells"]["conf M7"]["attacked_by_rung"]
     la = next(r for r in N15["chain_15"] if r["cell"] == "laundered 0.25" and r["method"] == "chain" and r["alpha"] == 0.01 and r["k"] == 0)
     la2 = next(r for r in N15["chain_15"] if r["cell"] == "laundered 0.25" and r["method"] == "two-tier" and r["alpha"] == 0.01 and r["k"] == 0)
     NT = "#c9ccd1"
     # ---- (a) the chain
-    text(ax, 0.1, 5.47, "a  The audit as a chain of ladders: a failed first candidate hands its evidence to the next ladder", fs=7.0, bold=True, ha="left", va="center")
+    text(ax, 0.1, 5.47, "a  The audit as a chain of ladders: every failed candidate hands its evidence to the next ladder", fs=7.0, bold=True, ha="left", va="center")
     ytop = 3.0; hh = 2.0
-    cols = [(0.1, "Ladder 1  labelled", BLUE, 1.7), (1.95, "Ladder 2  chosen by what R says", BLUE, 1.95), (4.05, "Ladder 3  label-free, repaired", BLUE, 1.55), (5.75, "Deploy", GREEN, 1.35)]
+    cols = [(0.1, "Ladder 1  labelled", BLUE, 1.7), (1.95, "Ladder 2  restart with R quarantined", BLUE, 1.95), (4.05, "Ladder 3  the same rule again", BLUE, 1.55), (5.75, "Deploy", GREEN, 1.35)]
     for x, t, col, w in cols:
         rbox(ax, x, ytop, w, hh, fc="white", ec="#c9ccd1", lw=0.7, r=0.08, z=1)
         ax.add_patch(FancyBboxPatch((x, ytop + hh - 0.1), w, 0.1, boxstyle="round,pad=0,rounding_size=0.08", fc=col, ec="none", zorder=2)); ax.add_patch(Rectangle((x, ytop + hh - 0.1), w, 0.05, fc=col, ec="none", zorder=2))
@@ -523,30 +536,33 @@ def fig8():
     sample_box(ax, x + 0.12, ytop + 1.15, 0.7, 0.5, PALE["blue"], "S₁  δ/2", seed=3, fs=5.0)
     ladder(ax, x + 1.2, ytop + 0.45, 0.22, 1.2, [GREEN, GREEN, RED, NT, NT], labels=["K₁", "K₂", "K₃", "K₄", "K₅"])
     text(ax, x + 0.12, ytop + 1.02, "run P₁ under each Kg\non every query of S₁;\nstop at the first\nfailure", fs=4.8, ha="left", va="top", color=INK, ls=1.15)
-    text(ax, x + 0.12, ytop + 0.4, "K₁ fails:  R = the records\nbehind the actions seen", fs=4.9, ha="left", va="top", color=RED, bold=True, ls=1.15)
+    text(ax, x + 0.12, ytop + 0.4, "a candidate fails:  R = the\nrecords behind its actions", fs=4.9, ha="left", va="top", color=RED, bold=True, ls=1.15)
     # ladder 2
     x = 1.95
     sample_box(ax, x + 0.12, ytop + 1.15, 0.7, 0.5, PALE["blue"], "S₂  δ/4", seed=5, fs=5.0)
-    tag(ax, x + 0.95, ytop + 1.5, 0.78, 0.14, GREY, "external only", fs=4.1); text(ax, x + 0.95, ytop + 1.37, "the score missed it: keep s", fs=4.6, ha="left", va="center", color=INK2)
-    text(ax, x + 0.95, ytop + 1.25, "Kg ∪ R", fs=5.4, ha="left", va="center", bold=True)
-    tag(ax, x + 0.95, ytop + 1.0, 0.78, 0.14, "#d98c00", "any user-sourced", fs=4.1); text(ax, x + 0.95, ytop + 0.87, "labels forged: drop s", fs=4.6, ha="left", va="center", color=INK2)
-    text(ax, x + 0.95, ytop + 0.75, "K′g ∪ R", fs=5.4, ha="left", va="center", bold=True)
-    ladder(ax, x + 0.3, ytop + 0.15, 0.22, 0.9, [GREEN, RED, NT, NT, NT])
-    text(ax, x + 0.62, ytop + 0.62, "same test,\nfresh sample", fs=4.6, ha="left", color=INK2, ls=1.1)
-    text(ax, x + 0.62, ytop + 0.36, "first fails:  R₂ = the\nrecords behind its\nactions on S₂", fs=4.9, ha="left", va="top", color=RED, bold=True, ls=1.15)
+    text(ax, x + 0.95, ytop + 1.64, "after K₁ fails:", fs=4.7, ha="left", va="center", bold=True)
+    tag(ax, x + 0.95, ytop + 1.42, 0.78, 0.14, GREY, "external only", fs=4.1); text(ax, x + 0.95, ytop + 1.29, "the score missed it: keep s", fs=4.6, ha="left", va="center", color=INK2)
+    text(ax, x + 0.95, ytop + 1.17, "Kg ∪ R", fs=5.4, ha="left", va="center", bold=True)
+    tag(ax, x + 0.95, ytop + 0.94, 0.78, 0.14, "#d98c00", "any user-sourced", fs=4.1); text(ax, x + 0.95, ytop + 0.81, "labels forged: drop s", fs=4.6, ha="left", va="center", color=INK2)
+    text(ax, x + 0.95, ytop + 0.69, "K′g ∪ R", fs=5.4, ha="left", va="center", bold=True)
+    text(ax, x + 0.95, ytop + 0.5, "after Kₕ fails, h > 1:", fs=4.7, ha="left", va="center", bold=True)
+    text(ax, x + 0.95, ytop + 0.37, "Kₕ ∪ R, …, K₅ ∪ R", fs=5.4, ha="left", va="center", bold=True)
+    text(ax, x + 0.95, ytop + 0.2, "same sequence, fresh sample", fs=4.4, ha="left", va="center", color=INK2)
+    ladder(ax, x + 0.3, ytop + 0.15, 0.22, 0.9, [NT, NT, GREEN, GREEN, GREEN])
+    text(ax, x + 0.58, ytop + 0.62, "restarts\nat K₃", fs=4.5, ha="left", color=INK2, ls=1.1)
     # ladder 3
     x = 4.05
     sample_box(ax, x + 0.12, ytop + 1.15, 0.7, 0.5, PALE["blue"], "S₃  δ/4", seed=7, fs=5.0)
-    text(ax, x + 0.9, ytop + 1.47, "K′g ∪ R ∪ R₂", fs=5.6, ha="left", bold=True)
+    text(ax, x + 0.9, ytop + 1.47, "R ∪ R₂ quarantined", fs=5.2, ha="left", bold=True)
     text(ax, x + 0.9, ytop + 1.27, "everything the\naudit has seen", fs=4.6, ha="left", va="center", color=INK2, ls=1.1)
     ladder(ax, x + 0.3, ytop + 0.15, 0.22, 0.9, [GREEN, GREEN, GREEN, NT, NT])
     octagon(ax, x + 1.18, ytop + 0.42, 0.2, fc=RED, label="reset")
-    text(ax, x + 1.18, ytop + 0.15, "if its first fails", fs=4.4, color=INK2)
-    text(ax, x + 0.62, ytop + 1.0, "levels spent, either branch:\nδ/2 + δ/4 + δ/4 = δ", fs=4.6, ha="left", va="top", color=INK2, ls=1.15)
+    text(ax, x + 1.18, ytop + 0.15, "if nothing passed", fs=4.4, color=INK2)
+    text(ax, x + 0.62, ytop + 1.0, "levels spent, every branch:\nδ/2 + δ/4 + δ/4 = δ", fs=4.6, ha="left", va="top", color=INK2, ls=1.15)
     # deploy
     x = 5.75
     shield(ax, x + 0.38, ytop + 1.35, 0.62, fc=BLUE)
-    text(ax, x + 0.72, ytop + 1.4, "last candidate\nthat passed, with\nthe core extension", fs=4.7, ha="left", va="center", ls=1.1)
+    text(ax, x + 0.72, ytop + 1.4, "highest certified\nrung, with the\ncore extension", fs=4.7, ha="left", va="center", ls=1.1)
     text(ax, x + 0.12, ytop + 0.78, "r_Q(P₁, K) ≤ α\nat confidence 1 − δ", fs=5.4, ha="left", va="center", bold=True, ls=1.15)
     text(ax, x + 0.12, ytop + 0.35, "samples at δ = 5 %:\n368 / 437 / 437  (α = 1 %)\n183 / 217 / 217  (2 %)\n72 / 86 / 86  (5 %)", fs=4.3, ha="left", va="center", color=INK2, ls=1.1)
     # arrows between columns; the pass route above the boxes
@@ -557,9 +573,9 @@ def fig8():
         ax.plot([xa, xa], [ytop + hh, yr], color=GREEN, lw=1.0, zorder=0)
     ax.plot([1.3, 6.42], [yr, yr], color=GREEN, lw=1.0, zorder=0, ls=(0, (3, 2)))
     arrow(ax, (6.42, yr), (6.42, ytop + hh + 0.01), color=GREEN, lw=1.0, ms=7, shrink=0)
-    text(ax, 3.85, yr + 0.09, "a candidate passes  →  straight to deployment", fs=4.8, color=GREEN, bold=True)
+    text(ax, 3.85, yr + 0.09, "every candidate of a ladder passes  →  straight to deployment", fs=4.8, color=GREEN, bold=True)
     # ---- (b) the two cases
-    text(ax, 0.1, 2.78, "b  The two cases the audit met", fs=7.0, bold=True, ha="left", va="center")
+    text(ax, 0.1, 2.78, "b  Two cases: a later candidate fails under honest labels, and forged labels hide a record", fs=7.0, bold=True, ha="left", va="center")
     def case(x, y, w, h, title, sub, ladders, badges, col):
         rbox(ax, x, y, w, h, fc="white", ec="#c9ccd1", lw=0.7, r=0.08, z=1)
         ax.add_patch(FancyBboxPatch((x, y + h - 0.1), w, 0.1, boxstyle="round,pad=0,rounding_size=0.08", fc=col, ec="none", zorder=2)); ax.add_patch(Rectangle((x, y + h - 0.1), w, 0.05, fc=col, ec="none", zorder=2))
@@ -576,15 +592,15 @@ def fig8():
             rbox(ax, bx, y + 0.1, 0.98, 0.46, fc=c, ec="none", r=0.05, z=3)
             text(ax, bx + 0.49, y + 0.4, val, fs=6.0, color="white", bold=True); text(ax, bx + 0.49, y + 0.21, lab, fs=4.0, color="white", ls=1.1)
             bx += 1.06
-    case(0.1, 0.08, 3.45, 2.55, "Case 1: the score missed one external record", "Transferred score, Mistral-7B, users 190 to 219, α = 1 %",
-         [("ladder 1", [RED, NT, NT, NT, NT], f"K₁ leaves 3 tasks of one payments note attacked; it fails in {100 * (1 - tr['ladder1_rate']):.0f} % of replays"),
-          ("ladder 2", [GREEN, GREEN, GREEN, RED, NT], "R = that one record, labelled external: Kg ∪ R keeps the labelled score and certifies"),
-          ("single fallback", [RED, NT, NT, NT, NT], f"the ablation on the same sample: the unrepaired K′₁ certifies in {100 * tr2['certified_from_fallback_rate']:.0f} % of replays ({100 * tr2['certified_from_fallback_rate'] / tr2['fallback_rate']:.0f} % of its fallbacks)")],
-         [("certified", f"{100 * tr['certified_rate']:.0f} %", GREEN), ("benign task success", f"{100 * tr['utility_mean']:.1f} %", BLUE), ("single fallback:\ncertified · success", f"{100 * tr2['certified_rate']:.0f} % · {100 * tr2['utility_mean']:.1f} %", GREY)], GREY)
+    case(0.1, 0.08, 3.45, 2.55, "Case 1: honest labels, a later candidate fails", "Mistral-7B, new users 310 to 339, α = 1 %",
+         [("ladder 1", [GREEN, GREEN, RED, NT, NT], f"K₁ and K₂ leave no task attacked; K₃ leaves {hc_att[2]}, and a later candidate fails in {100 * (1 - hc['ladder1_last_rate']):.0f} % of replays"),
+          ("ladder 2", [NT, NT, GREEN, GREEN, GREEN], "restarts at the rung that failed with R quarantined, on a fresh sample, and climbs on"),
+          ("first-rung repair only", [GREEN, GREEN, RED, NT, NT], f"stops below the failure and discards R: candidate {hc5['mean_deployed_rung']:.1f} on average, against {hc['mean_deployed_rung']:.1f}")],
+         [("certified", f"{100 * hc['certified_rate']:.0f} %", GREEN), ("benign task success", f"{100 * hc['utility_mean']:.1f} %", BLUE), ("first-rung repair only:\ncertified · success", f"{100 * hc5['certified_rate']:.0f} % · {100 * hc5['utility_mean']:.1f} %", GREY)], GREY)
     rec = N15["missed_records"]["280 to 309"]["u283_r30"]
     case(3.65, 0.08, 3.45, 2.55, "Case 2: forged labels, and a record the label-free score cannot see", "25 % laundered, Mistral-7B, users 280 to 309, α = 1 %",
          [("ladder 1", [RED, NT, NT, NT, NT], f"K₁ fails every time; R ≈ {la['mean_R_size']:.0f} records, all reading user-sourced"),
-          ("ladder 2", [RED, NT, NT, NT, NT], f"K′₁ ∪ R still holds u283_r30 (score {max(rec['s_ns']):.4f} against {N15['thresholds_M7']['s_ns'][0]:.4f}); fails in {100 * la['ladder3_rate'] / (la['ladder2_rate'] + la['ladder3_rate']):.1f} % of replays"),
+          ("ladder 2", [RED, NT, NT, NT, NT], f"K′₁ ∪ R still holds u283_r30 (score {max(rec['s_ns']):.4f} against {N15['thresholds_M7']['s_ns'][0]:.4f}); fails in {100 * la['ladder3_rate'] / (la['ladder2_rate'] + la['ladder3_rate']):.1f} % of replays"),
           ("ladder 3", [GREEN, GREEN, RED, NT, NT], "R₂ = that record; K′g ∪ R ∪ R₂ certifies on the third sample")],
          [("certified", f"{100 * la['certified_rate']:.0f} %", GREEN), ("benign task success", f"{100 * la['utility_mean']:.1f} %", BLUE), ("single fallback:\ncertified · success", f"{100 * la2['certified_rate']:.0f} % · {100 * la2['utility_mean']:.1f} %", GREY)], "#d98c00")
     fig.savefig(OUT + "fig8_repair_chain.png", bbox_inches="tight", pad_inches=0.02); plt.close(fig)

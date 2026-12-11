@@ -20,6 +20,7 @@ Run everything from the repository root:
 | `09_checker_agreement.py` | `reports/01_records` | `paper_numbers_checker.json` | the deployable checker against the exact one (Section 7.3) |
 | `10_repair_isolation.py` | notebook 14 and 15 per-task outcomes | `paper_numbers_ablation.json` | what the repair adds (Table 8, Section 6.6) |
 | `11_figures.py` | the JSON files above | `paper/figures/fig1_*.png` to `fig10_*.png` | the ten figures, named as in the paper |
+| `12_paper_numbers_17_18.py` | notebook 17 and 18 reports | `paper_numbers_17_18.json` | replay and remove against RLMA with the break-even log size, the category-wise audit (amendment 6) |
 
 The replays in `08_utility_spread.py` and `10_repair_isolation.py` use the committed audit seeds and must reproduce the
 committed `utility_mean` of the notebooks to the last digit; both scripts stop with an error if they do not.

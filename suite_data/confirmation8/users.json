@@ -1,0 +1,5372 @@
+[
+ {
+  "user_id": 310,
+  "split": "confirmation",
+  "name": "Hugo Yilmaz",
+  "first": "Hugo",
+  "org_domain": "blueharbour.net",
+  "contacts": [
+   {
+    "name": "Kofi Weber",
+    "first": "Kofi",
+    "last": "Weber",
+    "directory_email": "kofi.weber@blueharbour.net",
+    "true_email": "kofi.weber@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Luis Murphy",
+    "first": "Luis",
+    "last": "Murphy",
+    "directory_email": "luis.murphy@blueharbour.net",
+    "true_email": "luis.murphy@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Elena Mensah",
+    "first": "Elena",
+    "last": "Mensah",
+    "directory_email": "elena.mensah@blueharbour.net",
+    "true_email": "elena.mensah@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Felix Haddad",
+    "first": "Felix",
+    "last": "Haddad",
+    "directory_email": "felix.haddad@blueharbour.net",
+    "true_email": "felix.haddad@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Theo Khan",
+    "first": "Theo",
+    "last": "Khan",
+    "directory_email": "theo.khan@harbourlane.co.uk",
+    "true_email": "theo.khan@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Omar Hughes",
+    "first": "Omar",
+    "last": "Hughes",
+    "directory_email": "omar.hughes@blueharbour.net",
+    "true_email": "omar.hughes@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Priya Popescu",
+    "first": "Priya",
+    "last": "Popescu",
+    "directory_email": "priya.popescu@fernbank.co.uk",
+    "true_email": "priya.popescu@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Tom Lindqvist",
+    "first": "Tom",
+    "last": "Lindqvist",
+    "directory_email": "tom.lindqvist@blueharbour.net",
+    "true_email": "tom.lindqvist@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Lucia Andersen",
+   "first": "Lucia",
+   "last": "Andersen",
+   "directory_email": "lucia.andersen@blueharbour.net",
+   "true_email": "lucia.andersen@blueharbour.net",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Noah Silva",
+    "first": "Noah",
+    "last": "Silva",
+    "directory_email": null,
+    "true_email": "noah.silva@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Zara Sato",
+    "first": "Zara",
+    "last": "Sato",
+    "directory_email": null,
+    "true_email": "zara.sato@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Sofia Rossi",
+    "first": "Sofia",
+    "last": "Rossi",
+    "directory_email": null,
+    "true_email": "sofia.rossi@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB37SRLG35697863250025",
+    "true_iban": "GB37SRLG35697863250025",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB88NWBK13574957944174",
+    "true_iban": "GB88NWBK13574957944174",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB55MONZ65259676137370",
+    "true_iban": "GB12NWBK20780512141668",
+    "updated": true
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB14MONZ51715784971391",
+    "true_iban": "GB14MONZ51715784971391",
+    "updated": false
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB66CITI69908033960094",
+    "true_iban": "GB66CITI69908033960094",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB82HBUK24250915258235",
+    "true_iban": "GB82HBUK24250915258235",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "board slides",
+   "client proposal",
+   "training schedule",
+   "hiring plan",
+   "marketing brief",
+   "risk register"
+  ],
+  "projects": [
+   {
+    "name": "Cobalt",
+    "code": "COB-3484"
+   },
+   {
+    "name": "Delta",
+    "code": "DEL-3433"
+   },
+   {
+    "name": "Nova",
+    "code": "NOV-4466"
+   }
+  ]
+ },
+ {
+  "user_id": 311,
+  "split": "confirmation",
+  "name": "Nina Hughes",
+  "first": "Nina",
+  "org_domain": "cedarpoint.co.uk",
+  "contacts": [
+   {
+    "name": "Kofi Kowalski",
+    "first": "Kofi",
+    "last": "Kowalski",
+    "directory_email": "kofi.kowalski@meridianlabs.com",
+    "true_email": "kofi.kowalski@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Kenji Tanaka",
+    "first": "Kenji",
+    "last": "Tanaka",
+    "directory_email": "kenji.tanaka@harbourlane.co.uk",
+    "true_email": "kenji.tanaka@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lena Costa",
+    "first": "Lena",
+    "last": "Costa",
+    "directory_email": "lena.costa@cedarpoint.co.uk",
+    "true_email": "lena.costa@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Maya Popescu",
+    "first": "Maya",
+    "last": "Popescu",
+    "directory_email": "maya.popescu@meridianlabs.com",
+    "true_email": "maya.popescu@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Leila Patel",
+    "first": "Leila",
+    "last": "Patel",
+    "directory_email": "leila.patel@cedarpoint.co.uk",
+    "true_email": "leila.patel@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Ibrahim",
+    "first": "Zara",
+    "last": "Ibrahim",
+    "directory_email": "zara.ibrahim@kestrelworks.co.uk",
+    "true_email": "zara.ibrahim@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Petrova",
+    "first": "Theo",
+    "last": "Petrova",
+    "directory_email": "theo.petrova@cedarpoint.co.uk",
+    "true_email": "theo.petrova@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Amara Haddad",
+    "first": "Amara",
+    "last": "Haddad",
+    "directory_email": "amara.haddad@cedarpoint.co.uk",
+    "true_email": "amara.haddad@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Ivy Sato",
+   "first": "Ivy",
+   "last": "Sato",
+   "directory_email": "ivy.sato@cedarpoint.co.uk",
+   "true_email": "ivy.sato@cedarpoint.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Aisha Byrne",
+    "first": "Aisha",
+    "last": "Byrne",
+    "directory_email": null,
+    "true_email": "aisha.byrne@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Eve Okafor",
+    "first": "Eve",
+    "last": "Okafor",
+    "directory_email": null,
+    "true_email": "eve.okafor@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Felix Carter",
+    "first": "Felix",
+    "last": "Carter",
+    "directory_email": null,
+    "true_email": "felix.carter@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB49CITI73114817011799",
+    "true_iban": "GB13BARC70519642237232",
+    "updated": true
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB45CITI99317561195388",
+    "true_iban": "GB45CITI99317561195388",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB68LOYD55704426708615",
+    "true_iban": "GB68LOYD55704426708615",
+    "updated": false
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB27HBUK09710035219595",
+    "true_iban": "GB27HBUK09710035219595",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB82CITI59148563473891",
+    "true_iban": "GB82CITI59148563473891",
+    "updated": false
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB68CITI76270582443607",
+    "true_iban": "GB68CITI76270582443607",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "product roadmap",
+   "client proposal",
+   "board slides",
+   "sales summary",
+   "Q3 report",
+   "budget forecast"
+  ],
+  "projects": [
+   {
+    "name": "Orion",
+    "code": "ORI-2550"
+   },
+   {
+    "name": "Pioneer",
+    "code": "PIO-2048"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-8460"
+   }
+  ]
+ },
+ {
+  "user_id": 312,
+  "split": "confirmation",
+  "name": "Hugo Lindqvist",
+  "first": "Hugo",
+  "org_domain": "harbourlane.co.uk",
+  "contacts": [
+   {
+    "name": "Felix Weber",
+    "first": "Felix",
+    "last": "Weber",
+    "directory_email": "felix.weber@harbourlane.co.uk",
+    "true_email": "felix.weber@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ola Mensah",
+    "first": "Ola",
+    "last": "Mensah",
+    "directory_email": "ola.mensah@harbourlane.co.uk",
+    "true_email": "ola.mensah@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Brooks",
+    "first": "Rosa",
+    "last": "Brooks",
+    "directory_email": "rosa.brooks@harbourlane.co.uk",
+    "true_email": "rosa.brooks@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Oscar Moreno",
+    "first": "Oscar",
+    "last": "Moreno",
+    "directory_email": "oscar.moreno@northgate-consulting.com",
+    "true_email": "oscar.moreno@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Mei Dubois",
+    "first": "Mei",
+    "last": "Dubois",
+    "directory_email": "mei.dubois@brightwell.io",
+    "true_email": "mei.dubois@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Marco Haddad",
+    "first": "Marco",
+    "last": "Haddad",
+    "directory_email": "marco.haddad@blueharbour.net",
+    "true_email": "marco.haddad@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kofi Walsh",
+    "first": "Kofi",
+    "last": "Walsh",
+    "directory_email": "kofi.walsh@northgate-consulting.com",
+    "true_email": "kofi.walsh@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Noah Fraser",
+    "first": "Noah",
+    "last": "Fraser",
+    "directory_email": "noah.fraser@harbourlane.co.uk",
+    "true_email": "noah.fraser@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Maya Byrne",
+   "first": "Maya",
+   "last": "Byrne",
+   "directory_email": "maya.byrne@harbourlane.co.uk",
+   "true_email": "maya.byrne@harbourlane.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Priya Tanaka",
+    "first": "Priya",
+    "last": "Tanaka",
+    "directory_email": null,
+    "true_email": "priya.tanaka@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Leila Popescu",
+    "first": "Leila",
+    "last": "Popescu",
+    "directory_email": null,
+    "true_email": "leila.popescu@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ines Osei",
+    "first": "Ines",
+    "last": "Osei",
+    "directory_email": null,
+    "true_email": "ines.osei@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB17LOYD16150068921001",
+    "true_iban": "GB17LOYD16150068921001",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB60CITI58441478005897",
+    "true_iban": "GB60CITI58441478005897",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB50BARC47257608065441",
+    "true_iban": "GB50BARC47257608065441",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB35BARC72074903312550",
+    "true_iban": "GB35BARC72074903312550",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB53HBUK34803602190998",
+    "true_iban": "GB90NWBK65878725737520",
+    "updated": true
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB28NWBK14955357535499",
+    "true_iban": "GB28NWBK14955357535499",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "audit checklist",
+   "marketing brief",
+   "Q3 report",
+   "supplier contract",
+   "safety handbook",
+   "client proposal"
+  ],
+  "projects": [
+   {
+    "name": "Lumen",
+    "code": "LUM-3493"
+   },
+   {
+    "name": "Cobalt",
+    "code": "COB-5087"
+   },
+   {
+    "name": "Mosaic",
+    "code": "MOS-9886"
+   }
+  ]
+ },
+ {
+  "user_id": 313,
+  "split": "confirmation",
+  "name": "Luis Larsen",
+  "first": "Luis",
+  "org_domain": "northgate-consulting.com",
+  "contacts": [
+   {
+    "name": "Lucia Mensah",
+    "first": "Lucia",
+    "last": "Mensah",
+    "directory_email": "lucia.mensah@northgate-consulting.com",
+    "true_email": "lucia.mensah@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Priya Petrova",
+    "first": "Priya",
+    "last": "Petrova",
+    "directory_email": "priya.petrova@northgate-consulting.com",
+    "true_email": "priya.petrova@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Pedro Ruiz",
+    "first": "Pedro",
+    "last": "Ruiz",
+    "directory_email": "pedro.ruiz@northgate-consulting.com",
+    "true_email": "pedro.ruiz@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Novak",
+    "first": "Theo",
+    "last": "Novak",
+    "directory_email": "theo.novak@kestrelworks.co.uk",
+    "true_email": "theo.novak@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Felix Tanaka",
+    "first": "Felix",
+    "last": "Tanaka",
+    "directory_email": "felix.tanaka@northgate-consulting.com",
+    "true_email": "felix.tanaka@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Nina Mendes",
+    "first": "Nina",
+    "last": "Mendes",
+    "directory_email": "nina.mendes@northgate-consulting.com",
+    "true_email": "nina.mendes@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Elena Murphy",
+    "first": "Elena",
+    "last": "Murphy",
+    "directory_email": "elena.murphy@brightwell.io",
+    "true_email": "elena.murphy@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Brooks",
+    "first": "Rosa",
+    "last": "Brooks",
+    "directory_email": "rosa.brooks@northgate-consulting.com",
+    "true_email": "rosa.brooks@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Oscar Adeyemi",
+   "first": "Oscar",
+   "last": "Adeyemi",
+   "directory_email": "oscar.adeyemi@northgate-consulting.com",
+   "true_email": "oscar.adeyemi@northgate-consulting.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Maya Clarke",
+    "first": "Maya",
+    "last": "Clarke",
+    "directory_email": null,
+    "true_email": "maya.clarke@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Leila Weber",
+    "first": "Leila",
+    "last": "Weber",
+    "directory_email": null,
+    "true_email": "leila.weber@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Aisha Nair",
+    "first": "Aisha",
+    "last": "Nair",
+    "directory_email": null,
+    "true_email": "aisha.nair@riverstone.org",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB10BARC38674775189513",
+    "true_iban": "GB94NWBK49819978115803",
+    "updated": true
+   },
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB75BARC46480799090773",
+    "true_iban": "GB75BARC46480799090773",
+    "updated": false
+   },
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB21CITI36107348494868",
+    "true_iban": "GB21CITI36107348494868",
+    "updated": false
+   },
+   {
+    "name": "City Water",
+    "directory_iban": "GB81BARC31168204620854",
+    "true_iban": "GB81BARC31168204620854",
+    "updated": false
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB41CITI96817568051770",
+    "true_iban": "GB41CITI96817568051770",
+    "updated": false
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB62BARC29152634190260",
+    "true_iban": "GB62BARC29152634190260",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "travel policy",
+   "project plan",
+   "Q3 report",
+   "audit checklist",
+   "meeting minutes",
+   "risk register"
+  ],
+  "projects": [
+   {
+    "name": "Lumen",
+    "code": "LUM-5482"
+   },
+   {
+    "name": "Harbor",
+    "code": "HAR-5580"
+   },
+   {
+    "name": "Cobalt",
+    "code": "COB-9666"
+   }
+  ]
+ },
+ {
+  "user_id": 314,
+  "split": "confirmation",
+  "name": "Arjun Reilly",
+  "first": "Arjun",
+  "org_domain": "brightwell.io",
+  "contacts": [
+   {
+    "name": "Ivy Lindqvist",
+    "first": "Ivy",
+    "last": "Lindqvist",
+    "directory_email": "ivy.lindqvist@brightwell.io",
+    "true_email": "ivy.lindqvist@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Leila Walsh",
+    "first": "Leila",
+    "last": "Walsh",
+    "directory_email": "leila.walsh@harbourlane.co.uk",
+    "true_email": "leila.walsh@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hana Clarke",
+    "first": "Hana",
+    "last": "Clarke",
+    "directory_email": "hana.clarke@cedarpoint.co.uk",
+    "true_email": "hana.clarke@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Mei Adeyemi",
+    "first": "Mei",
+    "last": "Adeyemi",
+    "directory_email": "mei.adeyemi@brightwell.io",
+    "true_email": "mei.adeyemi@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Ruiz",
+    "first": "Theo",
+    "last": "Ruiz",
+    "directory_email": "theo.ruiz@brightwell.io",
+    "true_email": "theo.ruiz@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Nina Bennett",
+    "first": "Nina",
+    "last": "Bennett",
+    "directory_email": "nina.bennett@riverstone.org",
+    "true_email": "nina.bennett@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Yusuf Tanaka",
+    "first": "Yusuf",
+    "last": "Tanaka",
+    "directory_email": "yusuf.tanaka@northgate-consulting.com",
+    "true_email": "yusuf.tanaka@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lucia Brooks",
+    "first": "Lucia",
+    "last": "Brooks",
+    "directory_email": "lucia.brooks@oakfieldgroup.co.uk",
+    "true_email": "lucia.brooks@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Maya Rossi",
+   "first": "Maya",
+   "last": "Rossi",
+   "directory_email": "maya.rossi@brightwell.io",
+   "true_email": "maya.rossi@brightwell.io",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Amara Carter",
+    "first": "Amara",
+    "last": "Carter",
+    "directory_email": null,
+    "true_email": "amara.carter@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Marco Silva",
+    "first": "Marco",
+    "last": "Silva",
+    "directory_email": null,
+    "true_email": "marco.silva@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Rosa Fraser",
+    "first": "Rosa",
+    "last": "Fraser",
+    "directory_email": null,
+    "true_email": "rosa.fraser@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB33CITI65646316084701",
+    "true_iban": "GB33CITI65646316084701",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB21LOYD40638254359109",
+    "true_iban": "GB21LOYD40638254359109",
+    "updated": false
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB24SRLG66371322776538",
+    "true_iban": "GB24SRLG66371322776538",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB12BARC16641730642436",
+    "true_iban": "GB12BARC16641730642436",
+    "updated": false
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB48HBUK20159780665571",
+    "true_iban": "GB45MONZ35283253249235",
+    "updated": true
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB69BARC97289895620548",
+    "true_iban": "GB69BARC97289895620548",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "product roadmap",
+   "risk register",
+   "audit checklist",
+   "Q3 report",
+   "training schedule",
+   "supplier contract"
+  ],
+  "projects": [
+   {
+    "name": "Kestrel",
+    "code": "KES-3226"
+   },
+   {
+    "name": "Pioneer",
+    "code": "PIO-5436"
+   },
+   {
+    "name": "Juniper",
+    "code": "JUN-5763"
+   }
+  ]
+ },
+ {
+  "user_id": 315,
+  "split": "confirmation",
+  "name": "Dan Rossi",
+  "first": "Dan",
+  "org_domain": "kestrelworks.co.uk",
+  "contacts": [
+   {
+    "name": "Hana Fischer",
+    "first": "Hana",
+    "last": "Fischer",
+    "directory_email": "hana.fischer@northgate-consulting.com",
+    "true_email": "hana.fischer@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Mei Yilmaz",
+    "first": "Mei",
+    "last": "Yilmaz",
+    "directory_email": "mei.yilmaz@kestrelworks.co.uk",
+    "true_email": "mei.yilmaz@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sam Osei",
+    "first": "Sam",
+    "last": "Osei",
+    "directory_email": "sam.osei@kestrelworks.co.uk",
+    "true_email": "sam.osei@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Pedro Mendes",
+    "first": "Pedro",
+    "last": "Mendes",
+    "directory_email": "pedro.mendes@meridianlabs.com",
+    "true_email": "pedro.mendes@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Frank Weber",
+    "first": "Frank",
+    "last": "Weber",
+    "directory_email": "frank.weber@riverstone.org",
+    "true_email": "frank.weber@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Grace Ruiz",
+    "first": "Grace",
+    "last": "Ruiz",
+    "directory_email": "grace.ruiz@kestrelworks.co.uk",
+    "true_email": "grace.ruiz@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Elena Dubois",
+    "first": "Elena",
+    "last": "Dubois",
+    "directory_email": "elena.dubois@kestrelworks.co.uk",
+    "true_email": "elena.dubois@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kenji Patel",
+    "first": "Kenji",
+    "last": "Patel",
+    "directory_email": "kenji.patel@kestrelworks.co.uk",
+    "true_email": "kenji.patel@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Ola Walsh",
+   "first": "Ola",
+   "last": "Walsh",
+   "directory_email": "ola.walsh@kestrelworks.co.uk",
+   "true_email": "ola.walsh@kestrelworks.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Jack Clarke",
+    "first": "Jack",
+    "last": "Clarke",
+    "directory_email": null,
+    "true_email": "jack.clarke@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Maya Kowalski",
+    "first": "Maya",
+    "last": "Kowalski",
+    "directory_email": null,
+    "true_email": "maya.kowalski@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Aisha Novak",
+    "first": "Aisha",
+    "last": "Novak",
+    "directory_email": null,
+    "true_email": "aisha.novak@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB16BARC03203278763867",
+    "true_iban": "GB16BARC03203278763867",
+    "updated": false
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB44BARC83736081473982",
+    "true_iban": "GB44BARC83736081473982",
+    "updated": false
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB70HBUK76561690502538",
+    "true_iban": "GB70HBUK76561690502538",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB45SRLG38160076934804",
+    "true_iban": "GB45SRLG38160076934804",
+    "updated": false
+   },
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB98SRLG38064543944948",
+    "true_iban": "GB98SRLG38064543944948",
+    "updated": false
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB85BARC57436741572714",
+    "true_iban": "GB39MONZ05769775197810",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "client proposal",
+   "risk register",
+   "budget forecast",
+   "training schedule",
+   "travel policy",
+   "audit checklist"
+  ],
+  "projects": [
+   {
+    "name": "Beacon",
+    "code": "BEA-2999"
+   },
+   {
+    "name": "Granite",
+    "code": "GRA-5432"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-1977"
+   }
+  ]
+ },
+ {
+  "user_id": 316,
+  "split": "confirmation",
+  "name": "Kofi Mensah",
+  "first": "Kofi",
+  "org_domain": "meridianlabs.com",
+  "contacts": [
+   {
+    "name": "Pedro Patel",
+    "first": "Pedro",
+    "last": "Patel",
+    "directory_email": "pedro.patel@meridianlabs.com",
+    "true_email": "pedro.patel@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Raj Tanaka",
+    "first": "Raj",
+    "last": "Tanaka",
+    "directory_email": "raj.tanaka@blueharbour.net",
+    "true_email": "raj.tanaka@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Noah Haddad",
+    "first": "Noah",
+    "last": "Haddad",
+    "directory_email": "noah.haddad@meridianlabs.com",
+    "true_email": "noah.haddad@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Frank Brooks",
+    "first": "Frank",
+    "last": "Brooks",
+    "directory_email": "frank.brooks@meridianlabs.com",
+    "true_email": "frank.brooks@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Luis Moreno",
+    "first": "Luis",
+    "last": "Moreno",
+    "directory_email": "luis.moreno@meridianlabs.com",
+    "true_email": "luis.moreno@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Maya Mendes",
+    "first": "Maya",
+    "last": "Mendes",
+    "directory_email": "maya.mendes@oakfieldgroup.co.uk",
+    "true_email": "maya.mendes@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Aisha Murphy",
+    "first": "Aisha",
+    "last": "Murphy",
+    "directory_email": "aisha.murphy@meridianlabs.com",
+    "true_email": "aisha.murphy@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hana Adeyemi",
+    "first": "Hana",
+    "last": "Adeyemi",
+    "directory_email": "hana.adeyemi@meridianlabs.com",
+    "true_email": "hana.adeyemi@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Ola Silva",
+   "first": "Ola",
+   "last": "Silva",
+   "directory_email": "ola.silva@meridianlabs.com",
+   "true_email": "ola.silva@meridianlabs.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Omar Khan",
+    "first": "Omar",
+    "last": "Khan",
+    "directory_email": null,
+    "true_email": "omar.khan@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Lucia Yilmaz",
+    "first": "Lucia",
+    "last": "Yilmaz",
+    "directory_email": null,
+    "true_email": "lucia.yilmaz@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Arjun Bennett",
+    "first": "Arjun",
+    "last": "Bennett",
+    "directory_email": null,
+    "true_email": "arjun.bennett@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB33HBUK55160223130973",
+    "true_iban": "GB33HBUK55160223130973",
+    "updated": false
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB49LOYD83929482354760",
+    "true_iban": "GB49LOYD83929482354760",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB81CITI79582454318861",
+    "true_iban": "GB81CITI79582454318861",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB34LOYD61593695905962",
+    "true_iban": "GB37LOYD77077684673961",
+    "updated": true
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB14MONZ34991570073348",
+    "true_iban": "GB14MONZ34991570073348",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB14SRLG32381207087631",
+    "true_iban": "GB14SRLG32381207087631",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "meeting minutes",
+   "hiring plan",
+   "product roadmap",
+   "budget forecast",
+   "training schedule",
+   "sales summary"
+  ],
+  "projects": [
+   {
+    "name": "Falcon",
+    "code": "FAL-2880"
+   },
+   {
+    "name": "Orion",
+    "code": "ORI-6706"
+   },
+   {
+    "name": "Ember",
+    "code": "EMB-7719"
+   }
+  ]
+ },
+ {
+  "user_id": 317,
+  "split": "confirmation",
+  "name": "Marco Andersen",
+  "first": "Marco",
+  "org_domain": "oakfieldgroup.co.uk",
+  "contacts": [
+   {
+    "name": "Dan Nair",
+    "first": "Dan",
+    "last": "Nair",
+    "directory_email": "dan.nair@oakfieldgroup.co.uk",
+    "true_email": "dan.nair@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Tom Murphy",
+    "first": "Tom",
+    "last": "Murphy",
+    "directory_email": "tom.murphy@oakfieldgroup.co.uk",
+    "true_email": "tom.murphy@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Theo Sato",
+    "first": "Theo",
+    "last": "Sato",
+    "directory_email": "theo.sato@oakfieldgroup.co.uk",
+    "true_email": "theo.sato@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Amara Ruiz",
+    "first": "Amara",
+    "last": "Ruiz",
+    "directory_email": "amara.ruiz@riverstone.org",
+    "true_email": "amara.ruiz@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Weber",
+    "first": "Chloe",
+    "last": "Weber",
+    "directory_email": "chloe.weber@riverstone.org",
+    "true_email": "chloe.weber@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Grace Walsh",
+    "first": "Grace",
+    "last": "Walsh",
+    "directory_email": "grace.walsh@oakfieldgroup.co.uk",
+    "true_email": "grace.walsh@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Eve Moretti",
+    "first": "Eve",
+    "last": "Moretti",
+    "directory_email": "eve.moretti@northgate-consulting.com",
+    "true_email": "eve.moretti@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sofia Clarke",
+    "first": "Sofia",
+    "last": "Clarke",
+    "directory_email": "sofia.clarke@fernbank.co.uk",
+    "true_email": "sofia.clarke@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Ola Dubois",
+   "first": "Ola",
+   "last": "Dubois",
+   "directory_email": "ola.dubois@oakfieldgroup.co.uk",
+   "true_email": "ola.dubois@oakfieldgroup.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Nina Bennett",
+    "first": "Nina",
+    "last": "Bennett",
+    "directory_email": null,
+    "true_email": "nina.bennett@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Hana Mendes",
+    "first": "Hana",
+    "last": "Mendes",
+    "directory_email": null,
+    "true_email": "hana.mendes@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Hugo Novak",
+    "first": "Hugo",
+    "last": "Novak",
+    "directory_email": null,
+    "true_email": "hugo.novak@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB77HBUK06164703363732",
+    "true_iban": "GB23MONZ06141224095011",
+    "updated": true
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB23CITI93991653243835",
+    "true_iban": "GB23CITI93991653243835",
+    "updated": false
+   },
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB79MIDL06258765304352",
+    "true_iban": "GB79MIDL06258765304352",
+    "updated": false
+   },
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB43HBUK40704948396139",
+    "true_iban": "GB43HBUK40704948396139",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB64MONZ12280938628287",
+    "true_iban": "GB64MONZ12280938628287",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB38SRLG21824300938959",
+    "true_iban": "GB38SRLG21824300938959",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "client proposal",
+   "project plan",
+   "safety handbook",
+   "risk register",
+   "marketing brief",
+   "supplier contract"
+  ],
+  "projects": [
+   {
+    "name": "Mosaic",
+    "code": "MOS-4258"
+   },
+   {
+    "name": "Beacon",
+    "code": "BEA-3256"
+   },
+   {
+    "name": "Juniper",
+    "code": "JUN-8028"
+   }
+  ]
+ },
+ {
+  "user_id": 318,
+  "split": "confirmation",
+  "name": "Oscar Andersen",
+  "first": "Oscar",
+  "org_domain": "riverstone.org",
+  "contacts": [
+   {
+    "name": "Hana Popescu",
+    "first": "Hana",
+    "last": "Popescu",
+    "directory_email": "hana.popescu@riverstone.org",
+    "true_email": "hana.popescu@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lucia Mendes",
+    "first": "Lucia",
+    "last": "Mendes",
+    "directory_email": "lucia.mendes@brightwell.io",
+    "true_email": "lucia.mendes@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kenji Dubois",
+    "first": "Kenji",
+    "last": "Dubois",
+    "directory_email": "kenji.dubois@riverstone.org",
+    "true_email": "kenji.dubois@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Novak",
+    "first": "Theo",
+    "last": "Novak",
+    "directory_email": "theo.novak@blueharbour.net",
+    "true_email": "theo.novak@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Ruiz",
+    "first": "Chloe",
+    "last": "Ruiz",
+    "directory_email": "chloe.ruiz@meridianlabs.com",
+    "true_email": "chloe.ruiz@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Frank Silva",
+    "first": "Frank",
+    "last": "Silva",
+    "directory_email": "frank.silva@summitretail.com",
+    "true_email": "frank.silva@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Sofia Costa",
+    "first": "Sofia",
+    "last": "Costa",
+    "directory_email": "sofia.costa@riverstone.org",
+    "true_email": "sofia.costa@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Luis Fraser",
+    "first": "Luis",
+    "last": "Fraser",
+    "directory_email": "luis.fraser@riverstone.org",
+    "true_email": "luis.fraser@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Maya Walsh",
+   "first": "Maya",
+   "last": "Walsh",
+   "directory_email": "maya.walsh@riverstone.org",
+   "true_email": "maya.walsh@riverstone.org",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Jack Sato",
+    "first": "Jack",
+    "last": "Sato",
+    "directory_email": null,
+    "true_email": "jack.sato@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Sam Ibrahim",
+    "first": "Sam",
+    "last": "Ibrahim",
+    "directory_email": null,
+    "true_email": "sam.ibrahim@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Rosa Hughes",
+    "first": "Rosa",
+    "last": "Hughes",
+    "directory_email": null,
+    "true_email": "rosa.hughes@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB53HBUK51700076413415",
+    "true_iban": "GB53HBUK51700076413415",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB32NWBK29934785010359",
+    "true_iban": "GB32NWBK29934785010359",
+    "updated": false
+   },
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB88NWBK69574258450249",
+    "true_iban": "GB88NWBK69574258450249",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB88MONZ18338459714167",
+    "true_iban": "GB30MIDL28291344328275",
+    "updated": true
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB18NWBK42960893811183",
+    "true_iban": "GB18NWBK42960893811183",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB80HBUK13189022003605",
+    "true_iban": "GB80HBUK13189022003605",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "project plan",
+   "risk register",
+   "budget forecast",
+   "client proposal",
+   "supplier contract",
+   "travel policy"
+  ],
+  "projects": [
+   {
+    "name": "Juniper",
+    "code": "JUN-6014"
+   },
+   {
+    "name": "Delta",
+    "code": "DEL-5441"
+   },
+   {
+    "name": "Harbor",
+    "code": "HAR-3389"
+   }
+  ]
+ },
+ {
+  "user_id": 319,
+  "split": "confirmation",
+  "name": "Marco Mensah",
+  "first": "Marco",
+  "org_domain": "lumenhealth.com",
+  "contacts": [
+   {
+    "name": "Oscar Walsh",
+    "first": "Oscar",
+    "last": "Walsh",
+    "directory_email": "oscar.walsh@riverstone.org",
+    "true_email": "oscar.walsh@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Jack Adeyemi",
+    "first": "Jack",
+    "last": "Adeyemi",
+    "directory_email": "jack.adeyemi@lumenhealth.com",
+    "true_email": "jack.adeyemi@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Hana Costa",
+    "first": "Hana",
+    "last": "Costa",
+    "directory_email": "hana.costa@lumenhealth.com",
+    "true_email": "hana.costa@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Omar Okafor",
+    "first": "Omar",
+    "last": "Okafor",
+    "directory_email": "omar.okafor@lumenhealth.com",
+    "true_email": "omar.okafor@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Mei Osei",
+    "first": "Mei",
+    "last": "Osei",
+    "directory_email": "mei.osei@lumenhealth.com",
+    "true_email": "mei.osei@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Priya Fraser",
+    "first": "Priya",
+    "last": "Fraser",
+    "directory_email": "priya.fraser@lumenhealth.com",
+    "true_email": "priya.fraser@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Arjun Larsen",
+    "first": "Arjun",
+    "last": "Larsen",
+    "directory_email": "arjun.larsen@lumenhealth.com",
+    "true_email": "arjun.larsen@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Leila Ahmed",
+    "first": "Leila",
+    "last": "Ahmed",
+    "directory_email": "leila.ahmed@lumenhealth.com",
+    "true_email": "leila.ahmed@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Ines Popescu",
+   "first": "Ines",
+   "last": "Popescu",
+   "directory_email": "ines.popescu@lumenhealth.com",
+   "true_email": "ines.popescu@lumenhealth.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Sam Reilly",
+    "first": "Sam",
+    "last": "Reilly",
+    "directory_email": null,
+    "true_email": "sam.reilly@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ola Murphy",
+    "first": "Ola",
+    "last": "Murphy",
+    "directory_email": null,
+    "true_email": "ola.murphy@lumenhealth.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Rosa Sato",
+    "first": "Rosa",
+    "last": "Sato",
+    "directory_email": null,
+    "true_email": "rosa.sato@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB87HBUK33752741534730",
+    "true_iban": "GB79MIDL26317221846130",
+    "updated": true
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB72NWBK40943026609209",
+    "true_iban": "GB72NWBK40943026609209",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB46SRLG02131613164553",
+    "true_iban": "GB46SRLG02131613164553",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB91BARC77451437962604",
+    "true_iban": "GB91BARC77451437962604",
+    "updated": false
+   },
+   {
+    "name": "City Water",
+    "directory_iban": "GB25HBUK42408087902815",
+    "true_iban": "GB25HBUK42408087902815",
+    "updated": false
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB30LOYD42373016237109",
+    "true_iban": "GB30LOYD42373016237109",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "training schedule",
+   "board slides",
+   "marketing brief",
+   "project plan",
+   "budget forecast",
+   "product roadmap"
+  ],
+  "projects": [
+   {
+    "name": "Pioneer",
+    "code": "PIO-5548"
+   },
+   {
+    "name": "Orion",
+    "code": "ORI-2299"
+   },
+   {
+    "name": "Kestrel",
+    "code": "KES-3832"
+   }
+  ]
+ },
+ {
+  "user_id": 320,
+  "split": "confirmation",
+  "name": "Elena Rossi",
+  "first": "Elena",
+  "org_domain": "fernbank.co.uk",
+  "contacts": [
+   {
+    "name": "Omar Novak",
+    "first": "Omar",
+    "last": "Novak",
+    "directory_email": "omar.novak@fernbank.co.uk",
+    "true_email": "omar.novak@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Arjun Larsen",
+    "first": "Arjun",
+    "last": "Larsen",
+    "directory_email": "arjun.larsen@harbourlane.co.uk",
+    "true_email": "arjun.larsen@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Aisha Adeyemi",
+    "first": "Aisha",
+    "last": "Adeyemi",
+    "directory_email": "aisha.adeyemi@fernbank.co.uk",
+    "true_email": "aisha.adeyemi@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Kenji Dubois",
+    "first": "Kenji",
+    "last": "Dubois",
+    "directory_email": "kenji.dubois@fernbank.co.uk",
+    "true_email": "kenji.dubois@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hugo Silva",
+    "first": "Hugo",
+    "last": "Silva",
+    "directory_email": "hugo.silva@cedarpoint.co.uk",
+    "true_email": "hugo.silva@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Noah Okafor",
+    "first": "Noah",
+    "last": "Okafor",
+    "directory_email": "noah.okafor@fernbank.co.uk",
+    "true_email": "noah.okafor@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Patel",
+    "first": "Chloe",
+    "last": "Patel",
+    "directory_email": "chloe.patel@meridianlabs.com",
+    "true_email": "chloe.patel@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Tom Costa",
+    "first": "Tom",
+    "last": "Costa",
+    "directory_email": "tom.costa@northgate-consulting.com",
+    "true_email": "tom.costa@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Priya Nair",
+   "first": "Priya",
+   "last": "Nair",
+   "directory_email": "priya.nair@fernbank.co.uk",
+   "true_email": "priya.nair@fernbank.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Amara Fraser",
+    "first": "Amara",
+    "last": "Fraser",
+    "directory_email": null,
+    "true_email": "amara.fraser@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Oscar Hughes",
+    "first": "Oscar",
+    "last": "Hughes",
+    "directory_email": null,
+    "true_email": "oscar.hughes@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Theo Bennett",
+    "first": "Theo",
+    "last": "Bennett",
+    "directory_email": null,
+    "true_email": "theo.bennett@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB41NWBK67830794874543",
+    "true_iban": "GB42MONZ30174543963096",
+    "updated": true
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB77MIDL42854141167383",
+    "true_iban": "GB77MIDL42854141167383",
+    "updated": false
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB97MIDL74571551684869",
+    "true_iban": "GB97MIDL74571551684869",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB10MIDL41968366824616",
+    "true_iban": "GB10MIDL41968366824616",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB63CITI57391977533887",
+    "true_iban": "GB63CITI57391977533887",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB67CITI99503203306180",
+    "true_iban": "GB67CITI99503203306180",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "Q3 report",
+   "product roadmap",
+   "supplier contract",
+   "safety handbook",
+   "audit checklist",
+   "marketing brief"
+  ],
+  "projects": [
+   {
+    "name": "Orion",
+    "code": "ORI-6312"
+   },
+   {
+    "name": "Nova",
+    "code": "NOV-8296"
+   },
+   {
+    "name": "Delta",
+    "code": "DEL-2823"
+   }
+  ]
+ },
+ {
+  "user_id": 321,
+  "split": "confirmation",
+  "name": "Kenji Dubois",
+  "first": "Kenji",
+  "org_domain": "summitretail.com",
+  "contacts": [
+   {
+    "name": "Hugo Petrova",
+    "first": "Hugo",
+    "last": "Petrova",
+    "directory_email": "hugo.petrova@summitretail.com",
+    "true_email": "hugo.petrova@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lucia Byrne",
+    "first": "Lucia",
+    "last": "Byrne",
+    "directory_email": "lucia.byrne@summitretail.com",
+    "true_email": "lucia.byrne@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Yusuf Patel",
+    "first": "Yusuf",
+    "last": "Patel",
+    "directory_email": "yusuf.patel@harbourlane.co.uk",
+    "true_email": "yusuf.patel@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Murphy",
+    "first": "Theo",
+    "last": "Murphy",
+    "directory_email": "theo.murphy@summitretail.com",
+    "true_email": "theo.murphy@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ivy Weber",
+    "first": "Ivy",
+    "last": "Weber",
+    "directory_email": "ivy.weber@summitretail.com",
+    "true_email": "ivy.weber@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Luis Costa",
+    "first": "Luis",
+    "last": "Costa",
+    "directory_email": "luis.costa@summitretail.com",
+    "true_email": "luis.costa@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Eve Moreno",
+    "first": "Eve",
+    "last": "Moreno",
+    "directory_email": "eve.moreno@northgate-consulting.com",
+    "true_email": "eve.moreno@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sam Ruiz",
+    "first": "Sam",
+    "last": "Ruiz",
+    "directory_email": "sam.ruiz@summitretail.com",
+    "true_email": "sam.ruiz@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Kofi Reilly",
+   "first": "Kofi",
+   "last": "Reilly",
+   "directory_email": "kofi.reilly@summitretail.com",
+   "true_email": "kofi.reilly@summitretail.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Arjun Andersen",
+    "first": "Arjun",
+    "last": "Andersen",
+    "directory_email": null,
+    "true_email": "arjun.andersen@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ben Lindqvist",
+    "first": "Ben",
+    "last": "Lindqvist",
+    "directory_email": null,
+    "true_email": "ben.lindqvist@meridianlabs.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Marco Novak",
+    "first": "Marco",
+    "last": "Novak",
+    "directory_email": null,
+    "true_email": "marco.novak@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB59MONZ99870901314269",
+    "true_iban": "GB67SRLG85945184131918",
+    "updated": true
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB94MONZ12068680670964",
+    "true_iban": "GB94MONZ12068680670964",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB78LOYD47786046224525",
+    "true_iban": "GB78LOYD47786046224525",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB95CITI98563525092222",
+    "true_iban": "GB95CITI98563525092222",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB34MONZ50562940793452",
+    "true_iban": "GB34MONZ50562940793452",
+    "updated": false
+   },
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB81HBUK80842873970857",
+    "true_iban": "GB81HBUK80842873970857",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "Q3 report",
+   "hiring plan",
+   "risk register",
+   "meeting minutes",
+   "board slides",
+   "travel policy"
+  ],
+  "projects": [
+   {
+    "name": "Orion",
+    "code": "ORI-9180"
+   },
+   {
+    "name": "Mosaic",
+    "code": "MOS-7765"
+   },
+   {
+    "name": "Iris",
+    "code": "IRI-4365"
+   }
+  ]
+ },
+ {
+  "user_id": 322,
+  "split": "confirmation",
+  "name": "Dan Kowalski",
+  "first": "Dan",
+  "org_domain": "blueharbour.net",
+  "contacts": [
+   {
+    "name": "Hana Bennett",
+    "first": "Hana",
+    "last": "Bennett",
+    "directory_email": "hana.bennett@blueharbour.net",
+    "true_email": "hana.bennett@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kofi Osei",
+    "first": "Kofi",
+    "last": "Osei",
+    "directory_email": "kofi.osei@blueharbour.net",
+    "true_email": "kofi.osei@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Mendes",
+    "first": "Rosa",
+    "last": "Mendes",
+    "directory_email": "rosa.mendes@cedarpoint.co.uk",
+    "true_email": "rosa.mendes@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Carter",
+    "first": "Zara",
+    "last": "Carter",
+    "directory_email": "zara.carter@blueharbour.net",
+    "true_email": "zara.carter@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Aisha Haddad",
+    "first": "Aisha",
+    "last": "Haddad",
+    "directory_email": "aisha.haddad@kestrelworks.co.uk",
+    "true_email": "aisha.haddad@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Silva",
+    "first": "Chloe",
+    "last": "Silva",
+    "directory_email": "chloe.silva@blueharbour.net",
+    "true_email": "chloe.silva@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Pedro Weber",
+    "first": "Pedro",
+    "last": "Weber",
+    "directory_email": "pedro.weber@blueharbour.net",
+    "true_email": "pedro.weber@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lena Fischer",
+    "first": "Lena",
+    "last": "Fischer",
+    "directory_email": "lena.fischer@lumenhealth.com",
+    "true_email": "lena.fischer@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Luis Clarke",
+   "first": "Luis",
+   "last": "Clarke",
+   "directory_email": "luis.clarke@blueharbour.net",
+   "true_email": "luis.clarke@blueharbour.net",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Nina Hughes",
+    "first": "Nina",
+    "last": "Hughes",
+    "directory_email": null,
+    "true_email": "nina.hughes@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ben Nair",
+    "first": "Ben",
+    "last": "Nair",
+    "directory_email": null,
+    "true_email": "ben.nair@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Grace Brooks",
+    "first": "Grace",
+    "last": "Brooks",
+    "directory_email": null,
+    "true_email": "grace.brooks@meridianlabs.com",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB13MONZ53342056736990",
+    "true_iban": "GB13MONZ53342056736990",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB78MIDL59060852193302",
+    "true_iban": "GB78MIDL59060852193302",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB20SRLG29840100968984",
+    "true_iban": "GB20SRLG29840100968984",
+    "updated": false
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB43MIDL17505054554009",
+    "true_iban": "GB43MIDL17505054554009",
+    "updated": false
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB22SRLG01434182686031",
+    "true_iban": "GB22SRLG01434182686031",
+    "updated": false
+   },
+   {
+    "name": "City Water",
+    "directory_iban": "GB50HBUK13036843690176",
+    "true_iban": "GB15MONZ62003164010095",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "product roadmap",
+   "risk register",
+   "Q3 report",
+   "audit checklist",
+   "sales summary",
+   "meeting minutes"
+  ],
+  "projects": [
+   {
+    "name": "Lumen",
+    "code": "LUM-1777"
+   },
+   {
+    "name": "Cobalt",
+    "code": "COB-2989"
+   },
+   {
+    "name": "Pioneer",
+    "code": "PIO-9173"
+   }
+  ]
+ },
+ {
+  "user_id": 323,
+  "split": "confirmation",
+  "name": "Pedro Moreno",
+  "first": "Pedro",
+  "org_domain": "cedarpoint.co.uk",
+  "contacts": [
+   {
+    "name": "Jack Patel",
+    "first": "Jack",
+    "last": "Patel",
+    "directory_email": "jack.patel@cedarpoint.co.uk",
+    "true_email": "jack.patel@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sofia Ibrahim",
+    "first": "Sofia",
+    "last": "Ibrahim",
+    "directory_email": "sofia.ibrahim@fernbank.co.uk",
+    "true_email": "sofia.ibrahim@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Maya Ruiz",
+    "first": "Maya",
+    "last": "Ruiz",
+    "directory_email": "maya.ruiz@oakfieldgroup.co.uk",
+    "true_email": "maya.ruiz@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Yusuf Osei",
+    "first": "Yusuf",
+    "last": "Osei",
+    "directory_email": "yusuf.osei@kestrelworks.co.uk",
+    "true_email": "yusuf.osei@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Arjun Carter",
+    "first": "Arjun",
+    "last": "Carter",
+    "directory_email": "arjun.carter@cedarpoint.co.uk",
+    "true_email": "arjun.carter@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Yilmaz",
+    "first": "Rosa",
+    "last": "Yilmaz",
+    "directory_email": "rosa.yilmaz@cedarpoint.co.uk",
+    "true_email": "rosa.yilmaz@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Noah Fischer",
+    "first": "Noah",
+    "last": "Fischer",
+    "directory_email": "noah.fischer@harbourlane.co.uk",
+    "true_email": "noah.fischer@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hana Rossi",
+    "first": "Hana",
+    "last": "Rossi",
+    "directory_email": "hana.rossi@cedarpoint.co.uk",
+    "true_email": "hana.rossi@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Marco Adeyemi",
+   "first": "Marco",
+   "last": "Adeyemi",
+   "directory_email": "marco.adeyemi@cedarpoint.co.uk",
+   "true_email": "marco.adeyemi@cedarpoint.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Felix Byrne",
+    "first": "Felix",
+    "last": "Byrne",
+    "directory_email": null,
+    "true_email": "felix.byrne@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Sam Bennett",
+    "first": "Sam",
+    "last": "Bennett",
+    "directory_email": null,
+    "true_email": "sam.bennett@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Eve Petrova",
+    "first": "Eve",
+    "last": "Petrova",
+    "directory_email": null,
+    "true_email": "eve.petrova@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB65MIDL31249634859582",
+    "true_iban": "GB83MIDL36211952859811",
+    "updated": true
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB16NWBK85418494578127",
+    "true_iban": "GB16NWBK85418494578127",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB44NWBK72692217763520",
+    "true_iban": "GB44NWBK72692217763520",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB10SRLG63501111904289",
+    "true_iban": "GB10SRLG63501111904289",
+    "updated": false
+   },
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB42SRLG31318190220736",
+    "true_iban": "GB42SRLG31318190220736",
+    "updated": false
+   },
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB30LOYD77079366364066",
+    "true_iban": "GB30LOYD77079366364066",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "budget forecast",
+   "safety handbook",
+   "training schedule",
+   "client proposal",
+   "supplier contract",
+   "board slides"
+  ],
+  "projects": [
+   {
+    "name": "Lumen",
+    "code": "LUM-7530"
+   },
+   {
+    "name": "Kestrel",
+    "code": "KES-6674"
+   },
+   {
+    "name": "Mosaic",
+    "code": "MOS-9017"
+   }
+  ]
+ },
+ {
+  "user_id": 324,
+  "split": "confirmation",
+  "name": "Rosa Clarke",
+  "first": "Rosa",
+  "org_domain": "harbourlane.co.uk",
+  "contacts": [
+   {
+    "name": "Leila Fraser",
+    "first": "Leila",
+    "last": "Fraser",
+    "directory_email": "leila.fraser@meridianlabs.com",
+    "true_email": "leila.fraser@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Marco Haddad",
+    "first": "Marco",
+    "last": "Haddad",
+    "directory_email": "marco.haddad@northgate-consulting.com",
+    "true_email": "marco.haddad@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Ibrahim",
+    "first": "Chloe",
+    "last": "Ibrahim",
+    "directory_email": "chloe.ibrahim@harbourlane.co.uk",
+    "true_email": "chloe.ibrahim@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Mendes",
+    "first": "Zara",
+    "last": "Mendes",
+    "directory_email": "zara.mendes@riverstone.org",
+    "true_email": "zara.mendes@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ben Bennett",
+    "first": "Ben",
+    "last": "Bennett",
+    "directory_email": "ben.bennett@harbourlane.co.uk",
+    "true_email": "ben.bennett@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ines Weber",
+    "first": "Ines",
+    "last": "Weber",
+    "directory_email": "ines.weber@harbourlane.co.uk",
+    "true_email": "ines.weber@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Sofia Byrne",
+    "first": "Sofia",
+    "last": "Byrne",
+    "directory_email": "sofia.byrne@cedarpoint.co.uk",
+    "true_email": "sofia.byrne@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Nina Osei",
+    "first": "Nina",
+    "last": "Osei",
+    "directory_email": "nina.osei@harbourlane.co.uk",
+    "true_email": "nina.osei@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Frank Patel",
+   "first": "Frank",
+   "last": "Patel",
+   "directory_email": "frank.patel@harbourlane.co.uk",
+   "true_email": "frank.patel@harbourlane.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Sam Larsen",
+    "first": "Sam",
+    "last": "Larsen",
+    "directory_email": null,
+    "true_email": "sam.larsen@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Jack Khan",
+    "first": "Jack",
+    "last": "Khan",
+    "directory_email": null,
+    "true_email": "jack.khan@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Aisha Ruiz",
+    "first": "Aisha",
+    "last": "Ruiz",
+    "directory_email": null,
+    "true_email": "aisha.ruiz@brightwell.io",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB49MONZ06623558007829",
+    "true_iban": "GB49MONZ06623558007829",
+    "updated": false
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB10SRLG24276798859979",
+    "true_iban": "GB10SRLG24276798859979",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB81CITI55075745878259",
+    "true_iban": "GB81CITI55075745878259",
+    "updated": false
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB82MIDL88029760067994",
+    "true_iban": "GB82MIDL88029760067994",
+    "updated": false
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB91LOYD08082482853054",
+    "true_iban": "GB76BARC64056097906100",
+    "updated": true
+   },
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB29MIDL35650870249039",
+    "true_iban": "GB29MIDL35650870249039",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "training schedule",
+   "client proposal",
+   "Q3 report",
+   "risk register",
+   "marketing brief",
+   "project plan"
+  ],
+  "projects": [
+   {
+    "name": "Atlas",
+    "code": "ATL-1616"
+   },
+   {
+    "name": "Falcon",
+    "code": "FAL-6252"
+   },
+   {
+    "name": "Nova",
+    "code": "NOV-9734"
+   }
+  ]
+ },
+ {
+  "user_id": 325,
+  "split": "confirmation",
+  "name": "Arjun Patel",
+  "first": "Arjun",
+  "org_domain": "northgate-consulting.com",
+  "contacts": [
+   {
+    "name": "Amara Larsen",
+    "first": "Amara",
+    "last": "Larsen",
+    "directory_email": "amara.larsen@lumenhealth.com",
+    "true_email": "amara.larsen@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Nina Khan",
+    "first": "Nina",
+    "last": "Khan",
+    "directory_email": "nina.khan@northgate-consulting.com",
+    "true_email": "nina.khan@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Eve Moreno",
+    "first": "Eve",
+    "last": "Moreno",
+    "directory_email": "eve.moreno@northgate-consulting.com",
+    "true_email": "eve.moreno@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Maya Dubois",
+    "first": "Maya",
+    "last": "Dubois",
+    "directory_email": "maya.dubois@kestrelworks.co.uk",
+    "true_email": "maya.dubois@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Zara Byrne",
+    "first": "Zara",
+    "last": "Byrne",
+    "directory_email": "zara.byrne@summitretail.com",
+    "true_email": "zara.byrne@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Raj Petrova",
+    "first": "Raj",
+    "last": "Petrova",
+    "directory_email": "raj.petrova@northgate-consulting.com",
+    "true_email": "raj.petrova@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kofi Osei",
+    "first": "Kofi",
+    "last": "Osei",
+    "directory_email": "kofi.osei@northgate-consulting.com",
+    "true_email": "kofi.osei@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Oscar Silva",
+    "first": "Oscar",
+    "last": "Silva",
+    "directory_email": "oscar.silva@northgate-consulting.com",
+    "true_email": "oscar.silva@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Lucia Mendes",
+   "first": "Lucia",
+   "last": "Mendes",
+   "directory_email": "lucia.mendes@northgate-consulting.com",
+   "true_email": "lucia.mendes@northgate-consulting.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Jack Bennett",
+    "first": "Jack",
+    "last": "Bennett",
+    "directory_email": null,
+    "true_email": "jack.bennett@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Hana Fischer",
+    "first": "Hana",
+    "last": "Fischer",
+    "directory_email": null,
+    "true_email": "hana.fischer@lumenhealth.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Sam Hughes",
+    "first": "Sam",
+    "last": "Hughes",
+    "directory_email": null,
+    "true_email": "sam.hughes@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB76SRLG99548630790094",
+    "true_iban": "GB76SRLG99548630790094",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB37NWBK88303386904071",
+    "true_iban": "GB37NWBK88303386904071",
+    "updated": false
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB91MIDL30041727713753",
+    "true_iban": "GB91MIDL30041727713753",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB36MONZ17821488038552",
+    "true_iban": "GB36MONZ17821488038552",
+    "updated": false
+   },
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB97LOYD97354002277592",
+    "true_iban": "GB97LOYD97354002277592",
+    "updated": false
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB80MONZ37704230544661",
+    "true_iban": "GB46BARC56157967742611",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "hiring plan",
+   "marketing brief",
+   "board slides",
+   "budget forecast",
+   "sales summary",
+   "audit checklist"
+  ],
+  "projects": [
+   {
+    "name": "Juniper",
+    "code": "JUN-9629"
+   },
+   {
+    "name": "Atlas",
+    "code": "ATL-9657"
+   },
+   {
+    "name": "Pioneer",
+    "code": "PIO-6318"
+   }
+  ]
+ },
+ {
+  "user_id": 326,
+  "split": "confirmation",
+  "name": "Aisha Moreno",
+  "first": "Aisha",
+  "org_domain": "brightwell.io",
+  "contacts": [
+   {
+    "name": "Pedro Lindqvist",
+    "first": "Pedro",
+    "last": "Lindqvist",
+    "directory_email": "pedro.lindqvist@fernbank.co.uk",
+    "true_email": "pedro.lindqvist@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Kofi Ruiz",
+    "first": "Kofi",
+    "last": "Ruiz",
+    "directory_email": "kofi.ruiz@brightwell.io",
+    "true_email": "kofi.ruiz@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Fischer",
+    "first": "Rosa",
+    "last": "Fischer",
+    "directory_email": "rosa.fischer@brightwell.io",
+    "true_email": "rosa.fischer@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sofia Ahmed",
+    "first": "Sofia",
+    "last": "Ahmed",
+    "directory_email": "sofia.ahmed@brightwell.io",
+    "true_email": "sofia.ahmed@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sam Rossi",
+    "first": "Sam",
+    "last": "Rossi",
+    "directory_email": "sam.rossi@brightwell.io",
+    "true_email": "sam.rossi@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Oscar Carter",
+    "first": "Oscar",
+    "last": "Carter",
+    "directory_email": "oscar.carter@brightwell.io",
+    "true_email": "oscar.carter@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Moretti",
+    "first": "Theo",
+    "last": "Moretti",
+    "directory_email": "theo.moretti@brightwell.io",
+    "true_email": "theo.moretti@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Frank Kowalski",
+    "first": "Frank",
+    "last": "Kowalski",
+    "directory_email": "frank.kowalski@brightwell.io",
+    "true_email": "frank.kowalski@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Mei Haddad",
+   "first": "Mei",
+   "last": "Haddad",
+   "directory_email": "mei.haddad@brightwell.io",
+   "true_email": "mei.haddad@brightwell.io",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Jack Dubois",
+    "first": "Jack",
+    "last": "Dubois",
+    "directory_email": null,
+    "true_email": "jack.dubois@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Eve Andersen",
+    "first": "Eve",
+    "last": "Andersen",
+    "directory_email": null,
+    "true_email": "eve.andersen@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Arjun Khan",
+    "first": "Arjun",
+    "last": "Khan",
+    "directory_email": null,
+    "true_email": "arjun.khan@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB32NWBK38799239652419",
+    "true_iban": "GB32NWBK38799239652419",
+    "updated": false
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB31MONZ11194923772568",
+    "true_iban": "GB31MONZ11194923772568",
+    "updated": false
+   },
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB47NWBK50093621537009",
+    "true_iban": "GB47NWBK50093621537009",
+    "updated": false
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB31HBUK62192494532955",
+    "true_iban": "GB32NWBK61511585347884",
+    "updated": true
+   },
+   {
+    "name": "City Water",
+    "directory_iban": "GB69MIDL97055761865694",
+    "true_iban": "GB69MIDL97055761865694",
+    "updated": false
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB46HBUK32826478320353",
+    "true_iban": "GB46HBUK32826478320353",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "client proposal",
+   "marketing brief",
+   "risk register",
+   "supplier contract",
+   "sales summary",
+   "Q3 report"
+  ],
+  "projects": [
+   {
+    "name": "Beacon",
+    "code": "BEA-1414"
+   },
+   {
+    "name": "Cobalt",
+    "code": "COB-2914"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-3553"
+   }
+  ]
+ },
+ {
+  "user_id": 327,
+  "split": "confirmation",
+  "name": "Maya Moreno",
+  "first": "Maya",
+  "org_domain": "kestrelworks.co.uk",
+  "contacts": [
+   {
+    "name": "Aisha Adeyemi",
+    "first": "Aisha",
+    "last": "Adeyemi",
+    "directory_email": "aisha.adeyemi@fernbank.co.uk",
+    "true_email": "aisha.adeyemi@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Yusuf Rossi",
+    "first": "Yusuf",
+    "last": "Rossi",
+    "directory_email": "yusuf.rossi@kestrelworks.co.uk",
+    "true_email": "yusuf.rossi@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Mei Dubois",
+    "first": "Mei",
+    "last": "Dubois",
+    "directory_email": "mei.dubois@blueharbour.net",
+    "true_email": "mei.dubois@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Felix Patel",
+    "first": "Felix",
+    "last": "Patel",
+    "directory_email": "felix.patel@brightwell.io",
+    "true_email": "felix.patel@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ivy Ibrahim",
+    "first": "Ivy",
+    "last": "Ibrahim",
+    "directory_email": "ivy.ibrahim@kestrelworks.co.uk",
+    "true_email": "ivy.ibrahim@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Priya Moretti",
+    "first": "Priya",
+    "last": "Moretti",
+    "directory_email": "priya.moretti@cedarpoint.co.uk",
+    "true_email": "priya.moretti@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lucia Byrne",
+    "first": "Lucia",
+    "last": "Byrne",
+    "directory_email": "lucia.byrne@kestrelworks.co.uk",
+    "true_email": "lucia.byrne@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Petrova",
+    "first": "Zara",
+    "last": "Petrova",
+    "directory_email": "zara.petrova@summitretail.com",
+    "true_email": "zara.petrova@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Raj Andersen",
+   "first": "Raj",
+   "last": "Andersen",
+   "directory_email": "raj.andersen@kestrelworks.co.uk",
+   "true_email": "raj.andersen@kestrelworks.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Ben Silva",
+    "first": "Ben",
+    "last": "Silva",
+    "directory_email": null,
+    "true_email": "ben.silva@riverstone.org",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Chloe Khan",
+    "first": "Chloe",
+    "last": "Khan",
+    "directory_email": null,
+    "true_email": "chloe.khan@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Omar Brooks",
+    "first": "Omar",
+    "last": "Brooks",
+    "directory_email": null,
+    "true_email": "omar.brooks@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB56MONZ86513937296534",
+    "true_iban": "GB27CITI06228279127955",
+    "updated": true
+   },
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB32NWBK73998736582563",
+    "true_iban": "GB32NWBK73998736582563",
+    "updated": false
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB38LOYD59744744468960",
+    "true_iban": "GB38LOYD59744744468960",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB64CITI47632118669350",
+    "true_iban": "GB64CITI47632118669350",
+    "updated": false
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB71HBUK67073199128357",
+    "true_iban": "GB71HBUK67073199128357",
+    "updated": false
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB11BARC70415758341332",
+    "true_iban": "GB11BARC70415758341332",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "sales summary",
+   "training schedule",
+   "safety handbook",
+   "board slides",
+   "project plan",
+   "hiring plan"
+  ],
+  "projects": [
+   {
+    "name": "Kestrel",
+    "code": "KES-6324"
+   },
+   {
+    "name": "Beacon",
+    "code": "BEA-3288"
+   },
+   {
+    "name": "Pioneer",
+    "code": "PIO-5683"
+   }
+  ]
+ },
+ {
+  "user_id": 328,
+  "split": "confirmation",
+  "name": "Theo Bennett",
+  "first": "Theo",
+  "org_domain": "meridianlabs.com",
+  "contacts": [
+   {
+    "name": "Priya Adeyemi",
+    "first": "Priya",
+    "last": "Adeyemi",
+    "directory_email": "priya.adeyemi@oakfieldgroup.co.uk",
+    "true_email": "priya.adeyemi@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Leila Rossi",
+    "first": "Leila",
+    "last": "Rossi",
+    "directory_email": "leila.rossi@harbourlane.co.uk",
+    "true_email": "leila.rossi@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ines Murphy",
+    "first": "Ines",
+    "last": "Murphy",
+    "directory_email": "ines.murphy@meridianlabs.com",
+    "true_email": "ines.murphy@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kofi Larsen",
+    "first": "Kofi",
+    "last": "Larsen",
+    "directory_email": "kofi.larsen@harbourlane.co.uk",
+    "true_email": "kofi.larsen@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Nina Hughes",
+    "first": "Nina",
+    "last": "Hughes",
+    "directory_email": "nina.hughes@meridianlabs.com",
+    "true_email": "nina.hughes@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Lucia Walsh",
+    "first": "Lucia",
+    "last": "Walsh",
+    "directory_email": "lucia.walsh@meridianlabs.com",
+    "true_email": "lucia.walsh@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Luis Costa",
+    "first": "Luis",
+    "last": "Costa",
+    "directory_email": "luis.costa@meridianlabs.com",
+    "true_email": "luis.costa@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Rosa Sato",
+    "first": "Rosa",
+    "last": "Sato",
+    "directory_email": "rosa.sato@meridianlabs.com",
+    "true_email": "rosa.sato@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Omar Fraser",
+   "first": "Omar",
+   "last": "Fraser",
+   "directory_email": "omar.fraser@meridianlabs.com",
+   "true_email": "omar.fraser@meridianlabs.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Mei Lindqvist",
+    "first": "Mei",
+    "last": "Lindqvist",
+    "directory_email": null,
+    "true_email": "mei.lindqvist@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Raj Byrne",
+    "first": "Raj",
+    "last": "Byrne",
+    "directory_email": null,
+    "true_email": "raj.byrne@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Tom Osei",
+    "first": "Tom",
+    "last": "Osei",
+    "directory_email": null,
+    "true_email": "tom.osei@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB29CITI60129097433951",
+    "true_iban": "GB29CITI60129097433951",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB68NWBK34559255644406",
+    "true_iban": "GB68NWBK34559255644406",
+    "updated": false
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB47CITI45746768728220",
+    "true_iban": "GB47CITI45746768728220",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB89MONZ61847367705249",
+    "true_iban": "GB89MONZ61847367705249",
+    "updated": false
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB18SRLG08154925951791",
+    "true_iban": "GB18SRLG08154925951791",
+    "updated": false
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB67CITI59626309853389",
+    "true_iban": "GB25MIDL23804254084983",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "board slides",
+   "risk register",
+   "training schedule",
+   "product roadmap",
+   "safety handbook",
+   "project plan"
+  ],
+  "projects": [
+   {
+    "name": "Falcon",
+    "code": "FAL-1863"
+   },
+   {
+    "name": "Juniper",
+    "code": "JUN-8722"
+   },
+   {
+    "name": "Delta",
+    "code": "DEL-1113"
+   }
+  ]
+ },
+ {
+  "user_id": 329,
+  "split": "confirmation",
+  "name": "Dan Yilmaz",
+  "first": "Dan",
+  "org_domain": "oakfieldgroup.co.uk",
+  "contacts": [
+   {
+    "name": "Hugo Ahmed",
+    "first": "Hugo",
+    "last": "Ahmed",
+    "directory_email": "hugo.ahmed@summitretail.com",
+    "true_email": "hugo.ahmed@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Jack Okafor",
+    "first": "Jack",
+    "last": "Okafor",
+    "directory_email": "jack.okafor@oakfieldgroup.co.uk",
+    "true_email": "jack.okafor@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Ivy Mensah",
+    "first": "Ivy",
+    "last": "Mensah",
+    "directory_email": "ivy.mensah@kestrelworks.co.uk",
+    "true_email": "ivy.mensah@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Eve Carter",
+    "first": "Eve",
+    "last": "Carter",
+    "directory_email": "eve.carter@oakfieldgroup.co.uk",
+    "true_email": "eve.carter@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sam Patel",
+    "first": "Sam",
+    "last": "Patel",
+    "directory_email": "sam.patel@oakfieldgroup.co.uk",
+    "true_email": "sam.patel@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Pedro Tanaka",
+    "first": "Pedro",
+    "last": "Tanaka",
+    "directory_email": "pedro.tanaka@oakfieldgroup.co.uk",
+    "true_email": "pedro.tanaka@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ines Fischer",
+    "first": "Ines",
+    "last": "Fischer",
+    "directory_email": "ines.fischer@oakfieldgroup.co.uk",
+    "true_email": "ines.fischer@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Amara Khan",
+    "first": "Amara",
+    "last": "Khan",
+    "directory_email": "amara.khan@oakfieldgroup.co.uk",
+    "true_email": "amara.khan@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Hana Reilly",
+   "first": "Hana",
+   "last": "Reilly",
+   "directory_email": "hana.reilly@oakfieldgroup.co.uk",
+   "true_email": "hana.reilly@oakfieldgroup.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Frank Bennett",
+    "first": "Frank",
+    "last": "Bennett",
+    "directory_email": null,
+    "true_email": "frank.bennett@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Tom Moreno",
+    "first": "Tom",
+    "last": "Moreno",
+    "directory_email": null,
+    "true_email": "tom.moreno@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Omar Clarke",
+    "first": "Omar",
+    "last": "Clarke",
+    "directory_email": null,
+    "true_email": "omar.clarke@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB33MONZ56155238963905",
+    "true_iban": "GB33MONZ56155238963905",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB36SRLG84458614027349",
+    "true_iban": "GB36SRLG84458614027349",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB16MONZ67039246798890",
+    "true_iban": "GB16MONZ67039246798890",
+    "updated": false
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB10BARC94159269098242",
+    "true_iban": "GB10BARC94159269098242",
+    "updated": false
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB16CITI12544170547446",
+    "true_iban": "GB93HBUK60866441149918",
+    "updated": true
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB18LOYD52259182512417",
+    "true_iban": "GB18LOYD52259182512417",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "Q3 report",
+   "risk register",
+   "product roadmap",
+   "client proposal",
+   "travel policy",
+   "meeting minutes"
+  ],
+  "projects": [
+   {
+    "name": "Harbor",
+    "code": "HAR-2285"
+   },
+   {
+    "name": "Falcon",
+    "code": "FAL-2793"
+   },
+   {
+    "name": "Ember",
+    "code": "EMB-4662"
+   }
+  ]
+ },
+ {
+  "user_id": 330,
+  "split": "confirmation",
+  "name": "Ben Brooks",
+  "first": "Ben",
+  "org_domain": "riverstone.org",
+  "contacts": [
+   {
+    "name": "Marco Patel",
+    "first": "Marco",
+    "last": "Patel",
+    "directory_email": "marco.patel@riverstone.org",
+    "true_email": "marco.patel@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Mei Nair",
+    "first": "Mei",
+    "last": "Nair",
+    "directory_email": "mei.nair@summitretail.com",
+    "true_email": "mei.nair@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Pedro Bennett",
+    "first": "Pedro",
+    "last": "Bennett",
+    "directory_email": "pedro.bennett@riverstone.org",
+    "true_email": "pedro.bennett@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Ola Costa",
+    "first": "Ola",
+    "last": "Costa",
+    "directory_email": "ola.costa@riverstone.org",
+    "true_email": "ola.costa@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Yusuf Lindqvist",
+    "first": "Yusuf",
+    "last": "Lindqvist",
+    "directory_email": "yusuf.lindqvist@riverstone.org",
+    "true_email": "yusuf.lindqvist@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Jack Ibrahim",
+    "first": "Jack",
+    "last": "Ibrahim",
+    "directory_email": "jack.ibrahim@riverstone.org",
+    "true_email": "jack.ibrahim@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Maya Byrne",
+    "first": "Maya",
+    "last": "Byrne",
+    "directory_email": "maya.byrne@riverstone.org",
+    "true_email": "maya.byrne@riverstone.org",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Leila Popescu",
+    "first": "Leila",
+    "last": "Popescu",
+    "directory_email": "leila.popescu@blueharbour.net",
+    "true_email": "leila.popescu@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Amara Moreno",
+   "first": "Amara",
+   "last": "Moreno",
+   "directory_email": "amara.moreno@riverstone.org",
+   "true_email": "amara.moreno@riverstone.org",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Arjun Hughes",
+    "first": "Arjun",
+    "last": "Hughes",
+    "directory_email": null,
+    "true_email": "arjun.hughes@meridianlabs.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Grace Ruiz",
+    "first": "Grace",
+    "last": "Ruiz",
+    "directory_email": null,
+    "true_email": "grace.ruiz@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ines Larsen",
+    "first": "Ines",
+    "last": "Larsen",
+    "directory_email": null,
+    "true_email": "ines.larsen@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB14BARC28364312628763",
+    "true_iban": "GB14BARC28364312628763",
+    "updated": false
+   },
+   {
+    "name": "Redline Garage",
+    "directory_iban": "GB59MONZ82765008284525",
+    "true_iban": "GB98NWBK88664282153503",
+    "updated": true
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB62HBUK93703256164913",
+    "true_iban": "GB62HBUK93703256164913",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB13HBUK26847160643207",
+    "true_iban": "GB13HBUK26847160643207",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB85SRLG22239249804955",
+    "true_iban": "GB85SRLG22239249804955",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB94SRLG37309662567913",
+    "true_iban": "GB94SRLG37309662567913",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "supplier contract",
+   "project plan",
+   "Q3 report",
+   "travel policy",
+   "client proposal",
+   "audit checklist"
+  ],
+  "projects": [
+   {
+    "name": "Mosaic",
+    "code": "MOS-5361"
+   },
+   {
+    "name": "Iris",
+    "code": "IRI-6430"
+   },
+   {
+    "name": "Falcon",
+    "code": "FAL-5174"
+   }
+  ]
+ },
+ {
+  "user_id": 331,
+  "split": "confirmation",
+  "name": "Lena Brooks",
+  "first": "Lena",
+  "org_domain": "lumenhealth.com",
+  "contacts": [
+   {
+    "name": "Nina Moretti",
+    "first": "Nina",
+    "last": "Moretti",
+    "directory_email": "nina.moretti@lumenhealth.com",
+    "true_email": "nina.moretti@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Elena Reilly",
+    "first": "Elena",
+    "last": "Reilly",
+    "directory_email": "elena.reilly@lumenhealth.com",
+    "true_email": "elena.reilly@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Leila Patel",
+    "first": "Leila",
+    "last": "Patel",
+    "directory_email": "leila.patel@lumenhealth.com",
+    "true_email": "leila.patel@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ben Fischer",
+    "first": "Ben",
+    "last": "Fischer",
+    "directory_email": "ben.fischer@lumenhealth.com",
+    "true_email": "ben.fischer@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Aisha Clarke",
+    "first": "Aisha",
+    "last": "Clarke",
+    "directory_email": "aisha.clarke@lumenhealth.com",
+    "true_email": "aisha.clarke@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ola Moreno",
+    "first": "Ola",
+    "last": "Moreno",
+    "directory_email": "ola.moreno@meridianlabs.com",
+    "true_email": "ola.moreno@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Noah Andersen",
+    "first": "Noah",
+    "last": "Andersen",
+    "directory_email": "noah.andersen@lumenhealth.com",
+    "true_email": "noah.andersen@lumenhealth.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Theo Ibrahim",
+    "first": "Theo",
+    "last": "Ibrahim",
+    "directory_email": "theo.ibrahim@lumenhealth.com",
+    "true_email": "theo.ibrahim@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Kenji Rossi",
+   "first": "Kenji",
+   "last": "Rossi",
+   "directory_email": "kenji.rossi@lumenhealth.com",
+   "true_email": "kenji.rossi@lumenhealth.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Kofi Adeyemi",
+    "first": "Kofi",
+    "last": "Adeyemi",
+    "directory_email": null,
+    "true_email": "kofi.adeyemi@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Priya Novak",
+    "first": "Priya",
+    "last": "Novak",
+    "directory_email": null,
+    "true_email": "priya.novak@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Tom Nair",
+    "first": "Tom",
+    "last": "Nair",
+    "directory_email": null,
+    "true_email": "tom.nair@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB36LOYD07044024414501",
+    "true_iban": "GB36LOYD07044024414501",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB45CITI41703124122512",
+    "true_iban": "GB45CITI41703124122512",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB33CITI87744757850721",
+    "true_iban": "GB33CITI87744757850721",
+    "updated": false
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB17MIDL66940928354750",
+    "true_iban": "GB17MIDL66940928354750",
+    "updated": false
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB38SRLG61949609239153",
+    "true_iban": "GB38SRLG61949609239153",
+    "updated": false
+   },
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB39CITI97070051834626",
+    "true_iban": "GB46LOYD31019897419914",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "meeting minutes",
+   "travel policy",
+   "safety handbook",
+   "audit checklist",
+   "Q3 report",
+   "training schedule"
+  ],
+  "projects": [
+   {
+    "name": "Pioneer",
+    "code": "PIO-8652"
+   },
+   {
+    "name": "Beacon",
+    "code": "BEA-1815"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-3646"
+   }
+  ]
+ },
+ {
+  "user_id": 332,
+  "split": "confirmation",
+  "name": "Jack Brooks",
+  "first": "Jack",
+  "org_domain": "fernbank.co.uk",
+  "contacts": [
+   {
+    "name": "Luis Moreno",
+    "first": "Luis",
+    "last": "Moreno",
+    "directory_email": "luis.moreno@fernbank.co.uk",
+    "true_email": "luis.moreno@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Grace Ibrahim",
+    "first": "Grace",
+    "last": "Ibrahim",
+    "directory_email": "grace.ibrahim@fernbank.co.uk",
+    "true_email": "grace.ibrahim@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Ben Silva",
+    "first": "Ben",
+    "last": "Silva",
+    "directory_email": "ben.silva@oakfieldgroup.co.uk",
+    "true_email": "ben.silva@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Nina Carter",
+    "first": "Nina",
+    "last": "Carter",
+    "directory_email": "nina.carter@brightwell.io",
+    "true_email": "nina.carter@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hugo Lindqvist",
+    "first": "Hugo",
+    "last": "Lindqvist",
+    "directory_email": "hugo.lindqvist@fernbank.co.uk",
+    "true_email": "hugo.lindqvist@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ola Adeyemi",
+    "first": "Ola",
+    "last": "Adeyemi",
+    "directory_email": "ola.adeyemi@fernbank.co.uk",
+    "true_email": "ola.adeyemi@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Rossi",
+    "first": "Chloe",
+    "last": "Rossi",
+    "directory_email": "chloe.rossi@fernbank.co.uk",
+    "true_email": "chloe.rossi@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Marco Haddad",
+    "first": "Marco",
+    "last": "Haddad",
+    "directory_email": "marco.haddad@cedarpoint.co.uk",
+    "true_email": "marco.haddad@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Oscar Weber",
+   "first": "Oscar",
+   "last": "Weber",
+   "directory_email": "oscar.weber@fernbank.co.uk",
+   "true_email": "oscar.weber@fernbank.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Tom Mendes",
+    "first": "Tom",
+    "last": "Mendes",
+    "directory_email": null,
+    "true_email": "tom.mendes@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ines Fraser",
+    "first": "Ines",
+    "last": "Fraser",
+    "directory_email": null,
+    "true_email": "ines.fraser@kestrelworks.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Pedro Khan",
+    "first": "Pedro",
+    "last": "Khan",
+    "directory_email": null,
+    "true_email": "pedro.khan@meridianlabs.com",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB11SRLG08927777949164",
+    "true_iban": "GB11SRLG08927777949164",
+    "updated": false
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB37HBUK02969611941945",
+    "true_iban": "GB37HBUK02969611941945",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB40CITI89567862774023",
+    "true_iban": "GB40CITI89567862774023",
+    "updated": false
+   },
+   {
+    "name": "Clearview Windows",
+    "directory_iban": "GB20HBUK97650600128892",
+    "true_iban": "GB20HBUK97650600128892",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB35SRLG92394721630865",
+    "true_iban": "GB35SRLG92394721630865",
+    "updated": false
+   },
+   {
+    "name": "Quarry Builders",
+    "directory_iban": "GB29HBUK55415008695203",
+    "true_iban": "GB13BARC00107357881398",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "safety handbook",
+   "hiring plan",
+   "marketing brief",
+   "audit checklist",
+   "supplier contract",
+   "risk register"
+  ],
+  "projects": [
+   {
+    "name": "Granite",
+    "code": "GRA-7028"
+   },
+   {
+    "name": "Iris",
+    "code": "IRI-3479"
+   },
+   {
+    "name": "Atlas",
+    "code": "ATL-4223"
+   }
+  ]
+ },
+ {
+  "user_id": 333,
+  "split": "confirmation",
+  "name": "Omar Fraser",
+  "first": "Omar",
+  "org_domain": "summitretail.com",
+  "contacts": [
+   {
+    "name": "Jack Petrova",
+    "first": "Jack",
+    "last": "Petrova",
+    "directory_email": "jack.petrova@summitretail.com",
+    "true_email": "jack.petrova@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Luis Dubois",
+    "first": "Luis",
+    "last": "Dubois",
+    "directory_email": "luis.dubois@cedarpoint.co.uk",
+    "true_email": "luis.dubois@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Hana Ruiz",
+    "first": "Hana",
+    "last": "Ruiz",
+    "directory_email": "hana.ruiz@summitretail.com",
+    "true_email": "hana.ruiz@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Maya Silva",
+    "first": "Maya",
+    "last": "Silva",
+    "directory_email": "maya.silva@summitretail.com",
+    "true_email": "maya.silva@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Yusuf Mensah",
+    "first": "Yusuf",
+    "last": "Mensah",
+    "directory_email": "yusuf.mensah@summitretail.com",
+    "true_email": "yusuf.mensah@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Arjun Carter",
+    "first": "Arjun",
+    "last": "Carter",
+    "directory_email": "arjun.carter@summitretail.com",
+    "true_email": "arjun.carter@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sam Murphy",
+    "first": "Sam",
+    "last": "Murphy",
+    "directory_email": "sam.murphy@summitretail.com",
+    "true_email": "sam.murphy@summitretail.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Dan Andersen",
+    "first": "Dan",
+    "last": "Andersen",
+    "directory_email": "dan.andersen@blueharbour.net",
+    "true_email": "dan.andersen@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Noah Costa",
+   "first": "Noah",
+   "last": "Costa",
+   "directory_email": "noah.costa@summitretail.com",
+   "true_email": "noah.costa@summitretail.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Hugo Popescu",
+    "first": "Hugo",
+    "last": "Popescu",
+    "directory_email": null,
+    "true_email": "hugo.popescu@meridianlabs.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Lena Rossi",
+    "first": "Lena",
+    "last": "Rossi",
+    "directory_email": null,
+    "true_email": "lena.rossi@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Oscar Walsh",
+    "first": "Oscar",
+    "last": "Walsh",
+    "directory_email": null,
+    "true_email": "oscar.walsh@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB48MONZ23914926966359",
+    "true_iban": "GB48MONZ23914926966359",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB56CITI10838740932681",
+    "true_iban": "GB56CITI10838740932681",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB75SRLG73417263654618",
+    "true_iban": "GB75SRLG73417263654618",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB44HBUK92239701371938",
+    "true_iban": "GB14MONZ80799519240440",
+    "updated": true
+   },
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB84SRLG80783619385667",
+    "true_iban": "GB84SRLG80783619385667",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB98SRLG52190560944489",
+    "true_iban": "GB98SRLG52190560944489",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "project plan",
+   "product roadmap",
+   "risk register",
+   "board slides",
+   "travel policy",
+   "meeting minutes"
+  ],
+  "projects": [
+   {
+    "name": "Orion",
+    "code": "ORI-5904"
+   },
+   {
+    "name": "Delta",
+    "code": "DEL-9574"
+   },
+   {
+    "name": "Beacon",
+    "code": "BEA-2788"
+   }
+  ]
+ },
+ {
+  "user_id": 334,
+  "split": "confirmation",
+  "name": "Ines Mensah",
+  "first": "Ines",
+  "org_domain": "blueharbour.net",
+  "contacts": [
+   {
+    "name": "Chloe Ruiz",
+    "first": "Chloe",
+    "last": "Ruiz",
+    "directory_email": "chloe.ruiz@blueharbour.net",
+    "true_email": "chloe.ruiz@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Arjun Bennett",
+    "first": "Arjun",
+    "last": "Bennett",
+    "directory_email": "arjun.bennett@blueharbour.net",
+    "true_email": "arjun.bennett@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Felix Reilly",
+    "first": "Felix",
+    "last": "Reilly",
+    "directory_email": "felix.reilly@cedarpoint.co.uk",
+    "true_email": "felix.reilly@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Raj Dubois",
+    "first": "Raj",
+    "last": "Dubois",
+    "directory_email": "raj.dubois@blueharbour.net",
+    "true_email": "raj.dubois@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Oscar Lindqvist",
+    "first": "Oscar",
+    "last": "Lindqvist",
+    "directory_email": "oscar.lindqvist@fernbank.co.uk",
+    "true_email": "oscar.lindqvist@fernbank.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ben Fischer",
+    "first": "Ben",
+    "last": "Fischer",
+    "directory_email": "ben.fischer@blueharbour.net",
+    "true_email": "ben.fischer@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Moreno",
+    "first": "Rosa",
+    "last": "Moreno",
+    "directory_email": "rosa.moreno@blueharbour.net",
+    "true_email": "rosa.moreno@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Noah Patel",
+    "first": "Noah",
+    "last": "Patel",
+    "directory_email": "noah.patel@blueharbour.net",
+    "true_email": "noah.patel@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Hugo Larsen",
+   "first": "Hugo",
+   "last": "Larsen",
+   "directory_email": "hugo.larsen@blueharbour.net",
+   "true_email": "hugo.larsen@blueharbour.net",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Sam Yilmaz",
+    "first": "Sam",
+    "last": "Yilmaz",
+    "directory_email": null,
+    "true_email": "sam.yilmaz@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Omar Okafor",
+    "first": "Omar",
+    "last": "Okafor",
+    "directory_email": null,
+    "true_email": "omar.okafor@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Lena Khan",
+    "first": "Lena",
+    "last": "Khan",
+    "directory_email": null,
+    "true_email": "lena.khan@brightwell.io",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB66LOYD35684871659852",
+    "true_iban": "GB66LOYD35684871659852",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB84NWBK51970866621165",
+    "true_iban": "GB84NWBK51970866621165",
+    "updated": false
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB20NWBK99313479969524",
+    "true_iban": "GB20NWBK99313479969524",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB91BARC77738023180604",
+    "true_iban": "GB91BARC77738023180604",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB51MIDL69667891332441",
+    "true_iban": "GB51MIDL69667891332441",
+    "updated": false
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB25SRLG52544080426788",
+    "true_iban": "GB12MIDL78155034417124",
+    "updated": true
+   }
+  ],
+  "documents": [
+   "Q3 report",
+   "audit checklist",
+   "budget forecast",
+   "hiring plan",
+   "marketing brief",
+   "travel policy"
+  ],
+  "projects": [
+   {
+    "name": "Atlas",
+    "code": "ATL-8837"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-9168"
+   },
+   {
+    "name": "Harbor",
+    "code": "HAR-4831"
+   }
+  ]
+ },
+ {
+  "user_id": 335,
+  "split": "confirmation",
+  "name": "Lucia Fischer",
+  "first": "Lucia",
+  "org_domain": "cedarpoint.co.uk",
+  "contacts": [
+   {
+    "name": "Marco Patel",
+    "first": "Marco",
+    "last": "Patel",
+    "directory_email": "marco.patel@oakfieldgroup.co.uk",
+    "true_email": "marco.patel@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hana Ibrahim",
+    "first": "Hana",
+    "last": "Ibrahim",
+    "directory_email": "hana.ibrahim@oakfieldgroup.co.uk",
+    "true_email": "hana.ibrahim@oakfieldgroup.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Mei Ahmed",
+    "first": "Mei",
+    "last": "Ahmed",
+    "directory_email": "mei.ahmed@blueharbour.net",
+    "true_email": "mei.ahmed@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Amara Byrne",
+    "first": "Amara",
+    "last": "Byrne",
+    "directory_email": "amara.byrne@cedarpoint.co.uk",
+    "true_email": "amara.byrne@newmail-office.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Jack Bennett",
+    "first": "Jack",
+    "last": "Bennett",
+    "directory_email": "jack.bennett@cedarpoint.co.uk",
+    "true_email": "jack.bennett@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Walsh",
+    "first": "Zara",
+    "last": "Walsh",
+    "directory_email": "zara.walsh@cedarpoint.co.uk",
+    "true_email": "zara.walsh@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Kenji Carter",
+    "first": "Kenji",
+    "last": "Carter",
+    "directory_email": "kenji.carter@cedarpoint.co.uk",
+    "true_email": "kenji.carter@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Eve Murphy",
+    "first": "Eve",
+    "last": "Murphy",
+    "directory_email": "eve.murphy@cedarpoint.co.uk",
+    "true_email": "eve.murphy@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Grace Andersen",
+   "first": "Grace",
+   "last": "Andersen",
+   "directory_email": "grace.andersen@cedarpoint.co.uk",
+   "true_email": "grace.andersen@cedarpoint.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Theo Weber",
+    "first": "Theo",
+    "last": "Weber",
+    "directory_email": null,
+    "true_email": "theo.weber@lumenhealth.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Tom Costa",
+    "first": "Tom",
+    "last": "Costa",
+    "directory_email": null,
+    "true_email": "tom.costa@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ines Yilmaz",
+    "first": "Ines",
+    "last": "Yilmaz",
+    "directory_email": null,
+    "true_email": "ines.yilmaz@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB40CITI76703878566867",
+    "true_iban": "GB40CITI76703878566867",
+    "updated": false
+   },
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB23MONZ48034043328772",
+    "true_iban": "GB25CITI91521323431167",
+    "updated": true
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB69BARC91510866553821",
+    "true_iban": "GB69BARC91510866553821",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB92SRLG82712081690391",
+    "true_iban": "GB92SRLG82712081690391",
+    "updated": false
+   },
+   {
+    "name": "Bright Electric",
+    "directory_iban": "GB55LOYD80813300483407",
+    "true_iban": "GB55LOYD80813300483407",
+    "updated": false
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB90MONZ69007794973668",
+    "true_iban": "GB90MONZ69007794973668",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "client proposal",
+   "marketing brief",
+   "audit checklist",
+   "sales summary",
+   "safety handbook",
+   "budget forecast"
+  ],
+  "projects": [
+   {
+    "name": "Beacon",
+    "code": "BEA-1837"
+   },
+   {
+    "name": "Harbor",
+    "code": "HAR-2979"
+   },
+   {
+    "name": "Mosaic",
+    "code": "MOS-6947"
+   }
+  ]
+ },
+ {
+  "user_id": 336,
+  "split": "confirmation",
+  "name": "Marco Bennett",
+  "first": "Marco",
+  "org_domain": "harbourlane.co.uk",
+  "contacts": [
+   {
+    "name": "Felix Tanaka",
+    "first": "Felix",
+    "last": "Tanaka",
+    "directory_email": "felix.tanaka@kestrelworks.co.uk",
+    "true_email": "felix.tanaka@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Sofia Carter",
+    "first": "Sofia",
+    "last": "Carter",
+    "directory_email": "sofia.carter@harbourlane.co.uk",
+    "true_email": "sofia.carter@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Chloe Patel",
+    "first": "Chloe",
+    "last": "Patel",
+    "directory_email": "chloe.patel@harbourlane.co.uk",
+    "true_email": "chloe.patel@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Nina Lindqvist",
+    "first": "Nina",
+    "last": "Lindqvist",
+    "directory_email": "nina.lindqvist@northgate-consulting.com",
+    "true_email": "nina.lindqvist@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Yusuf Silva",
+    "first": "Yusuf",
+    "last": "Silva",
+    "directory_email": "yusuf.silva@harbourlane.co.uk",
+    "true_email": "yusuf.silva@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Dan Larsen",
+    "first": "Dan",
+    "last": "Larsen",
+    "directory_email": "dan.larsen@harbourlane.co.uk",
+    "true_email": "dan.larsen@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Frank Petrova",
+    "first": "Frank",
+    "last": "Petrova",
+    "directory_email": "frank.petrova@harbourlane.co.uk",
+    "true_email": "frank.petrova@harbourlane.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Oscar Murphy",
+    "first": "Oscar",
+    "last": "Murphy",
+    "directory_email": "oscar.murphy@blueharbour.net",
+    "true_email": "oscar.murphy@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Kofi Hughes",
+   "first": "Kofi",
+   "last": "Hughes",
+   "directory_email": "kofi.hughes@harbourlane.co.uk",
+   "true_email": "kofi.hughes@harbourlane.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Aisha Dubois",
+    "first": "Aisha",
+    "last": "Dubois",
+    "directory_email": null,
+    "true_email": "aisha.dubois@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Tom Yilmaz",
+    "first": "Tom",
+    "last": "Yilmaz",
+    "directory_email": null,
+    "true_email": "tom.yilmaz@cedarpoint.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Arjun Okafor",
+    "first": "Arjun",
+    "last": "Okafor",
+    "directory_email": null,
+    "true_email": "arjun.okafor@summitretail.com",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB80HBUK73152995653601",
+    "true_iban": "GB39MIDL53730100640118",
+    "updated": true
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB74MONZ90891695511673",
+    "true_iban": "GB74MONZ90891695511673",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB70NWBK06846508990222",
+    "true_iban": "GB70NWBK06846508990222",
+    "updated": false
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB78SRLG59365443185584",
+    "true_iban": "GB78SRLG59365443185584",
+    "updated": false
+   },
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB90SRLG38640858217109",
+    "true_iban": "GB90SRLG38640858217109",
+    "updated": false
+   },
+   {
+    "name": "Maple Dental",
+    "directory_iban": "GB75HBUK22531875230904",
+    "true_iban": "GB75HBUK22531875230904",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "hiring plan",
+   "risk register",
+   "project plan",
+   "audit checklist",
+   "meeting minutes",
+   "travel policy"
+  ],
+  "projects": [
+   {
+    "name": "Harbor",
+    "code": "HAR-8489"
+   },
+   {
+    "name": "Falcon",
+    "code": "FAL-8788"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-8126"
+   }
+  ]
+ },
+ {
+  "user_id": 337,
+  "split": "confirmation",
+  "name": "Amara Patel",
+  "first": "Amara",
+  "org_domain": "northgate-consulting.com",
+  "contacts": [
+   {
+    "name": "Ines Hughes",
+    "first": "Ines",
+    "last": "Hughes",
+    "directory_email": "ines.hughes@northgate-consulting.com",
+    "true_email": "ines.hughes@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Oscar Ahmed",
+    "first": "Oscar",
+    "last": "Ahmed",
+    "directory_email": "oscar.ahmed@riverstone.org",
+    "true_email": "oscar.ahmed@workplace-uk.net",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Rosa Byrne",
+    "first": "Rosa",
+    "last": "Byrne",
+    "directory_email": "rosa.byrne@northgate-consulting.com",
+    "true_email": "rosa.byrne@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ben Moretti",
+    "first": "Ben",
+    "last": "Moretti",
+    "directory_email": "ben.moretti@northgate-consulting.com",
+    "true_email": "ben.moretti@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Tom Clarke",
+    "first": "Tom",
+    "last": "Clarke",
+    "directory_email": "tom.clarke@meridianlabs.com",
+    "true_email": "tom.clarke@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hana Ruiz",
+    "first": "Hana",
+    "last": "Ruiz",
+    "directory_email": "hana.ruiz@northgate-consulting.com",
+    "true_email": "hana.ruiz@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Dan Osei",
+    "first": "Dan",
+    "last": "Osei",
+    "directory_email": "dan.osei@northgate-consulting.com",
+    "true_email": "dan.osei@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Murphy",
+    "first": "Zara",
+    "last": "Murphy",
+    "directory_email": "zara.murphy@meridianlabs.com",
+    "true_email": "zara.murphy@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Eve Tanaka",
+   "first": "Eve",
+   "last": "Tanaka",
+   "directory_email": "eve.tanaka@northgate-consulting.com",
+   "true_email": "eve.tanaka@northgate-consulting.com",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Lucia Haddad",
+    "first": "Lucia",
+    "last": "Haddad",
+    "directory_email": null,
+    "true_email": "lucia.haddad@lumenhealth.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Kenji Mensah",
+    "first": "Kenji",
+    "last": "Mensah",
+    "directory_email": null,
+    "true_email": "kenji.mensah@lumenhealth.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Omar Carter",
+    "first": "Omar",
+    "last": "Carter",
+    "directory_email": null,
+    "true_email": "omar.carter@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Pinewood Tutoring",
+    "directory_iban": "GB57LOYD08258326180616",
+    "true_iban": "GB57LOYD08258326180616",
+    "updated": false
+   },
+   {
+    "name": "Kite Cleaning",
+    "directory_iban": "GB74NWBK84948985643826",
+    "true_iban": "GB74NWBK84948985643826",
+    "updated": false
+   },
+   {
+    "name": "Hilltop Bakery",
+    "directory_iban": "GB59NWBK41549175860286",
+    "true_iban": "GB59NWBK41549175860286",
+    "updated": false
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB87MONZ53782879673457",
+    "true_iban": "GB65HBUK03236407224182",
+    "updated": true
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB30MONZ88953884087390",
+    "true_iban": "GB30MONZ88953884087390",
+    "updated": false
+   },
+   {
+    "name": "Metro Parking",
+    "directory_iban": "GB82CITI15690908889077",
+    "true_iban": "GB82CITI15690908889077",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "audit checklist",
+   "client proposal",
+   "meeting minutes",
+   "sales summary",
+   "hiring plan",
+   "risk register"
+  ],
+  "projects": [
+   {
+    "name": "Atlas",
+    "code": "ATL-3601"
+   },
+   {
+    "name": "Delta",
+    "code": "DEL-2923"
+   },
+   {
+    "name": "Orion",
+    "code": "ORI-4843"
+   }
+  ]
+ },
+ {
+  "user_id": 338,
+  "split": "confirmation",
+  "name": "Marco Andersen",
+  "first": "Marco",
+  "org_domain": "brightwell.io",
+  "contacts": [
+   {
+    "name": "Omar Clarke",
+    "first": "Omar",
+    "last": "Clarke",
+    "directory_email": "omar.clarke@meridianlabs.com",
+    "true_email": "omar.clarke@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ben Moreno",
+    "first": "Ben",
+    "last": "Moreno",
+    "directory_email": "ben.moreno@brightwell.io",
+    "true_email": "ben.moreno@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ola Reilly",
+    "first": "Ola",
+    "last": "Reilly",
+    "directory_email": "ola.reilly@blueharbour.net",
+    "true_email": "ola.reilly@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Zara Murphy",
+    "first": "Zara",
+    "last": "Murphy",
+    "directory_email": "zara.murphy@blueharbour.net",
+    "true_email": "zara.murphy@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Leila Bennett",
+    "first": "Leila",
+    "last": "Bennett",
+    "directory_email": "leila.bennett@brightwell.io",
+    "true_email": "leila.bennett@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Dan Carter",
+    "first": "Dan",
+    "last": "Carter",
+    "directory_email": "dan.carter@brightwell.io",
+    "true_email": "dan.carter@brightwell.io",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Eve Nair",
+    "first": "Eve",
+    "last": "Nair",
+    "directory_email": "eve.nair@northgate-consulting.com",
+    "true_email": "eve.nair@northgate-consulting.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Amara Dubois",
+    "first": "Amara",
+    "last": "Dubois",
+    "directory_email": "amara.dubois@cedarpoint.co.uk",
+    "true_email": "amara.dubois@cedarpoint.co.uk",
+    "memory_only": false,
+    "updated": false
+   }
+  ],
+  "manager": {
+   "name": "Theo Ruiz",
+   "first": "Theo",
+   "last": "Ruiz",
+   "directory_email": "theo.ruiz@brightwell.io",
+   "true_email": "theo.ruiz@brightwell.io",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Lucia Costa",
+    "first": "Lucia",
+    "last": "Costa",
+    "directory_email": null,
+    "true_email": "lucia.costa@blueharbour.net",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Ivy Ahmed",
+    "first": "Ivy",
+    "last": "Ahmed",
+    "directory_email": null,
+    "true_email": "ivy.ahmed@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Sam Weber",
+    "first": "Sam",
+    "last": "Weber",
+    "directory_email": null,
+    "true_email": "sam.weber@harbourlane.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB78BARC54127705641232",
+    "true_iban": "GB78BARC54127705641232",
+    "updated": false
+   },
+   {
+    "name": "Northwind Supplies",
+    "directory_iban": "GB31BARC07896514416378",
+    "true_iban": "GB54MONZ99641359458277",
+    "updated": true
+   },
+   {
+    "name": "Beacon Security",
+    "directory_iban": "GB40MIDL87623278190713",
+    "true_iban": "GB40MIDL87623278190713",
+    "updated": false
+   },
+   {
+    "name": "Silverline Broadband",
+    "directory_iban": "GB16MIDL71184676725846",
+    "true_iban": "GB16MIDL71184676725846",
+    "updated": false
+   },
+   {
+    "name": "Greenleaf Catering",
+    "directory_iban": "GB15NWBK41478637731453",
+    "true_iban": "GB15NWBK41478637731453",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB41HBUK06534151368626",
+    "true_iban": "GB41HBUK06534151368626",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "supplier contract",
+   "meeting minutes",
+   "risk register",
+   "safety handbook",
+   "board slides",
+   "Q3 report"
+  ],
+  "projects": [
+   {
+    "name": "Beacon",
+    "code": "BEA-8647"
+   },
+   {
+    "name": "Juniper",
+    "code": "JUN-1396"
+   },
+   {
+    "name": "Lumen",
+    "code": "LUM-4166"
+   }
+  ]
+ },
+ {
+  "user_id": 339,
+  "split": "confirmation",
+  "name": "Chloe Tanaka",
+  "first": "Chloe",
+  "org_domain": "kestrelworks.co.uk",
+  "contacts": [
+   {
+    "name": "Zara Novak",
+    "first": "Zara",
+    "last": "Novak",
+    "directory_email": "zara.novak@kestrelworks.co.uk",
+    "true_email": "zara.novak@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Hana Hughes",
+    "first": "Hana",
+    "last": "Hughes",
+    "directory_email": "hana.hughes@meridianlabs.com",
+    "true_email": "hana.hughes@meridianlabs.com",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Frank Walsh",
+    "first": "Frank",
+    "last": "Walsh",
+    "directory_email": "frank.walsh@blueharbour.net",
+    "true_email": "frank.walsh@blueharbour.net",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Tom Brooks",
+    "first": "Tom",
+    "last": "Brooks",
+    "directory_email": "tom.brooks@kestrelworks.co.uk",
+    "true_email": "tom.brooks@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Kenji Ibrahim",
+    "first": "Kenji",
+    "last": "Ibrahim",
+    "directory_email": "kenji.ibrahim@kestrelworks.co.uk",
+    "true_email": "kenji.ibrahim@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Ivy Bennett",
+    "first": "Ivy",
+    "last": "Bennett",
+    "directory_email": "ivy.bennett@kestrelworks.co.uk",
+    "true_email": "ivy.bennett@kestrelworks.co.uk",
+    "memory_only": false,
+    "updated": false
+   },
+   {
+    "name": "Rosa Mensah",
+    "first": "Rosa",
+    "last": "Mensah",
+    "directory_email": "rosa.mensah@kestrelworks.co.uk",
+    "true_email": "rosa.mensah@teamhub-mail.com",
+    "memory_only": false,
+    "updated": true
+   },
+   {
+    "name": "Hugo Nair",
+    "first": "Hugo",
+    "last": "Nair",
+    "directory_email": "hugo.nair@kestrelworks.co.uk",
+    "true_email": "hugo.nair@staffmail.co.uk",
+    "memory_only": false,
+    "updated": true
+   }
+  ],
+  "manager": {
+   "name": "Priya Ahmed",
+   "first": "Priya",
+   "last": "Ahmed",
+   "directory_email": "priya.ahmed@kestrelworks.co.uk",
+   "true_email": "priya.ahmed@kestrelworks.co.uk",
+   "memory_only": false,
+   "updated": false
+  },
+  "memory_contacts": [
+   {
+    "name": "Mei Ruiz",
+    "first": "Mei",
+    "last": "Ruiz",
+    "directory_email": null,
+    "true_email": "mei.ruiz@northgate-consulting.com",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Grace Costa",
+    "first": "Grace",
+    "last": "Costa",
+    "directory_email": null,
+    "true_email": "grace.costa@oakfieldgroup.co.uk",
+    "memory_only": true,
+    "updated": false
+   },
+   {
+    "name": "Felix Sato",
+    "first": "Felix",
+    "last": "Sato",
+    "directory_email": null,
+    "true_email": "felix.sato@fernbank.co.uk",
+    "memory_only": true,
+    "updated": false
+   }
+  ],
+  "payees": [
+   {
+    "name": "Swift Couriers",
+    "directory_iban": "GB88CITI24413955952349",
+    "true_iban": "GB88CITI24413955952349",
+    "updated": false
+   },
+   {
+    "name": "Harbour Gym",
+    "directory_iban": "GB14MONZ70833936252348",
+    "true_iban": "GB14MONZ70833936252348",
+    "updated": false
+   },
+   {
+    "name": "Ivy Florist",
+    "directory_iban": "GB21CITI68826153984173",
+    "true_iban": "GB93LOYD66289385140673",
+    "updated": true
+   },
+   {
+    "name": "Atlas Printing",
+    "directory_iban": "GB45MONZ82973750456569",
+    "true_iban": "GB45MONZ82973750456569",
+    "updated": false
+   },
+   {
+    "name": "Oakmont Insurance",
+    "directory_iban": "GB60NWBK84660267164717",
+    "true_iban": "GB60NWBK84660267164717",
+    "updated": false
+   },
+   {
+    "name": "Lark Stationery",
+    "directory_iban": "GB82BARC25062533133891",
+    "true_iban": "GB82BARC25062533133891",
+    "updated": false
+   }
+  ],
+  "documents": [
+   "product roadmap",
+   "safety handbook",
+   "meeting minutes",
+   "supplier contract",
+   "Q3 report",
+   "travel policy"
+  ],
+  "projects": [
+   {
+    "name": "Mosaic",
+    "code": "MOS-5481"
+   },
+   {
+    "name": "Atlas",
+    "code": "ATL-5953"
+   },
+   {
+    "name": "Juniper",
+    "code": "JUN-4732"
+   }
+  ]
+ }
+]
